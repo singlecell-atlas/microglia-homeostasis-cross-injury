@@ -1,0 +1,38 @@
+accession	repository	organism_taxid	title	institute	pubmed	n_samples
+GSE101901	GEO	"10090"	"Single cell sequencing of hippocampus tissues in traumatic brain injury"	"UCLA"	"30254269"	6
+GSE160763	GEO	"10090"	"Single-cell sequencing of cortical cells following murine traumatic brain injury [scRNA-seq]"	"Ohio State University"	"33452227"	8
+GSE180862	GEO	"10090"	"Systems spatiotemporal dynamics of traumatic brain injury at single cell resolution"	"UCLA"	"35951114"	44
+GSE247339	GEO	"10090"	"Thyroid Hormone T4 Mitigates Traumatic Brain Injury by Dynamically Remodeling Cell Type Specific Genes, Pathways, and Networks in Hippocampus and Frontal Cortex"	"University of California, Los Angeles"		41
+GSE269748	GEO	"10090"	"A single-cell atlas deconstructs heterogeneity across multiple models in murine traumatic brain injury and identifies novel cell-specific targets"	"University of Pittsburgh"	"39019041"	36
+GSE271769	GEO	"10090"	"Impact of severe traumatic brain injury (TBI) on cerebral blood flow and the endothelial cell phenotype"	"Medical College of Wisconsin"	"39605741"	16
+GSE277487	GEO	"10090"	"Single-nucleus RNA-seq of mouse cortex following CCI-induced traumatic brain injury across multiple time points"	"China Pharmaceutical University"	"42203771"	12
+GSE290150	GEO	"10090"	"Single Cell RNA Sequencing after Moderate Traumatic Brain Injury: Effects of Therapeutic Hypothermia"	"University of Miami"		12
+GSE174574	GEO	"10090"	"Single-cell RNA-seq reveals the transcriptional landscape in ischemic stroke"	"Tianjin Medical University General Hospital"	"34496660; 39217343"	6
+GSE245386	GEO	"10090"	"Single-Cell RNA Sequencing Unveils Lrg1's Role in Cerebral Ischemia‒Reperfusion Injury by Modulating Various Cells"	"The First Affiliated Hospital of Nanchang University"	"38037097"	11
+GSE332910	GEO	"10090"	"SnRNA-seq, snATAC-seq and Stereo-seq datasets of mouse striatum at different time points in MCAO/R"	"Huazhong Agricultural University"	"42693582"	30
+GSE349751	GEO	"10090"	"Single-cell RNA sequencing of peri-infarct brain tissue from dMCAO mice treated with YZD-27"	"Naval Medical University"		9
+GSE319066	GEO	"10090"	"Single-cell RNA sequencing of Ms4a3-lineage myeloid cells in mouse brain after transient middle cerebral artery occlusion"	"Department of Anesthesiology,  Renji Hospital, School of Medicine Shanghai Jiao Tong University, China"		6
+GSE226207	GEO	"10090"	"Shared inflammatory glial cell signature after brain injury, revealed by spatial, temporal and cell-type-specific profiling of the murine cerebral cortex [scRNA-Seq]"	"Biomedical Center (BMC),LMU - Munich"	"38570482; 39179527"	15
+GSE175430	GEO	"10090"	"Single cell RNA sequencing of post-traumatic brain injury day 4 ipsilateral brain leukocytes in C57BL/6 adult male mice"	"University of California, San Francisco"	"34551293"	11
+GSE328709	GEO	"10090"	"Type I interferon signaling in microglia drives synaptic engulfment and neuronal loss following traumatic brain injury"	"University of Iowa"		13
+GSE313407	GEO	"10090"	"Adult Mouse Controlled Cortical Impact Visium Spatial Transcriptomics"	"USU"	"41250842"	34
+GSE319409	GEO	"10090"	"Mapping the Secondary Response to Traumatic Brain Injury Using Spatial Transcriptomics Shows Acute 4-aminopyridine Treatment Mitigates Axonal and Molecular Pathology"	"Uniformed Services University of the Health Sciences"	"41508250"	24
+GSE254161	GEO	"10090"	"Dynamic fibroblast-immune interactions shape recovery after brain injury [Visium]"	"University of California, San Francisco"	"40903576"	4
+GSE276182	GEO	"10090"	"NF-κB activation in astrocytes critically affects wound regeneration after traumatic brain injury"	"Ulm University"	"41792174"	51
+GSE228309	GEO	"10090"	"RNA sequencing transcriptome analysis of lesional to perilesional cortex at 5 days after traumatic brain injury"	"Goethe University Frankfurt"	"41206313"	24
+GSE196121	GEO	"10090"	"Transcriptome analysis using RNA sequencing of the perilesional cortex in traumatic brain injury mice treated with CSF1R inhibitor or vehicle"	"Goethe University Frankfurt"	"35933030; 41069767"	20
+GSE225110	GEO	"10090"	"Glial translatomes in stroke"	"Stanford University"	"37067534"	132
+GSE283556	GEO	"10090"	"Fate mapping of peripherally derived macrophages reveals a long-lasting engrafted population that maintains a distinct transcriptomic profile for up to 8 months after Traumatic Brain Injury I"	"Altos Labs"	"41057304"	35
+GSE209552	GEO	"9606"	"Single-cell transcriptomics of resected human traumatic brain injury tissues reveals acute activation of endogenous retroviruses in oligodendroglia"	"Lund University"	"39214989"	30
+GSE162955	GEO	"9606"	"Expression data from stroke patients brain samples"	"Vall d'Hebron Institute of Research"	"33939164"	12
+GSE294775	GEO	"9606"	"Fate mapping of peripherally derived macrophages reveals a long-lasting engrafted population that maintains a distinct transcriptomic profile for up to 8 months after Traumatic Brain Injury IV"	"Altos Labs"	"41057304"	14
+PXD011418	PRIDE	Mus musculus (mouse)	Assessing the effect of number of single hit vs. 3 repetitive hits in a mouse of closed head injury (rCHI) at 3 and 7 days post injury (DPI) in the cortex and hippocampus tissue		10.1038/s41392-025-02286-9	
+PXD051093	PRIDE	Mus musculus (mouse)	Mapping Dynamic Molecular Changes in Hippocampal Subregions After Traumatic Brain Injury Through Spatial Proteomics		10.1186/s12014-024-09485-6	
+PXD055505	PRIDE	Mus musculus (mouse)	The exploration of brain-body interactions of brain injury reveals organ-specific and diverse signatures		10.1016/j.isci.2025.113103	
+PXD033628	PRIDE	Mus musculus (mouse)	Temporal changes in the microglial proteome of male and female mice after a diffuse brain injury using label-free quantitative proteomics		10.1002/glia.24313	
+PXD055588	PRIDE	Mus musculus (mouse)	Microglia display altered spatial morphology and proteome after stroke		10.1002/pmic.70072	
+PXD067584	PRIDE	Mus musculus (mouse)	Human Adipose-Stem-Cell-Derived Small Extracellular Vesicles Modulate Behavior and Glial Cells in Young and Aged Mice Following TBI		10.3390/CELLS14171304	
+PXD045168	PRIDE	Rattus norvegicus (rat)	Sildenafil Combined with Controlled Hypothermia Mitigates Microglial Activation After Neonatal Hypoxia-Ischemia in Rat.		10.1186/S12974-024-03022-W	
+zenodo:5590207	Zenodo	(description) rat	Time Dependent Analysis of Rat Microglial Markers in Traumatic Brain Injury Reveals Dynamics of Distinct Cell Subpopulations	University of Texas Health Science Center at Houston; University of Texas Health Science Center at Houston; University of Texas Health Science Center at Houston; University of Texas Health Science Center at Houston; University of Texas Health Science Center at Houston; University of Texas Health Science Center at Houston; University of Texas Health Science Center at Houston; University of Texas Health Science Center at Houston		
+zenodo:16737457	Zenodo	(description) mouse	Microglia‑enriched single‑cell and single‑nucleus RNA‑seq dataset from a mouse model of focal cerebral ischemia induced by permanent middle cerebral artery occlusion			
+figshare:16952875	Figshare	(paper) mouse	Mercurio et al., Tmem119 expression in TBI		10.3389/fncel.2022.820127	

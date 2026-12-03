@@ -1,0 +1,5 @@
+pool	species	single_species
+v4/Stage2 TBI meta (4 labs)	mouse	True
+D80 ischaemia meta (5 labs)	mouse	True
+cell-state held-out FE (2 labs)	mouse	True
+TP transcript-protein (mouse only)	mouse	True

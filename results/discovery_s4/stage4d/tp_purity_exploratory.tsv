@@ -1,0 +1,36 @@
+protein	quantity	n	est	lo	hi
+PXD033628_mFPI_28d	purity_shift_Microglia_enriched_protein_median	71	-0.485	-0.7042	-0.3477
+PXD033628_mFPI_28d	purity_shift_Oligodendrocyte_enriched_protein_median	6	-0.6238	-1.159	0.1102
+PXD033628_mFPI_28d	homeostatic_protein_mean_purity_corrected	6	0.2024	-0.459	0.8638
+PXD033628_mFPI_28d	n_microglia_enriched_noncurated_tx_down	13	-0.7576		
+PXD033628_mFPI_28d	homeostatic_minus_MGenriched_txdown_A	13	1.003	-0.04383	2.05
+PXD033628_mFPI_28d	homeostatic_minus_MGenriched_txdown_p	13	1.007	0.09417	1.92
+PXD033628_mFPI_28d	MGenriched_txdown_protein_mean	13	-1.29	-1.984	-0.5953
+PXD033628_mFPI_28d	MGenriched_txdown_attenuation_mean	13	-0.5322	-1.279	0.2148
+PXD033628_mFPI_3d	purity_shift_Microglia_enriched_protein_median	73	0.2643	0.1542	0.3421
+PXD033628_mFPI_3d	purity_shift_Oligodendrocyte_enriched_protein_median	8	-0.2272	-0.9506	0.5799
+PXD033628_mFPI_3d	homeostatic_protein_mean_purity_corrected	6	-0.02935	-0.645	0.5863
+PXD033628_mFPI_3d	n_microglia_enriched_noncurated_tx_down	14	-0.7434		
+PXD033628_mFPI_3d	homeostatic_minus_MGenriched_txdown_A	14	-0.5433	-1.108	0.02176
+PXD033628_mFPI_3d	homeostatic_minus_MGenriched_txdown_p	14	-0.1821	-0.8141	0.45
+PXD033628_mFPI_3d	MGenriched_txdown_protein_mean	14	0.417	0.1363	0.6977
+PXD033628_mFPI_3d	MGenriched_txdown_attenuation_mean	14	1.16	0.9053	1.415
+PXD033628_mFPI_7d	purity_shift_Microglia_enriched_protein_median	72	-0.02878	-0.1225	0.05816
+PXD033628_mFPI_7d	purity_shift_Oligodendrocyte_enriched_protein_median	8	-0.4124	-0.629	-0.1979
+PXD033628_mFPI_7d	homeostatic_protein_mean_purity_corrected	6	0.1395	-0.1855	0.4644
+PXD033628_mFPI_7d	n_microglia_enriched_noncurated_tx_down	14	-0.7434		
+PXD033628_mFPI_7d	homeostatic_minus_MGenriched_txdown_A	14	0.1812	-0.3301	0.6925
+PXD033628_mFPI_7d	homeostatic_minus_MGenriched_txdown_p	14	0.4898	0.08142	0.8981
+PXD033628_mFPI_7d	MGenriched_txdown_protein_mean	14	-0.3791	-0.6701	-0.08806
+PXD033628_mFPI_7d	MGenriched_txdown_attenuation_mean	14	0.3643	0.006806	0.7218
+PXD055588_tMCAO_24h	purity_shift_Microglia_enriched_protein_median	172	0.4478	0.4083	0.4868
+PXD055588_tMCAO_24h	purity_shift_Astrocyte_enriched_protein_median	29	-0.118	-0.3428	-0.01004
+PXD055588_tMCAO_24h	purity_shift_Oligodendrocyte_enriched_protein_median	26	0.002705	-0.1177	0.1675
+PXD055588_tMCAO_24h	purity_shift_Endothelial_enriched_protein_median	57	-0.4066	-0.5691	-0.2951
+PXD055588_tMCAO_24h	purity_shift_Pericyte_enriched_protein_median	13	-0.3252	-0.6514	-0.04204
+PXD055588_tMCAO_24h	homeostatic_protein_mean_purity_corrected	12	-0.1682	-0.326	-0.01036
+PXD055588_tMCAO_24h	n_microglia_enriched_noncurated_tx_down	42	-0.7676		
+PXD055588_tMCAO_24h	homeostatic_minus_MGenriched_txdown_A	42	0.2488	-0.1609	0.6585
+PXD055588_tMCAO_24h	homeostatic_minus_MGenriched_txdown_p	42	-0.07545	-0.242	0.0911
+PXD055588_tMCAO_24h	MGenriched_txdown_protein_mean	42	0.3551	0.2917	0.4184
+PXD055588_tMCAO_24h	MGenriched_txdown_attenuation_mean	42	1.123	1.014	1.232

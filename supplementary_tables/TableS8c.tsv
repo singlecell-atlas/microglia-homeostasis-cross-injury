@@ -1,0 +1,85 @@
+tp	contrast	quantity	est	lo	hi	n_cci	n_sham	reading	source	measure_class	time	region	est_log2_TBI_vs_sham	n_tbi	inference	median_tbi	median_sham	frac_tbi_below_sham_q10
+3h	CCI_ipsi_minus_sham_ipsi	p2y12_med	-0.1112	-0.2342	0.0118	3.0	3.0	not reduced	rat CCI flow cytometry (Zenodo 5590207)									
+3h	CCI_ipsi_minus_sham_ipsi	p2y12_low	0.0594	0.0086	0.1101	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+3h	CCI_ipsi_minus_sham_ipsi	cd45hi_frac	0.0038	-0.0031	0.0108	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+3h	CCI_contra_minus_sham_contra	p2y12_med	-0.0361	-0.0809	0.0088	3.0	3.0	not reduced	rat CCI flow cytometry (Zenodo 5590207)									
+3h	CCI_contra_minus_sham_contra	p2y12_low	0.016	-0.0089	0.0409	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+3h	CCI_contra_minus_sham_contra	cd45hi_frac	-0.0017	-0.0044	0.0009	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+3h	CCI_ipsi_minus_sham_ipsi	CD86_med	0.004	-0.0134	0.0213	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+3h	CCI_ipsi_minus_sham_ipsi	RT1B_MHCII_med	-0.0099	-0.0255	0.0057	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+3h	CCI_ipsi_minus_contra_paired	p2y12_med	-0.0722	-0.2674	0.1231	3.0	0.0		rat CCI flow cytometry (Zenodo 5590207)									
+1d	CCI_ipsi_minus_sham_ipsi	p2y12_med	-0.0345	-0.1405	0.0715	3.0	3.0	not reduced	rat CCI flow cytometry (Zenodo 5590207)									
+1d	CCI_ipsi_minus_sham_ipsi	p2y12_low	0.0611	0.0261	0.0962	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+1d	CCI_ipsi_minus_sham_ipsi	cd45hi_frac	0.0854	0.0374	0.1333	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+1d	CCI_contra_minus_sham_contra	p2y12_med	-0.0415	-0.1526	0.0695	3.0	3.0	not reduced	rat CCI flow cytometry (Zenodo 5590207)									
+1d	CCI_contra_minus_sham_contra	p2y12_low	0.0104	-0.0137	0.0344	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+1d	CCI_contra_minus_sham_contra	cd45hi_frac	0.0011	-0.003	0.0052	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+1d	CCI_ipsi_minus_sham_ipsi	CD86_med	-0.002	-0.0385	0.0344	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+1d	CCI_ipsi_minus_sham_ipsi	RT1B_MHCII_med	0.002	-0.0361	0.0401	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+1d	CCI_ipsi_minus_contra_paired	p2y12_med	0.0166	-0.0983	0.1315	3.0	0.0		rat CCI flow cytometry (Zenodo 5590207)									
+2d	CCI_ipsi_minus_sham_ipsi	p2y12_med	0.0556	-0.1953	0.3065	3.0	3.0	not reduced	rat CCI flow cytometry (Zenodo 5590207)									
+2d	CCI_ipsi_minus_sham_ipsi	p2y12_low	0.0089	-0.0507	0.0685	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+2d	CCI_ipsi_minus_sham_ipsi	cd45hi_frac	0.2767	0.0863	0.467	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+2d	CCI_contra_minus_sham_contra	p2y12_med	0.0504	0.0095	0.0912	3.0	3.0	not reduced	rat CCI flow cytometry (Zenodo 5590207)									
+2d	CCI_contra_minus_sham_contra	p2y12_low	-0.0034	-0.0148	0.008	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+2d	CCI_contra_minus_sham_contra	cd45hi_frac	0.0092	-0.0152	0.0336	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+2d	CCI_ipsi_minus_sham_ipsi	CD86_med	0.1238	0.0341	0.2134	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+2d	CCI_ipsi_minus_sham_ipsi	RT1B_MHCII_med	0.1042	0.0222	0.1863	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+2d	CCI_ipsi_minus_contra_paired	p2y12_med	-0.0249	-0.3754	0.3257	3.0	0.0		rat CCI flow cytometry (Zenodo 5590207)									
+7d	CCI_ipsi_minus_sham_ipsi	p2y12_med	-0.1628	-0.5163	0.1906	3.0	3.0	inconclusive	rat CCI flow cytometry (Zenodo 5590207)									
+7d	CCI_ipsi_minus_sham_ipsi	p2y12_low	0.0958	-0.0625	0.2542	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+7d	CCI_ipsi_minus_sham_ipsi	cd45hi_frac	0.0063	-0.0036	0.0161	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+7d	CCI_contra_minus_sham_contra	p2y12_med	-0.1844	-0.587	0.2183	3.0	3.0	inconclusive	rat CCI flow cytometry (Zenodo 5590207)									
+7d	CCI_contra_minus_sham_contra	p2y12_low	0.0728	-0.0741	0.2196	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+7d	CCI_contra_minus_sham_contra	cd45hi_frac	-0.0004	-0.0029	0.0022	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+7d	CCI_ipsi_minus_sham_ipsi	CD86_med	0.0118	-0.0807	0.1042	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+7d	CCI_ipsi_minus_sham_ipsi	RT1B_MHCII_med	-0.0043	-0.0893	0.0808	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+7d	CCI_ipsi_minus_contra_paired	p2y12_med	0.0252	-0.0539	0.1043	3.0	0.0		rat CCI flow cytometry (Zenodo 5590207)									
+14d	CCI_ipsi_minus_sham_ipsi	p2y12_med	-0.07	-0.3649	0.225	3.0	3.0	inconclusive	rat CCI flow cytometry (Zenodo 5590207)									
+14d	CCI_ipsi_minus_sham_ipsi	p2y12_low	0.0317	-0.0527	0.116	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+14d	CCI_ipsi_minus_sham_ipsi	cd45hi_frac	0.003	-0.0009	0.007	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+14d	CCI_contra_minus_sham_contra	p2y12_med	0.0221	-0.0542	0.0984	3.0	3.0	not reduced	rat CCI flow cytometry (Zenodo 5590207)									
+14d	CCI_contra_minus_sham_contra	p2y12_low	-0.004	-0.023	0.015	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+14d	CCI_contra_minus_sham_contra	cd45hi_frac	-0.0012	-0.0083	0.006	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+14d	CCI_ipsi_minus_sham_ipsi	CD86_med	0.0298	-0.0248	0.0844	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+14d	CCI_ipsi_minus_sham_ipsi	RT1B_MHCII_med	-0.004	-0.0287	0.0208	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+14d	CCI_ipsi_minus_contra_paired	p2y12_med	-0.1273	-0.5745	0.3198	3.0	0.0		rat CCI flow cytometry (Zenodo 5590207)									
+21d	CCI_ipsi_minus_sham_ipsi	p2y12_med	0.0489	-0.1961	0.2939	3.0	3.0	not reduced	rat CCI flow cytometry (Zenodo 5590207)									
+21d	CCI_ipsi_minus_sham_ipsi	p2y12_low	0.0037	-0.0411	0.0486	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+21d	CCI_ipsi_minus_sham_ipsi	cd45hi_frac	-0.0026	-0.0046	-0.0007	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+21d	CCI_contra_minus_sham_contra	p2y12_med	0.1085	-0.0684	0.2855	3.0	3.0	not reduced	rat CCI flow cytometry (Zenodo 5590207)									
+21d	CCI_contra_minus_sham_contra	p2y12_low	0.0001	-0.0435	0.0437	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+21d	CCI_contra_minus_sham_contra	cd45hi_frac	-0.0037	-0.0056	-0.0018	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+21d	CCI_ipsi_minus_sham_ipsi	CD86_med	0.0616	0.0007	0.1225	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+21d	CCI_ipsi_minus_sham_ipsi	RT1B_MHCII_med	0.0661	0.0505	0.0816	3.0	3.0		rat CCI flow cytometry (Zenodo 5590207)									
+21d	CCI_ipsi_minus_contra_paired	p2y12_med	-0.0756	-0.476	0.3248	3.0	0.0		rat CCI flow cytometry (Zenodo 5590207)									
+28d	CCI_ipsi_minus_sham_ipsi	p2y12_med	0.0346	-0.0584	0.1276	4.0	2.0	not reduced	rat CCI flow cytometry (Zenodo 5590207)									
+28d	CCI_ipsi_minus_sham_ipsi	p2y12_low	-0.0306	-0.049	-0.0122	4.0	2.0		rat CCI flow cytometry (Zenodo 5590207)									
+28d	CCI_ipsi_minus_sham_ipsi	cd45hi_frac	-0.0083	-0.009	-0.0076	4.0	2.0		rat CCI flow cytometry (Zenodo 5590207)									
+28d	CCI_contra_minus_sham_contra	p2y12_med	-0.0294	-0.0687	0.0099	4.0	2.0	not reduced	rat CCI flow cytometry (Zenodo 5590207)									
+28d	CCI_contra_minus_sham_contra	p2y12_low	-0.0181	-0.0414	0.0053	4.0	2.0		rat CCI flow cytometry (Zenodo 5590207)									
+28d	CCI_contra_minus_sham_contra	cd45hi_frac	-0.0099	-0.0109	-0.009	4.0	2.0		rat CCI flow cytometry (Zenodo 5590207)									
+28d	CCI_ipsi_minus_sham_ipsi	CD86_med	0.016	-0.0051	0.0371	4.0	2.0		rat CCI flow cytometry (Zenodo 5590207)									
+28d	CCI_ipsi_minus_sham_ipsi	RT1B_MHCII_med	0.0527	0.0016	0.1039	4.0	2.0		rat CCI flow cytometry (Zenodo 5590207)									
+28d	CCI_ipsi_minus_contra_paired	p2y12_med	-0.0172	-0.0353	0.001	4.0	0.0		rat CCI flow cytometry (Zenodo 5590207)									
+				-1.52	-0.4		4.0		Mercurio et al. 2022 source data	tissue level	4d	cortex	-0.96	4.0	two-group t on animals			
+				-0.345	-0.0		4.0		Mercurio et al. 2022 source data	tissue level	4d	hippocampus	-0.173	4.0	two-group t on animals			
+				-0.699	0.061		4.0		Mercurio et al. 2022 source data	tissue level	4d	striatum	-0.319	4.0	two-group t on animals			
+							40.0		Mercurio et al. 2022 source data	per-cell protein	4d	contusion edge	-2.003	99.0	descriptive (cells not attributed to animals)	64.927	260.313	0.919
+							51.0		Mercurio et al. 2022 source data	per-cell protein	4d	intermediate (~350 um)	-1.398	63.0	descriptive (cells not attributed to animals)	143.664	378.66	0.46
+							63.0		Mercurio et al. 2022 source data	per-cell protein	4d	distance (~700 um)	-0.623	58.0	descriptive (cells not attributed to animals)	158.383	243.852	0.345
+							31.0		Mercurio et al. 2022 source data	per-cell protein	7d	contusion edge	-2.039	100.0	descriptive (cells not attributed to animals)	67.537	277.602	0.79
+							31.0		Mercurio et al. 2022 source data	per-cell protein	7d	intermediate (~350 um)	-1.673	83.0	descriptive (cells not attributed to animals)	94.201	300.434	0.735
+							30.0		Mercurio et al. 2022 source data	per-cell protein	7d	distance (~700 um)	-1.026	59.0	descriptive (cells not attributed to animals)	139.344	283.763	0.644
+									Mercurio et al. 2022 source data	per-cell protein by state	4d	sham ramified		132.0	descriptive	265.566		
+									Mercurio et al. 2022 source data	per-cell protein by state	4d	sham hypertrophic		22.0	descriptive	271.445		
+									Mercurio et al. 2022 source data	per-cell protein by state	4d	sham ameboid		1.0	descriptive	0.0		
+									Mercurio et al. 2022 source data	per-cell protein by state	4d	TBI ramified		77.0	descriptive	143.664		
+									Mercurio et al. 2022 source data	per-cell protein by state	4d	TBI hypertrophic		81.0	descriptive	75.918		
+									Mercurio et al. 2022 source data	per-cell protein by state	4d	TBI ameboid		60.0	descriptive	49.772		
+									Mercurio et al. 2022 source data	per-cell protein by state	7d	sham ramified		85.0	descriptive	286.859		
+									Mercurio et al. 2022 source data	per-cell protein by state	7d	sham hypertrophic		6.0	descriptive	288.22		
+									Mercurio et al. 2022 source data	per-cell protein by state	7d	sham ameboid		1.0	descriptive	140.093		
+									Mercurio et al. 2022 source data	per-cell protein by state	7d	TBI ramified		151.0	descriptive	85.262		
+									Mercurio et al. 2022 source data	per-cell protein by state	7d	TBI hypertrophic		61.0	descriptive	114.477		
+									Mercurio et al. 2022 source data	per-cell protein by state	7d	TBI ameboid		30.0	descriptive	60.602		

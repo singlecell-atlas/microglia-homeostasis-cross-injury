@@ -1,0 +1,5 @@
+programme	analysis	n_genes	est	lo	hi	age_adj_est	age_adj_lo	age_adj_hi	n_tbi	n_ctl	median_nuclei_per_donor	reading
+homeo_microglia	Micro-PVM (l2, primary)	11.0	0.8505	-0.9564	2.6574	0.8602	-0.6929	2.4132	6.0	7.0	133.0	inconclusive
+dam_lipid	Micro-PVM (l2, primary)	12.0	0.0313	-0.5867	0.6494	0.0286	-0.5473	0.6046	6.0	7.0	133.0	
+ifn_type1	Micro-PVM (l2, primary)	9.0	0.1009	-0.6631	0.865	0.1001	-0.7055	0.9057	6.0	7.0	133.0	
+complement	Micro-PVM (l2, primary)	7.0	1.3638	-0.0982	2.8258	1.3662	-0.1605	2.893	6.0	7.0	133.0	

@@ -1,0 +1,29 @@
+gsm	group	confidence	x_frac	y_frac	note
+GSM9367517	CCI_None_7	probable	0.66	0.24	dorsal surface notch with cleft
+GSM9367518	CCI_None_7	probable	0.61	0.15	dorsal cleft with haemorrhage
+GSM9367520	CCI_None_7	clear	0.70	0.21	disrupted dorsal cortex with haemorrhage
+GSM9367521	CCI_None_7	probable	0.62	0.21	dorsal cleft with haemorrhage
+GSM9367525	CCI_None_2	clear	0.60	0.17	haemorrhagic disrupted dorsal cortex
+GSM9367526	CCI_None_2	none			no recognisable lesion
+GSM9367527	CCI_None_2	probable	0.33	0.17	damaged dorsolateral surface flap
+GSM9367530	CCI_GR_7	clear	0.38	0.25	cortical cavitation (depressed surface)
+GSM9367531	CCI_GR_7	clear	0.35	0.27	cortical cavitation (depressed surface)
+GSM9367532	CCI_Ctrl_2	probable	0.40	0.30	dorsal tears in damaged tissue
+GSM9367533	CCI_Ctrl_7	clear	0.35	0.33	cortical cavitation (depressed surface)
+GSM9367534	CCI_GR_7	clear	0.52	0.42	cavity with debris
+GSM9367535	CCI_GR_7	none			no recognisable lesion
+GSM9367536	CCI_GR_7	none			no recognisable lesion
+GSM9367537	CCI_Ctrl_7	probable	0.66	0.20	discoloured dorsal cortex with surface notch
+GSM9367538	CCI_Ctrl_7	none			no recognisable lesion
+GSM9367539	CCI_Ctrl_7	probable	0.62	0.20	fragmented dorsal tissue
+GSM9367540	CCI_GR_7	probable	0.40	0.15	dorsolateral surface notches and step
+GSM9367541	CCI_GR_7	probable	0.50	0.25	surface step with dark focal lesion
+GSM9367542	CCI_Ctrl_2	probable	0.55	0.20	pale dorsal cortex with surface tear
+GSM9367543	CCI_Ctrl_2	probable	0.52	0.22	haemorrhagic dorsal surface
+GSM9367544	CCI_Ctrl_2	clear	0.55	0.20	pale damaged dorsal surface with debris
+GSM9367545	CCI_GR_2	probable	0.32	0.28	damaged lateral surface with tears
+GSM9367546	CCI_GR_2	none			dorsal cleft only (likely sectioning tear)
+GSM9367547	CCI_GR_2	clear	0.45	0.20	damaged dorsal surface with debris
+GSM9367548	CCI_GR_2	clear	0.45	0.22	pale damaged dorsal area with surface debris
+GSM9367549	CCI_GR_2	none			no recognisable lesion
+GSM9367550	CCI_Ctrl_7	clear	0.40	0.18	damaged dorsal surface / cavity

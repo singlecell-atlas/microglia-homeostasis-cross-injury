@@ -1,0 +1,22 @@
+source	measure_class	time	region	est_log2_TBI_vs_sham	lo	hi	n_tbi	n_sham	inference	median_tbi	median_sham	frac_tbi_below_sham_q10
+Fig2B western blot (per animal)	tissue level	4d	cortex	-0.960	-1.520	-0.400	4	4.000	two-group t on animals			
+Fig2B western blot (per animal)	tissue level	4d	hippocampus	-0.173	-0.345	-0.000	4	4.000	two-group t on animals			
+Fig2B western blot (per animal)	tissue level	4d	striatum	-0.319	-0.699	0.061	4	4.000	two-group t on animals			
+Fig3C per-cell TMEM119 IF in Iba1 cells	per-cell protein	4d	contusion edge	-2.003			99	40.000	descriptive (cells not attributed to animals)	64.927	260.313	0.919
+Fig3C per-cell TMEM119 IF in Iba1 cells	per-cell protein	4d	intermediate (~350 um)	-1.398			63	51.000	descriptive (cells not attributed to animals)	143.664	378.660	0.460
+Fig3C per-cell TMEM119 IF in Iba1 cells	per-cell protein	4d	distance (~700 um)	-0.623			58	63.000	descriptive (cells not attributed to animals)	158.383	243.852	0.345
+Fig3D per-cell TMEM119 IF in Iba1 cells	per-cell protein	7d	contusion edge	-2.039			100	31.000	descriptive (cells not attributed to animals)	67.537	277.602	0.790
+Fig3D per-cell TMEM119 IF in Iba1 cells	per-cell protein	7d	intermediate (~350 um)	-1.673			83	31.000	descriptive (cells not attributed to animals)	94.201	300.434	0.735
+Fig3D per-cell TMEM119 IF in Iba1 cells	per-cell protein	7d	distance (~700 um)	-1.026			59	30.000	descriptive (cells not attributed to animals)	139.344	283.763	0.644
+Fig4B per-cell TMEM119 IF by morphology	per-cell protein by state	4d	sham ramified				132		descriptive	265.566		
+Fig4B per-cell TMEM119 IF by morphology	per-cell protein by state	4d	sham hypertrophic				22		descriptive	271.445		
+Fig4B per-cell TMEM119 IF by morphology	per-cell protein by state	4d	sham ameboid				1		descriptive	0.000		
+Fig4B per-cell TMEM119 IF by morphology	per-cell protein by state	4d	TBI ramified				77		descriptive	143.664		
+Fig4B per-cell TMEM119 IF by morphology	per-cell protein by state	4d	TBI hypertrophic				81		descriptive	75.918		
+Fig4B per-cell TMEM119 IF by morphology	per-cell protein by state	4d	TBI ameboid				60		descriptive	49.772		
+Fig4C per-cell TMEM119 IF by morphology	per-cell protein by state	7d	sham ramified				85		descriptive	286.859		
+Fig4C per-cell TMEM119 IF by morphology	per-cell protein by state	7d	sham hypertrophic				6		descriptive	288.220		
+Fig4C per-cell TMEM119 IF by morphology	per-cell protein by state	7d	sham ameboid				1		descriptive	140.093		
+Fig4C per-cell TMEM119 IF by morphology	per-cell protein by state	7d	TBI ramified				151		descriptive	85.262		
+Fig4C per-cell TMEM119 IF by morphology	per-cell protein by state	7d	TBI hypertrophic				61		descriptive	114.477		
+Fig4C per-cell TMEM119 IF by morphology	per-cell protein by state	7d	TBI ameboid				30		descriptive	60.602		

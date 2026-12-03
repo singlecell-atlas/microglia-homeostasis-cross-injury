@@ -1,0 +1,9 @@
+programme	A	A_lo	A_hi	n
+homeo_microglia	1.372	0.9716	1.772	12
+mg_enriched_down	1.123	1.014	1.232	42
+dam_lipid	1.054	0.2795	1.829	11
+ifn_type1	0.6676	0.2097	1.126	11
+lipid_handling	0.8294	0.08191	1.577	11
+proliferation	0.5179	-0.1593	1.195	6
+oxphos_nuclear	0.4882	0.4169	0.5595	54
+ribosomal_proteins	-0.1027	-0.173	-0.03241	73

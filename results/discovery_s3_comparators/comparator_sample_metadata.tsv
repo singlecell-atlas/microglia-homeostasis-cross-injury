@@ -1,0 +1,49 @@
+study	lab	assay	chem	gsm	title	injury	model	tissue	side	timepoint	sex	age_wk	control_type	pooled	paired_same_animal	drug	eligible	exclude_reason
+GSE174574	Hao_GSE174574	scRNA	10x	GSM5319987	Brain Sham rep1	Control	MCAO	brain	ipsilateral	24h	unverified	6-8	sham	no	no	none	yes	
+GSE174574	Hao_GSE174574	scRNA	10x	GSM5319988	Brain Sham rep2	Control	MCAO	brain	ipsilateral	24h	unverified	6-8	sham	no	no	none	yes	
+GSE174574	Hao_GSE174574	scRNA	10x	GSM5319989	Brain Sham rep3	Control	MCAO	brain	ipsilateral	24h	unverified	6-8	sham	no	no	none	yes	
+GSE174574	Hao_GSE174574	scRNA	10x	GSM5319990	Brain MCAO rep1	Stroke	MCAO	brain	ipsilateral	24h	unverified	6-8	sham	no	no	none	yes	
+GSE174574	Hao_GSE174574	scRNA	10x	GSM5319991	Brain MCAO rep2	Stroke	MCAO	brain	ipsilateral	24h	unverified	6-8	sham	no	no	none	yes	
+GSE174574	Hao_GSE174574	scRNA	10x	GSM5319992	Brain MCAO rep3	Stroke	MCAO	brain	ipsilateral	24h	unverified	6-8	sham	no	no	none	yes	
+GSE245386	Lv_GSE245386	scRNA	10x_v3	GSM7841720	WTC1	Control	tMCAO_1h	left_hemisphere	ipsilateral	24h	male	8-10	sham	no	no	none	yes	
+GSE245386	Lv_GSE245386	scRNA	10x_v3	GSM7841721	WTC2	Control	tMCAO_1h	left_hemisphere	ipsilateral	24h	male	8-10	sham	no	no	none	yes	
+GSE245386	Lv_GSE245386	scRNA	10x_v3	GSM7841722	WTC3	Control	tMCAO_1h	left_hemisphere	ipsilateral	24h	male	8-10	sham	no	no	none	yes	
+GSE245386	Lv_GSE245386	scRNA	10x_v3	GSM7841723	WTM1	Stroke	tMCAO_1h	left_hemisphere	ipsilateral	24h	male	8-10	sham	no	no	none	yes	
+GSE245386	Lv_GSE245386	scRNA	10x_v3	GSM7841724	WTM2	Stroke	tMCAO_1h	left_hemisphere	ipsilateral	24h	male	8-10	sham	no	no	none	yes	
+GSE332910	Dong_GSE332910	snRNA	DNBelab_C4	GSM9755186	MCAO/R 0h-1 RNA	Stroke	tMCAO_R	striatum	ipsilateral	0h	unverified	unverified	sham	no	no	none	yes	
+GSE332910	Dong_GSE332910	snRNA	DNBelab_C4	GSM9755188	MCAO/R 0h-2 RNA	Stroke	tMCAO_R	striatum	ipsilateral	0h	unverified	unverified	sham	no	no	none	yes	
+GSE332910	Dong_GSE332910	snRNA	DNBelab_C4	GSM9755190	MCAO/R 0h-3 RNA	Stroke	tMCAO_R	striatum	ipsilateral	0h	unverified	unverified	sham	no	no	none	yes	
+GSE332910	Dong_GSE332910	snRNA	DNBelab_C4	GSM9755192	MCAO/R 24h-1 RNA	Stroke	tMCAO_R	striatum	ipsilateral	24h	unverified	unverified	sham	no	no	none	yes	
+GSE332910	Dong_GSE332910	snRNA	DNBelab_C4	GSM9755194	MCAO/R 24h-2 RNA	Stroke	tMCAO_R	striatum	ipsilateral	24h	unverified	unverified	sham	no	no	none	yes	
+GSE332910	Dong_GSE332910	snRNA	DNBelab_C4	GSM9755196	MCAO/R 24h-3 RNA	Stroke	tMCAO_R	striatum	ipsilateral	24h	unverified	unverified	sham	no	no	none	yes	
+GSE332910	Dong_GSE332910	snRNA	DNBelab_C4	GSM9755198	MCAO/R 7d-1 RNA	Stroke	tMCAO_R	striatum	ipsilateral	7d	unverified	unverified	sham	no	no	none	yes	
+GSE332910	Dong_GSE332910	snRNA	DNBelab_C4	GSM9755200	MCAO/R 7d-2 RNA	Stroke	tMCAO_R	striatum	ipsilateral	7d	unverified	unverified	sham	no	no	none	yes	
+GSE332910	Dong_GSE332910	snRNA	DNBelab_C4	GSM9755202	MCAO/R 7d-3 RNA	Stroke	tMCAO_R	striatum	ipsilateral	7d	unverified	unverified	sham	no	no	none	yes	
+GSE332910	Dong_GSE332910	snRNA	DNBelab_C4	GSM9755204	MCAO/R 14d-1 RNA	Stroke	tMCAO_R	striatum	ipsilateral	14d	unverified	unverified	sham	no	no	none	yes	
+GSE332910	Dong_GSE332910	snRNA	DNBelab_C4	GSM9755206	MCAO/R 14d-2 RNA	Stroke	tMCAO_R	striatum	ipsilateral	14d	unverified	unverified	sham	no	no	none	yes	
+GSE332910	Dong_GSE332910	snRNA	DNBelab_C4	GSM9755208	MCAO/R 14d-3 RNA	Stroke	tMCAO_R	striatum	ipsilateral	14d	unverified	unverified	sham	no	no	none	yes	
+GSE332910	Dong_GSE332910	snRNA	DNBelab_C4	GSM9755210	MCAO/R sham-1 RNA	Control	tMCAO_R	striatum	ipsilateral	sham	unverified	unverified	sham	no	no	none	yes	
+GSE332910	Dong_GSE332910	snRNA	DNBelab_C4	GSM9755212	MCAO/R sham-2 RNA	Control	tMCAO_R	striatum	ipsilateral	sham	unverified	unverified	sham	no	no	none	yes	
+GSE332910	Dong_GSE332910	snRNA	DNBelab_C4	GSM9755214	MCAO/R sham-3 RNA	Control	tMCAO_R	striatum	ipsilateral	sham	unverified	unverified	sham	no	no	none	yes	
+GSE349751	ZhangW_GSE349751	scRNA	10x_v3	GSM10100845	sham_1	Control	dMCAO	periinfarct_cortex	ipsilateral	3d	male	6-8	sham	yes_10	no	none	yes	
+GSE349751	ZhangW_GSE349751	scRNA	10x_v3	GSM10100846	sham_2	Control	dMCAO	periinfarct_cortex	ipsilateral	3d	male	6-8	sham	yes_10	no	none	yes	
+GSE349751	ZhangW_GSE349751	scRNA	10x_v3	GSM10100847	sham_3	Control	dMCAO	periinfarct_cortex	ipsilateral	3d	male	6-8	sham	yes_10	no	none	yes	
+GSE349751	ZhangW_GSE349751	scRNA	10x_v3	GSM10100848	vehicle_1	Stroke	dMCAO	periinfarct_cortex	ipsilateral	3d	male	6-8	sham	yes_10	no	vehicle_saline	yes	
+GSE349751	ZhangW_GSE349751	scRNA	10x_v3	GSM10100849	vehicle_2	Stroke	dMCAO	periinfarct_cortex	ipsilateral	3d	male	6-8	sham	yes_10	no	vehicle_saline	yes	
+GSE349751	ZhangW_GSE349751	scRNA	10x_v3	GSM10100850	vehicle_3	Stroke	dMCAO	periinfarct_cortex	ipsilateral	3d	male	6-8	sham	yes_10	no	vehicle_saline	yes	
+GSE319066	LiP_GSE319066	scRNA	BD_Rhapsody	GSM9509105	Sham-1	Control	tMCAO	brain	ipsilateral	sham	unverified	unverified	sham	no	no	Ms4a3-creERT2;Ai14 tamoxifen	yes	
+GSE319066	LiP_GSE319066	scRNA	BD_Rhapsody	GSM9509106	Sham-2	Control	tMCAO	brain	ipsilateral	sham	unverified	unverified	sham	no	no	Ms4a3-creERT2;Ai14 tamoxifen	yes	
+GSE319066	LiP_GSE319066	scRNA	BD_Rhapsody	GSM9509107	tMCAO-1d-1	Stroke	tMCAO	brain	ipsilateral	1d	unverified	unverified	sham	no	no	Ms4a3-creERT2;Ai14 tamoxifen	yes	
+GSE319066	LiP_GSE319066	scRNA	BD_Rhapsody	GSM9509108	tMCAO-1d-2	Stroke	tMCAO	brain	ipsilateral	1d	unverified	unverified	sham	no	no	Ms4a3-creERT2;Ai14 tamoxifen	yes	
+GSE319066	LiP_GSE319066	scRNA	BD_Rhapsody	GSM9509109	tMCAO-3d-1	Stroke	tMCAO	brain	ipsilateral	3d	unverified	unverified	sham	no	no	Ms4a3-creERT2;Ai14 tamoxifen	yes	
+GSE319066	LiP_GSE319066	scRNA	BD_Rhapsody	GSM9509110	tMCAO-3d-2	Stroke	tMCAO	brain	ipsilateral	3d	unverified	unverified	sham	no	no	Ms4a3-creERT2;Ai14 tamoxifen	yes	
+GSE226207	Ninkovic_GSE226207	scRNA	10x_v2v3	GSM7068147	Intact, bio rep 1	Control	stab_wound	cortex	ipsilateral	intact	male	8-12	intact	no	no	DMSO 2 d	yes	
+GSE226207	Ninkovic_GSE226207	scRNA	10x_v2v3	GSM7068152	Intact, bio rep 2	Control	stab_wound	cortex	ipsilateral	intact	male	8-12	intact	no	no	DMSO 2 d	yes	
+GSE226207	Ninkovic_GSE226207	scRNA	10x_v2v3	GSM7068156	Intact, bio rep 3	Control	stab_wound	cortex	ipsilateral	intact	male	8-12	intact	no	no	DMSO 4 d	yes	
+GSE226207	Ninkovic_GSE226207	scRNA	10x_v2v3	GSM7068157	Intact, bio rep 4	Control	stab_wound	cortex	ipsilateral	intact	male	8-12	intact	no	no	DMSO 4 d	yes	
+GSE226207	Ninkovic_GSE226207	scRNA	10x_v2v3	GSM7068159	Intact, bio rep 5	Control	stab_wound	cortex	ipsilateral	intact	male	8-12	intact	no	no	none	yes	
+GSE226207	Ninkovic_GSE226207	scRNA	10x_v2v3	GSM7068148	3dpi_CTRL, bio rep 1	StabWound	stab_wound	cortex	ipsilateral	3d	male	8-12	intact	no	no	DMSO 2 d	yes	
+GSE226207	Ninkovic_GSE226207	scRNA	10x_v2v3	GSM7068149	3dpi_CTRL, bio rep 2	StabWound	stab_wound	cortex	ipsilateral	3d	male	8-12	intact	no	no	DMSO 2 d	yes	
+GSE226207	Ninkovic_GSE226207	scRNA	10x_v2v3	GSM7068153	5dpi_CTRL, bio rep 1	StabWound	stab_wound	cortex	ipsilateral	5d	male	8-12	intact	no	no	DMSO 4 d	yes	
+GSE226207	Ninkovic_GSE226207	scRNA	10x_v2v3	GSM7068158	5dpi_CTRL, bio rep 2	StabWound	stab_wound	cortex	ipsilateral	5d	male	8-12	intact	no	no	DMSO 4 d	yes	
+GSE226207	Ninkovic_GSE226207	scRNA	10x_v2v3	GSM7068160	5dpi_CTRL, bio rep 3	StabWound	stab_wound	cortex	ipsilateral	5d	male	8-12	intact	no	no	DMSO 4 d	yes	

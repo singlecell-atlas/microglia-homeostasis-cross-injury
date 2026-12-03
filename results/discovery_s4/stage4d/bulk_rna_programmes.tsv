@@ -1,0 +1,111 @@
+programme	est	lo	hi	n_inj	n_ctl	sex_adj_est	sex_adj_lo	sex_adj_hi	dataset	reading	pc_a_IP_enrichment_median_log2	tx_mapped_frac
+homeo_microglia	-0.8156	-1.0421	-0.5890	10	10	-0.8156	-1.0443	-0.5868	GSE225110_Microglia_IP_3days	ribosome-bound homeostatic mRNA reduced	4.7297	
+homeo_astrocyte	-0.5257	-0.7710	-0.2805	10	10	-0.5257	-0.7568	-0.2946	GSE225110_Microglia_IP_3days		4.7297	
+homeo_oligodendrocyte	-0.2709	-0.5175	-0.0244	10	10	-0.2709	-0.5255	-0.0163	GSE225110_Microglia_IP_3days		4.7297	
+homeo_opc	0.3750	0.2105	0.5395	10	10	0.3750	0.2062	0.5438	GSE225110_Microglia_IP_3days		4.7297	
+homeo_endothelial_bbb	-0.3171	-0.4993	-0.1349	10	10	-0.3171	-0.5031	-0.1311	GSE225110_Microglia_IP_3days		4.7297	
+homeo_pericyte	0.0394	-0.1822	0.2610	10	10	0.0394	-0.1848	0.2636	GSE225110_Microglia_IP_3days		4.7297	
+homeo_neuron_synaptic	-1.0444	-1.4308	-0.6581	10	10	-1.0444	-1.4106	-0.6782	GSE225110_Microglia_IP_3days		4.7297	
+ifn_type1	3.0263	2.1975	3.8551	10	10	3.0263	2.2047	3.8479	GSE225110_Microglia_IP_3days		4.7297	
+nfkb_cytokine	1.2882	1.0052	1.5711	10	10	1.2882	0.9995	1.5768	GSE225110_Microglia_IP_3days		4.7297	
+mhc2_antigen	-0.6325	-1.2188	-0.0462	10	10	-0.6325	-1.1864	-0.0787	GSE225110_Microglia_IP_3days		4.7297	
+complement	0.9523	0.5935	1.3112	10	10	0.9523	0.5823	1.3223	GSE225110_Microglia_IP_3days		4.7297	
+dam_lipid	2.0873	1.5918	2.5829	10	10	2.0873	1.5765	2.5981	GSE225110_Microglia_IP_3days		4.7297	
+reactive_astro_pan	1.3126	0.8848	1.7403	10	10	1.3126	0.8711	1.7541	GSE225110_Microglia_IP_3days		4.7297	
+proliferation	1.7796	1.2505	2.3087	10	10	1.7796	1.2436	2.3156	GSE225110_Microglia_IP_3days		4.7297	
+ribosome_biogenesis	0.0549	-0.1172	0.2270	10	10	0.0549	-0.1140	0.2238	GSE225110_Microglia_IP_3days		4.7297	
+heat_shock	0.1538	-0.0102	0.3178	10	10	0.1538	-0.0150	0.3226	GSE225110_Microglia_IP_3days		4.7297	
+er_stress_upr	0.4812	0.2494	0.7129	10	10	0.4812	0.2652	0.6972	GSE225110_Microglia_IP_3days		4.7297	
+isr_atf4	0.7125	0.4841	0.9410	10	10	0.7125	0.4843	0.9408	GSE225110_Microglia_IP_3days		4.7297	
+glycolysis	0.6518	0.4860	0.8176	10	10	0.6518	0.4805	0.8230	GSE225110_Microglia_IP_3days		4.7297	
+cholesterol_synthesis	-0.0662	-0.1975	0.0650	10	10	-0.0662	-0.1990	0.0666	GSE225110_Microglia_IP_3days		4.7297	
+lipid_handling	1.4636	1.1240	1.8031	10	10	1.4636	1.1196	1.8075	GSE225110_Microglia_IP_3days		4.7297	
+dissociation_ieg	-0.1414	-0.4549	0.1722	10	10	-0.1414	-0.4391	0.1563	GSE225110_Microglia_IP_3days		4.7297	
+homeo_microglia	-0.3388	-0.5005	-0.1772	11	9	-0.3375	-0.5053	-0.1698	GSE225110_Microglia_IP_4hours	ribosome-bound homeostatic mRNA reduced	4.8449	
+homeo_astrocyte	-0.0078	-0.5485	0.5328	11	9	0.0248	-0.5116	0.5612	GSE225110_Microglia_IP_4hours		4.8449	
+homeo_oligodendrocyte	-0.0551	-0.4488	0.3387	11	9	-0.0372	-0.4360	0.3616	GSE225110_Microglia_IP_4hours		4.8449	
+homeo_opc	0.1199	-0.1637	0.4035	11	9	0.1418	-0.1308	0.4144	GSE225110_Microglia_IP_4hours		4.8449	
+homeo_endothelial_bbb	0.1461	0.0002	0.2919	11	9	0.1561	0.0134	0.2988	GSE225110_Microglia_IP_4hours		4.8449	
+homeo_pericyte	-0.0988	-0.3522	0.1546	11	9	-0.0884	-0.3463	0.1694	GSE225110_Microglia_IP_4hours		4.8449	
+homeo_neuron_synaptic	0.0039	-0.6285	0.6363	11	9	0.0416	-0.5865	0.6697	GSE225110_Microglia_IP_4hours		4.8449	
+ifn_type1	0.3883	-0.0180	0.7945	11	9	0.3448	-0.0144	0.7041	GSE225110_Microglia_IP_4hours		4.8449	
+nfkb_cytokine	1.7717	1.2062	2.3373	11	9	1.7507	1.1731	2.3282	GSE225110_Microglia_IP_4hours		4.8449	
+mhc2_antigen	-0.0397	-0.3393	0.2599	11	9	-0.0255	-0.3282	0.2771	GSE225110_Microglia_IP_4hours		4.8449	
+complement	0.2761	0.1477	0.4045	11	9	0.2625	0.1487	0.3763	GSE225110_Microglia_IP_4hours		4.8449	
+dam_lipid	0.7236	0.5321	0.9151	11	9	0.7121	0.5220	0.9021	GSE225110_Microglia_IP_4hours		4.8449	
+reactive_astro_pan	0.9642	0.6948	1.2336	11	9	0.9623	0.6827	1.2419	GSE225110_Microglia_IP_4hours		4.8449	
+proliferation	-0.0569	-0.4875	0.3738	11	9	-0.0933	-0.5003	0.3136	GSE225110_Microglia_IP_4hours		4.8449	
+ribosome_biogenesis	0.4567	0.2745	0.6389	11	9	0.4569	0.2677	0.6462	GSE225110_Microglia_IP_4hours		4.8449	
+heat_shock	2.1540	1.5845	2.7235	11	9	2.1354	1.5515	2.7193	GSE225110_Microglia_IP_4hours		4.8449	
+er_stress_upr	0.0833	-0.0132	0.1797	11	9	0.0779	-0.0185	0.1743	GSE225110_Microglia_IP_4hours		4.8449	
+isr_atf4	1.4329	1.1339	1.7319	11	9	1.4223	1.1165	1.7282	GSE225110_Microglia_IP_4hours		4.8449	
+glycolysis	0.6142	0.4131	0.8153	11	9	0.6201	0.4135	0.8268	GSE225110_Microglia_IP_4hours		4.8449	
+cholesterol_synthesis	0.2087	0.0209	0.3964	11	9	0.2101	0.0152	0.4050	GSE225110_Microglia_IP_4hours		4.8449	
+lipid_handling	0.5630	0.4092	0.7169	11	9	0.5503	0.4042	0.6964	GSE225110_Microglia_IP_4hours		4.8449	
+dissociation_ieg	1.8848	1.2539	2.5157	11	9	1.8984	1.2467	2.5500	GSE225110_Microglia_IP_4hours		4.8449	
+homeo_microglia	1.0598	0.7995	1.3202	16	16	1.0598	0.7947	1.3250	GSE225110_Astrocyte_IP_3days		2.5308	
+homeo_astrocyte	-0.2555	-0.3646	-0.1464	16	16	-0.2555	-0.3663	-0.1447	GSE225110_Astrocyte_IP_3days	ribosome-bound homeostatic mRNA reduced	2.5308	
+homeo_oligodendrocyte	-0.0770	-0.3314	0.1774	16	16	-0.0770	-0.3353	0.1813	GSE225110_Astrocyte_IP_3days		2.5308	
+homeo_opc	0.0436	-0.0544	0.1416	16	16	0.0436	-0.0554	0.1426	GSE225110_Astrocyte_IP_3days		2.5308	
+homeo_endothelial_bbb	-0.1009	-0.1976	-0.0042	16	16	-0.1009	-0.1993	-0.0025	GSE225110_Astrocyte_IP_3days		2.5308	
+homeo_pericyte	-0.2447	-0.4092	-0.0802	16	16	-0.2447	-0.4110	-0.0783	GSE225110_Astrocyte_IP_3days		2.5308	
+homeo_neuron_synaptic	-0.4392	-0.8073	-0.0711	16	16	-0.4392	-0.8113	-0.0671	GSE225110_Astrocyte_IP_3days		2.5308	
+ifn_type1	1.5141	1.1977	1.8305	16	16	1.5141	1.2071	1.8212	GSE225110_Astrocyte_IP_3days		2.5308	
+nfkb_cytokine	0.8919	0.6649	1.1188	16	16	0.8919	0.6632	1.1205	GSE225110_Astrocyte_IP_3days		2.5308	
+mhc2_antigen	2.0632	1.5591	2.5673	16	16	2.0632	1.5701	2.5562	GSE225110_Astrocyte_IP_3days		2.5308	
+complement	2.3380	1.8828	2.7932	16	16	2.3380	1.8811	2.7950	GSE225110_Astrocyte_IP_3days		2.5308	
+dam_lipid	1.7132	1.3319	2.0945	16	16	1.7132	1.3301	2.0963	GSE225110_Astrocyte_IP_3days		2.5308	
+reactive_astro_pan	2.4814	2.0344	2.9283	16	16	2.4814	2.0296	2.9331	GSE225110_Astrocyte_IP_3days		2.5308	
+proliferation	1.8761	1.5217	2.2305	16	16	1.8761	1.5233	2.2289	GSE225110_Astrocyte_IP_3days		2.5308	
+ribosome_biogenesis	0.2012	0.0615	0.3408	16	16	0.2012	0.0602	0.3422	GSE225110_Astrocyte_IP_3days		2.5308	
+heat_shock	0.7131	0.5193	0.9068	16	16	0.7131	0.5157	0.9104	GSE225110_Astrocyte_IP_3days		2.5308	
+er_stress_upr	0.4728	0.3074	0.6382	16	16	0.4728	0.3056	0.6400	GSE225110_Astrocyte_IP_3days		2.5308	
+isr_atf4	0.4531	0.3369	0.5692	16	16	0.4531	0.3375	0.5687	GSE225110_Astrocyte_IP_3days		2.5308	
+glycolysis	0.3661	0.2449	0.4873	16	16	0.3661	0.2462	0.4861	GSE225110_Astrocyte_IP_3days		2.5308	
+cholesterol_synthesis	-0.6271	-0.7626	-0.4916	16	16	-0.6271	-0.7651	-0.4891	GSE225110_Astrocyte_IP_3days		2.5308	
+lipid_handling	0.8801	0.6696	1.0906	16	16	0.8801	0.6669	1.0933	GSE225110_Astrocyte_IP_3days		2.5308	
+dissociation_ieg	0.3847	0.1590	0.6104	16	16	0.3847	0.1561	0.6133	GSE225110_Astrocyte_IP_3days		2.5308	
+homeo_microglia	-0.0653	-0.2187	0.0882	20	12	-0.0739	-0.2310	0.0833	GSE225110_Astrocyte_IP_4hours		2.7302	
+homeo_astrocyte	-0.0248	-0.1255	0.0760	20	12	-0.0114	-0.1107	0.0878	GSE225110_Astrocyte_IP_4hours	not reduced	2.7302	
+homeo_oligodendrocyte	0.1147	-0.1230	0.3524	20	12	0.1177	-0.1275	0.3629	GSE225110_Astrocyte_IP_4hours		2.7302	
+homeo_opc	-0.0197	-0.0967	0.0573	20	12	-0.0203	-0.0998	0.0592	GSE225110_Astrocyte_IP_4hours		2.7302	
+homeo_endothelial_bbb	-0.0225	-0.1312	0.0861	20	12	-0.0381	-0.1442	0.0680	GSE225110_Astrocyte_IP_4hours		2.7302	
+homeo_pericyte	-0.1389	-0.3320	0.0543	20	12	-0.1582	-0.3525	0.0360	GSE225110_Astrocyte_IP_4hours		2.7302	
+homeo_neuron_synaptic	0.0588	-0.2454	0.3631	20	12	0.0579	-0.2561	0.3720	GSE225110_Astrocyte_IP_4hours		2.7302	
+ifn_type1	0.2502	0.0462	0.4541	20	12	0.2758	0.0739	0.4777	GSE225110_Astrocyte_IP_4hours		2.7302	
+nfkb_cytokine	0.6506	0.3414	0.9598	20	12	0.7126	0.4281	0.9971	GSE225110_Astrocyte_IP_4hours		2.7302	
+mhc2_antigen	0.3586	-0.0427	0.7600	20	12	0.3444	-0.0685	0.7574	GSE225110_Astrocyte_IP_4hours		2.7302	
+complement	0.0314	-0.1987	0.2615	20	12	0.0240	-0.2129	0.2609	GSE225110_Astrocyte_IP_4hours		2.7302	
+dam_lipid	0.0705	-0.0789	0.2199	20	12	0.0656	-0.0882	0.2194	GSE225110_Astrocyte_IP_4hours		2.7302	
+reactive_astro_pan	0.6861	0.4145	0.9577	20	12	0.7075	0.4316	0.9834	GSE225110_Astrocyte_IP_4hours		2.7302	
+proliferation	0.1892	-0.1629	0.5412	20	12	0.2145	-0.1440	0.5731	GSE225110_Astrocyte_IP_4hours		2.7302	
+ribosome_biogenesis	0.1794	0.0879	0.2709	20	12	0.1752	0.0813	0.2692	GSE225110_Astrocyte_IP_4hours		2.7302	
+heat_shock	1.2882	0.9728	1.6035	20	12	1.2489	0.9365	1.5613	GSE225110_Astrocyte_IP_4hours		2.7302	
+er_stress_upr	0.2477	0.0812	0.4141	20	12	0.2210	0.0608	0.3812	GSE225110_Astrocyte_IP_4hours		2.7302	
+isr_atf4	0.9067	0.7526	1.0607	20	12	0.8932	0.7373	1.0491	GSE225110_Astrocyte_IP_4hours		2.7302	
+glycolysis	0.1198	0.0409	0.1987	20	12	0.1181	0.0367	0.1994	GSE225110_Astrocyte_IP_4hours		2.7302	
+cholesterol_synthesis	0.2038	0.0748	0.3329	20	12	0.2112	0.0791	0.3433	GSE225110_Astrocyte_IP_4hours		2.7302	
+lipid_handling	0.0375	-0.0104	0.0854	20	12	0.0401	-0.0090	0.0892	GSE225110_Astrocyte_IP_4hours		2.7302	
+dissociation_ieg	1.4502	1.1422	1.7582	20	12	1.4665	1.1508	1.7822	GSE225110_Astrocyte_IP_4hours		2.7302	
+homeo_microglia	0.0241	-0.0386	0.0867	12	12				GSE283556_microglia_8mo_CCI			1919461426.1830
+homeo_astrocyte	-0.2802	-0.6832	0.1229	12	12				GSE283556_microglia_8mo_CCI			1919461426.1830
+homeo_oligodendrocyte	-0.0220	-0.1823	0.1383	12	12				GSE283556_microglia_8mo_CCI			1919461426.1830
+homeo_opc	-0.2455	-0.6175	0.1265	12	12				GSE283556_microglia_8mo_CCI			1919461426.1830
+homeo_endothelial_bbb	0.4817	0.0082	0.9552	12	12				GSE283556_microglia_8mo_CCI			1919461426.1830
+homeo_pericyte	0.3115	-0.1224	0.7455	12	12				GSE283556_microglia_8mo_CCI			1919461426.1830
+homeo_neuron_synaptic	0.0293	-0.2606	0.3193	12	12				GSE283556_microglia_8mo_CCI			1919461426.1830
+ifn_type1	-0.0633	-0.3643	0.2377	12	12				GSE283556_microglia_8mo_CCI			1919461426.1830
+nfkb_cytokine	0.0274	-0.3172	0.3719	12	12				GSE283556_microglia_8mo_CCI			1919461426.1830
+mhc2_antigen	0.1075	-0.2982	0.5132	12	12				GSE283556_microglia_8mo_CCI			1919461426.1830
+complement	0.0838	-0.1065	0.2741	12	12				GSE283556_microglia_8mo_CCI			1919461426.1830
+dam_lipid	0.1810	-0.0398	0.4018	12	12				GSE283556_microglia_8mo_CCI			1919461426.1830
+reactive_astro_pan	-0.0459	-0.4634	0.3717	12	12				GSE283556_microglia_8mo_CCI			1919461426.1830
+proliferation	0.1395	-0.0760	0.3550	12	12				GSE283556_microglia_8mo_CCI			1919461426.1830
+ribosome_biogenesis	0.0157	-0.1277	0.1590	12	12				GSE283556_microglia_8mo_CCI			1919461426.1830
+heat_shock	-0.0440	-0.3518	0.2637	12	12				GSE283556_microglia_8mo_CCI			1919461426.1830
+er_stress_upr	0.0192	-0.1175	0.1558	12	12				GSE283556_microglia_8mo_CCI			1919461426.1830
+isr_atf4	0.2331	0.0071	0.4592	12	12				GSE283556_microglia_8mo_CCI			1919461426.1830
+glycolysis	0.1092	-0.0082	0.2266	12	12				GSE283556_microglia_8mo_CCI			1919461426.1830
+cholesterol_synthesis	0.1250	-0.0677	0.3177	12	12				GSE283556_microglia_8mo_CCI			1919461426.1830
+lipid_handling	0.1520	-0.0209	0.3250	12	12				GSE283556_microglia_8mo_CCI			1919461426.1830
+dissociation_ieg	0.3518	-0.1000	0.8036	12	12				GSE283556_microglia_8mo_CCI			1919461426.1830

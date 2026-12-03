@@ -1,0 +1,11 @@
+dataset	programme	est	lo	hi	n_inj	n_ctl
+GSE225110_Astrocyte_IP_4hours	reactive_astro_pan	0.6861	0.4145	0.9577	20	12
+GSE225110_Astrocyte_IP_4hours	nfkb_cytokine	0.6506	0.3414	0.9598	20	12
+GSE225110_Astrocyte_IP_4hours	ifn_type1	0.2502	0.0462	0.4541	20	12
+GSE225110_Astrocyte_IP_4hours	mhc2_antigen	0.3586	-0.0427	0.76	20	12
+GSE225110_Astrocyte_IP_4hours	homeo_astrocyte	-0.0248	-0.1255	0.076	20	12
+GSE225110_Astrocyte_IP_3days	reactive_astro_pan	2.4814	2.0344	2.9283	16	16
+GSE225110_Astrocyte_IP_3days	nfkb_cytokine	0.8919	0.6649	1.1188	16	16
+GSE225110_Astrocyte_IP_3days	ifn_type1	1.5141	1.1977	1.8305	16	16
+GSE225110_Astrocyte_IP_3days	mhc2_antigen	2.0632	1.5591	2.5673	16	16
+GSE225110_Astrocyte_IP_3days	homeo_astrocyte	-0.2555	-0.3646	-0.1464	16	16

@@ -1,0 +1,8 @@
+tp	contrast	quantity	est	lo	hi	n_cci	n_sham	reading
+3h	CCI_ipsi_minus_sham_ipsi	p2y12_med	-0.1112	-0.2342	0.0118	3	3	not reduced
+1d	CCI_ipsi_minus_sham_ipsi	p2y12_med	-0.0345	-0.1405	0.0715	3	3	not reduced
+2d	CCI_ipsi_minus_sham_ipsi	p2y12_med	0.0556	-0.1953	0.3065	3	3	not reduced
+7d	CCI_ipsi_minus_sham_ipsi	p2y12_med	-0.1628	-0.5163	0.1906	3	3	inconclusive
+14d	CCI_ipsi_minus_sham_ipsi	p2y12_med	-0.07	-0.3649	0.225	3	3	inconclusive
+21d	CCI_ipsi_minus_sham_ipsi	p2y12_med	0.0489	-0.1961	0.2939	3	3	not reduced
+28d	CCI_ipsi_minus_sham_ipsi	p2y12_med	0.0346	-0.0584	0.1276	4	2	not reduced

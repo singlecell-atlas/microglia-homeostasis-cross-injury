@@ -1,0 +1,106 @@
+study	lab	assay	chem	gsm	title	injury	model	tissue	side	timepoint	sex	age_wk	control_type	pooled	paired_same_animal	drug	eligible	exclude_reason
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326331	24 hours male CCI+HS replicate 1	TBI	CCI+HS	cortex_hippocampus	ipsilateral	24h	male	12-15	naive	no	no	none	yes	
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326332	24 hours male CCI replicate (ipsilateral) 1	TBI	CCI	cortex_hippocampus	ipsilateral	24h	male	12-15	naive	no	no	none	yes	
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326333	24 hours male Naïve replicate 1	Control	naive	cortex_hippocampus	ipsilateral	24h	male	12-15	naive	no	no	none	yes	
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326334	24 hours male CCI Replicate (ipsilateral) 2	TBI	CCI	cortex_hippocampus	ipsilateral	24h	male	12-15	naive	no	no	none	yes	
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326335	24 hours male CCI + HS replicate 2	TBI	CCI+HS	cortex_hippocampus	ipsilateral	24h	male	12-15	naive	no	no	none	yes	
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326336	24 hours male  Naïve replicate 2	Control	naive	cortex_hippocampus	ipsilateral	24h	male	12-15	naive	no	no	none	yes	
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326337	24 hours male repetitive closed head tbi replicate 1	TBI	rCHI	cortex_hippocampus	ipsilateral	24h	male	12-15	naive	no	no	none	yes	
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326338	24 hours male Naïve replicate 3	Control	naive	cortex_hippocampus	ipsilateral	24h	male	12-15	naive	no	no	none	yes	
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326339	24 hours male repetitive closed head tbi replicate 2	TBI	rCHI	cortex_hippocampus	ipsilateral	24h	male	12-15	naive	no	no	none	yes	
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326340	24 hours male repetitive closed head tbi replicate 3	TBI	rCHI	cortex_hippocampus	ipsilateral	24h	male	12-15	naive	no	no	none	yes	
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326341	24 hours male CCI+ HS replicate 3	TBI	CCI+HS	cortex_hippocampus	ipsilateral	24h	male	12-15	naive	no	no	none	yes	
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326342	24 hours male CCI replicate (ipsilateral) 3	TBI	CCI	cortex_hippocampus	ipsilateral	24h	male	12-15	naive	no	no	none	yes	
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326343	24 hours male Naïve replicate 4	Control	naive	cortex_hippocampus	ipsilateral	24h	male	12-15	naive	no	no	none	yes	
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326344	24 hours male CCI ipisilateral replicate  4	TBI	CCI	cortex_hippocampus	ipsilateral	24h	male	12-15	naive	no	no	none	yes	
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326345	24 hours male CCI contralateral replicate 1  (same mouse as ipsilateral replicate 4)	TBI	CCI	cortex_hippocampus	contralateral	24h	male	12-15	naive	no	yes	none	no	same animal as another library: not an independent replicate
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326346	24 hours male  CCI ipsilateral replicate 5	TBI	CCI	cortex_hippocampus	ipsilateral	24h	male	12-15	naive	no	no	none	yes	
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326347	24 hours male CCI contralateral replicate 2  (same mouse as ipsilateral replicate 5)	TBI	CCI	cortex_hippocampus	contralateral	24h	male	12-15	naive	no	yes	none	no	same animal as another library: not an independent replicate
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326348	24 hours male CCI ipsilateral replicate 6	TBI	CCI	cortex_hippocampus	ipsilateral	24h	male	12-15	naive	no	no	none	yes	
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326349	24 hours male CCI contralateral replicate 3  (same mouse as ipsilateral replicate 6)	TBI	CCI	cortex_hippocampus	contralateral	24h	male	12-15	naive	no	yes	none	no	same animal as another library: not an independent replicate
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326350	24 hours female CCI ipsilateral replicate 1	TBI	CCI	cortex_hippocampus	ipsilateral	24h	female	12-15	naive	no	no	none	yes	
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326351	24 hours female CCI ipsilateral replicate 2	TBI	CCI	cortex_hippocampus	ipsilateral	24h	female	12-15	naive	no	no	none	yes	
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326352	24 hours female CCI ipsilateral replicate 3	TBI	CCI	cortex_hippocampus	ipsilateral	24h	female	12-15	naive	no	no	none	yes	
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326353	24 hours male Naïve replicate 5	Control	naive	cortex_hippocampus	ipsilateral	24h	male	12-15	naive	no	no	none	yes	
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326354	24 hours male Naïve replicate 6	Control	naive	cortex_hippocampus	ipsilateral	24h	male	12-15	naive	no	no	none	yes	
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326355	24 hours male Naïve replicate 7	Control	naive	cortex_hippocampus	ipsilateral	24h	male	12-15	naive	no	no	none	yes	
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326356	24 hours female Naïve replicate 1	Control	naive	cortex_hippocampus	ipsilateral	24h	female	12-15	naive	no	no	none	yes	
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326357	24 hours female Naïve replicate 2	Control	naive	cortex_hippocampus	ipsilateral	24h	female	12-15	naive	no	no	none	yes	
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326358	24 hours female Naïve replicate 3	Control	naive	cortex_hippocampus	ipsilateral	24h	female	12-15	naive	no	no	none	yes	
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326359	6 month male CCI replicate 1	TBI	CCI	cortex_hippocampus	ipsilateral	6mo	male	12-15	naive	no	no	none	no	no contemporaneous naive control at this timepoint
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326360	6 month male CCI replicate 2	TBI	CCI	cortex_hippocampus	ipsilateral	6mo	male	12-15	naive	no	no	none	no	no contemporaneous naive control at this timepoint
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326361	6 month male CCI replicate 3	TBI	CCI	cortex_hippocampus	ipsilateral	6mo	male	12-15	naive	no	no	none	no	no contemporaneous naive control at this timepoint
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326362	6 month male CCI replicate 4	TBI	CCI	cortex_hippocampus	ipsilateral	6mo	male	12-15	naive	no	no	none	no	no contemporaneous naive control at this timepoint
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326363	7 day male CCI replicate 1	TBI	CCI	cortex_hippocampus	ipsilateral	7d	male	12-15	naive	no	no	none	no	no contemporaneous naive control at this timepoint
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326364	7 day male CCI replicate 2	TBI	CCI	cortex_hippocampus	ipsilateral	7d	male	12-15	naive	no	no	none	no	no contemporaneous naive control at this timepoint
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326365	7 day male CCI replicate 3	TBI	CCI	cortex_hippocampus	ipsilateral	7d	male	12-15	naive	no	no	none	no	no contemporaneous naive control at this timepoint
+GSE269748	Jha_Pitt	scRNA	10x_v3.1	GSM8326366	7 day male CCI replicate 4	TBI	CCI	cortex_hippocampus	ipsilateral	7d	male	12-15	naive	no	no	none	no	no contemporaneous naive control at this timepoint
+GSE271769	Ramchandran_MCW	scRNA	10x_fixed	GSM8384860	Post-TBI day 1 biological replicate 1, scRNAseq	TBI	closed_skull_CCI	cortex	ipsilateral	D1	male	14	uninjured	no	no	none	yes	
+GSE271769	Ramchandran_MCW	scRNA	10x_fixed	GSM8384861	Post-TBI day 1 biological replicate 2, scRNAseq	TBI	closed_skull_CCI	cortex	ipsilateral	D1	male	14	uninjured	no	no	none	yes	
+GSE271769	Ramchandran_MCW	scRNA	10x_fixed	GSM8384862	Post-TBI day 1 biological replicate 3, scRNAseq	TBI	closed_skull_CCI	cortex	ipsilateral	D1	male	14	uninjured	no	no	none	yes	
+GSE271769	Ramchandran_MCW	scRNA	10x_fixed	GSM8384863	Post-TBI day 1 biological replicate 4, scRNAseq	TBI	closed_skull_CCI	cortex	ipsilateral	D1	male	14	uninjured	no	no	none	yes	
+GSE271769	Ramchandran_MCW	scRNA	10x_fixed	GSM8384864	Post-TBI day 7 biological replicate 1, scRNAseq	TBI	closed_skull_CCI	cortex	ipsilateral	D7	male	14	uninjured	no	no	none	yes	
+GSE271769	Ramchandran_MCW	scRNA	10x_fixed	GSM8384865	Post-TBI day 7 biological replicate 2, scRNAseq	TBI	closed_skull_CCI	cortex	ipsilateral	D7	male	14	uninjured	no	no	none	yes	
+GSE271769	Ramchandran_MCW	scRNA	10x_fixed	GSM8384866	Post-TBI day 7 biological replicate 3, scRNAseq	TBI	closed_skull_CCI	cortex	ipsilateral	D7	male	14	uninjured	no	no	none	yes	
+GSE271769	Ramchandran_MCW	scRNA	10x_fixed	GSM8384867	Post-TBI day 7 biological replicate 4, scRNAseq	TBI	closed_skull_CCI	cortex	ipsilateral	D7	male	14	uninjured	no	no	none	yes	
+GSE271769	Ramchandran_MCW	scRNA	10x_fixed	GSM8384868	Post-TBI day 28 biological replicate 1, scRNAseq	TBI	closed_skull_CCI	cortex	ipsilateral	D28	male	14	uninjured	no	no	none	yes	
+GSE271769	Ramchandran_MCW	scRNA	10x_fixed	GSM8384869	Post-TBI day 28 biological replicate 2, scRNAseq	TBI	closed_skull_CCI	cortex	ipsilateral	D28	male	14	uninjured	no	no	none	yes	
+GSE271769	Ramchandran_MCW	scRNA	10x_fixed	GSM8384870	Post-TBI day 28 biological replicate 3, scRNAseq	TBI	closed_skull_CCI	cortex	ipsilateral	D28	male	14	uninjured	no	no	none	yes	
+GSE271769	Ramchandran_MCW	scRNA	10x_fixed	GSM8384871	Post-TBI day 28 biological replicate 4, scRNAseq	TBI	closed_skull_CCI	cortex	ipsilateral	D28	male	14	uninjured	no	no	none	yes	
+GSE271769	Ramchandran_MCW	scRNA	10x_fixed	GSM8384872	No-TBI biological replicate 1, scRNAseq	Control	naive	cortex	ipsilateral	control	male	14	uninjured	no	no	none	yes	
+GSE271769	Ramchandran_MCW	scRNA	10x_fixed	GSM8384873	No-TBI biological replicate 2, scRNAseq	Control	naive	cortex	ipsilateral	control	male	14	uninjured	no	no	none	yes	
+GSE271769	Ramchandran_MCW	scRNA	10x_fixed	GSM8384874	No-TBI biological replicate 3, scRNAseq	Control	naive	cortex	ipsilateral	control	male	14	uninjured	no	no	none	yes	
+GSE271769	Ramchandran_MCW	scRNA	10x_fixed	GSM8384875	No-TBI biological replicate 4, scRNAseq	Control	naive	cortex	ipsilateral	control	male	14	uninjured	no	no	none	yes	
+GSE277487	Ji_Petretto	snRNA	10x	GSM8523257	Mouse_STBI_group1_1	TBI	severe_CCI	cortex	ipsilateral	6h	male	8	uninjured	no	no	none	yes	
+GSE277487	Ji_Petretto	snRNA	10x	GSM8523258	Mouse_STBI_group1_2	TBI	severe_CCI	cortex	ipsilateral	6h	male	8	uninjured	no	no	none	yes	
+GSE277487	Ji_Petretto	snRNA	10x	GSM8523259	Mouse_STBI_group1_3	TBI	severe_CCI	cortex	ipsilateral	6h	male	8	uninjured	no	no	none	yes	
+GSE277487	Ji_Petretto	snRNA	10x	GSM8523260	Mouse_STBI_group2_1	TBI	severe_CCI	cortex	ipsilateral	D2	male	8	uninjured	no	no	none	yes	
+GSE277487	Ji_Petretto	snRNA	10x	GSM8523261	Mouse_STBI_group2_2	TBI	severe_CCI	cortex	ipsilateral	D2	male	8	uninjured	no	no	none	yes	
+GSE277487	Ji_Petretto	snRNA	10x	GSM8523262	Mouse_STBI_group2_3	TBI	severe_CCI	cortex	ipsilateral	D2	male	8	uninjured	no	no	none	yes	
+GSE277487	Ji_Petretto	snRNA	10x	GSM8523263	Mouse_STBI_group3_1	TBI	severe_CCI	cortex	ipsilateral	D4	male	8	uninjured	no	no	none	yes	
+GSE277487	Ji_Petretto	snRNA	10x	GSM8523264	Mouse_STBI_group3_2	TBI	severe_CCI	cortex	ipsilateral	D4	male	8	uninjured	no	no	none	yes	
+GSE277487	Ji_Petretto	snRNA	10x	GSM8523265	Mouse_STBI_group3_3	TBI	severe_CCI	cortex	ipsilateral	D4	male	8	uninjured	no	no	none	yes	
+GSE277487	Ji_Petretto	snRNA	10x	GSM8523266	Mouse_Ctrl_1	Control	naive	cortex	ipsilateral	control	male	8	uninjured	no	no	none	yes	
+GSE277487	Ji_Petretto	snRNA	10x	GSM8523267	Mouse_Ctrl_2	Control	naive	cortex	ipsilateral	control	male	8	uninjured	no	no	none	yes	
+GSE277487	Ji_Petretto	snRNA	10x	GSM8523268	Mouse_Ctrl_3	Control	naive	cortex	ipsilateral	control	male	8	uninjured	no	no	none	yes	
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887377	cortex,24h,T4,rep1	T4_ARM	mild_TBI	cortex	ipsilateral	24h	male	10	sham	no	no	T4	no	drug arm (T4): not a Control vs TBI contrast
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887378	cortex,24h,T4,rep2	T4_ARM	mild_TBI	cortex	ipsilateral	24h	male	10	sham	no	no	T4	no	drug arm (T4): not a Control vs TBI contrast
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887379	cortex,24h,T4,rep3	T4_ARM	mild_TBI	cortex	ipsilateral	24h	male	10	sham	no	no	T4	no	drug arm (T4): not a Control vs TBI contrast
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887380	cortex,24h,TBI,rep1	TBI	mild_TBI	cortex	ipsilateral	24h	male	10	sham	no	no	none	no	no sham at this timepoint in the deposit
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887381	cortex,24h,TBI,rep2	TBI	mild_TBI	cortex	ipsilateral	24h	male	10	sham	no	no	none	no	no sham at this timepoint in the deposit
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887382	cortex,24h,TBI,rep3	TBI	mild_TBI	cortex	ipsilateral	24h	male	10	sham	no	no	none	no	no sham at this timepoint in the deposit
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887383	cortex,7d,T4,rep1	T4_ARM	mild_TBI	cortex	ipsilateral	7d	male	10	sham	no	no	T4	no	drug arm (T4): not a Control vs TBI contrast
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887384	cortex,7d,T4,rep2	T4_ARM	mild_TBI	cortex	ipsilateral	7d	male	10	sham	no	no	T4	no	drug arm (T4): not a Control vs TBI contrast
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887385	cortex,7d,T4,rep3	T4_ARM	mild_TBI	cortex	ipsilateral	7d	male	10	sham	no	no	T4	no	drug arm (T4): not a Control vs TBI contrast
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887386	cortex,7d,TBI,rep1	TBI	mild_TBI	cortex	ipsilateral	7d	male	10	sham	no	no	none	no	no sham at this timepoint in the deposit
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887387	cortex,7d,TBI,rep2	TBI	mild_TBI	cortex	ipsilateral	7d	male	10	sham	no	no	none	no	no sham at this timepoint in the deposit
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887388	cortex,7d,TBI,rep3	TBI	mild_TBI	cortex	ipsilateral	7d	male	10	sham	no	no	none	no	no sham at this timepoint in the deposit
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887389	hippocampus,24h,T4,rep1	T4_ARM	mild_TBI	hippocampus	ipsilateral	24h	male	10	sham	no	no	T4	no	drug arm (T4): not a Control vs TBI contrast
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887390	hippocampus,24h,T4,rep2	T4_ARM	mild_TBI	hippocampus	ipsilateral	24h	male	10	sham	no	no	T4	no	drug arm (T4): not a Control vs TBI contrast
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887391	hippocampus,24h,T4,rep3	T4_ARM	mild_TBI	hippocampus	ipsilateral	24h	male	10	sham	no	no	T4	no	drug arm (T4): not a Control vs TBI contrast
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887392	hippocampus,24h,TBI,rep1	TBI	mild_TBI	hippocampus	ipsilateral	24h	male	10	sham	no	no	none	no	no sham at this timepoint in the deposit
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887393	hippocampus,24h,TBI,rep2	TBI	mild_TBI	hippocampus	ipsilateral	24h	male	10	sham	no	no	none	no	no sham at this timepoint in the deposit
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887394	hippocampus,24h,TBI,rep3	TBI	mild_TBI	hippocampus	ipsilateral	24h	male	10	sham	no	no	none	no	no sham at this timepoint in the deposit
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887395	hippocampus,7d,T4,rep1	T4_ARM	mild_TBI	hippocampus	ipsilateral	7d	male	10	sham	no	no	T4	no	drug arm (T4): not a Control vs TBI contrast
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887396	hippocampus,7d,T4,rep2	T4_ARM	mild_TBI	hippocampus	ipsilateral	7d	male	10	sham	no	no	T4	no	drug arm (T4): not a Control vs TBI contrast
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887397	hippocampus,7d,T4,rep3	T4_ARM	mild_TBI	hippocampus	ipsilateral	7d	male	10	sham	no	no	T4	no	drug arm (T4): not a Control vs TBI contrast
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887398	hippocampus,7d,TBI,rep1	TBI	mild_TBI	hippocampus	ipsilateral	7d	male	10	sham	no	no	none	no	no sham at this timepoint in the deposit
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887399	hippocampus,7d,TBI,rep2	TBI	mild_TBI	hippocampus	ipsilateral	7d	male	10	sham	no	no	none	no	no sham at this timepoint in the deposit
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887400	hippocampus,7d,TBI,rep3	TBI	mild_TBI	hippocampus	ipsilateral	7d	male	10	sham	no	no	none	no	no sham at this timepoint in the deposit
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887401	cortex21d,T4,rep2	T4_ARM	mild_TBI	cortex	ipsilateral	21d	male	10	sham	no	no	T4	no	drug arm (T4): not a Control vs TBI contrast
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887402	cortex21d,TBI,rep1	TBI	mild_TBI	cortex	ipsilateral	21d	male	10	sham	no	no	none	yes	
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887403	cortex21d,sham,rep3	Control	naive	cortex	ipsilateral	21d	male	10	sham	no	no	none	yes	
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887404	cortex21d,TBI,rep3	TBI	mild_TBI	cortex	ipsilateral	21d	male	10	sham	no	no	none	yes	
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887405	cortex21d,sham,rep1	Control	naive	cortex	ipsilateral	21d	male	10	sham	no	no	none	yes	
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887406	cortex21d,T4,rep3	T4_ARM	mild_TBI	cortex	ipsilateral	21d	male	10	sham	no	no	T4	no	drug arm (T4): not a Control vs TBI contrast
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887407	cortex21d,sham,rep2	Control	naive	cortex	ipsilateral	21d	male	10	sham	no	no	none	yes	
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887408	cortex21d,TBI,rep2	TBI	mild_TBI	cortex	ipsilateral	21d	male	10	sham	no	no	none	yes	
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887409	hippocampus21d,T4,rep3	T4_ARM	mild_TBI	hippocampus	ipsilateral	21d	male	10	sham	no	no	T4	no	drug arm (T4): not a Control vs TBI contrast
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887410	hippocampus21d,sham,rep2	Control	naive	hippocampus	ipsilateral	21d	male	10	sham	no	no	none	yes	
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887411	hippocampus21d,TBI,rep1	TBI	mild_TBI	hippocampus	ipsilateral	21d	male	10	sham	no	no	none	yes	
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887412	hippocampus21d,sham,rep3	Control	naive	hippocampus	ipsilateral	21d	male	10	sham	no	no	none	yes	
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887413	hippocampus21d,TBI,rep2	TBI	mild_TBI	hippocampus	ipsilateral	21d	male	10	sham	no	no	none	yes	
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887414	hippocampus21d,T4,rep1	METADATA_CONFLICT	mild_TBI	hippocampus	ipsilateral	21d	male	10	sham	no	no	none	no	title and characteristics disagree on treatment
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887415	hippocampus21d,TBI,rep3	TBI	mild_TBI	hippocampus	ipsilateral	21d	male	10	sham	no	no	none	yes	
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887416	hippocampus21d,T4,rep2	T4_ARM	mild_TBI	hippocampus	ipsilateral	21d	male	10	sham	no	no	T4	no	drug arm (T4): not a Control vs TBI contrast
+GSE247339	Yang_UCLA	scRNA	10x	GSM7887417	hippocampus21d,sham,rep1	Control	naive	hippocampus	ipsilateral	21d	male	10	sham	no	no	none	yes	

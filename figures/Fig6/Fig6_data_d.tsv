@@ -1,0 +1,8 @@
+row	est	lo	hi	category	species
+tMCAO 24 h, hemispheres (6 pairs)	0.2372120656779364	-0.0481808059110089	0.5226049372668818	Ischaemia	mouse
+Diffuse FPI 3 d (12 v 12)	0.1155433107203182	-0.0543634442905439	0.2854500657311805	TBI	mouse
+Diffuse FPI 7 d (8 v 12)	0.0592054068092899	-0.1758348360831101	0.2942456497016901	TBI	mouse
+CCI 30 d, 3 months (5 v 5)	0.1022	-0.2837	0.4882	TBI	mouse
+CCI 30 d, 15 months (5 v 5)	-0.1279	-0.3363	0.08044	TBI	mouse
+CCI 30 d, 20 months (5 v 5)	-0.1492	-0.3256	0.02713	TBI	mouse
+Neonatal HI 72 h, rat (5 v 5)	-0.2713	-0.5398	-0.002695	Ischaemia	rat

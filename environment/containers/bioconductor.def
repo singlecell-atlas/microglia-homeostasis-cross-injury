@@ -1,0 +1,7 @@
+Bootstrap: docker
+From: bioconductor/bioconductor_docker@sha256:359702d482e70e343d2a436731b7c6deffd1ec184a1f1700de5d64b0c97cacba
+%post
+    R -q -e 'BiocManager::install(c("DESeq2","edgeR","limma","fgsea","GSVA","clusterProfiler"), update=FALSE, ask=FALSE)'
+    R -q -e 'for (p in c("DESeq2","edgeR","limma","fgsea","GSVA","clusterProfiler")) library(p, character.only=TRUE); cat("bioconductor-ok\n")'
+%labels
+    capability bioconductor

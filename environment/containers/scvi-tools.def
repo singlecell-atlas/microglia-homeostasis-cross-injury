@@ -1,0 +1,7 @@
+Bootstrap: docker
+From: pytorch/pytorch@sha256:60f22fb80755fd0b470fb47928dbd55816aa9f847edd95cf43c93253507a9ddf
+%post
+    pip install --no-cache-dir scvi-tools scanpy
+    python -c "import torch, scvi, scanpy; print('scvi-ok', scvi.__version__, 'torch', torch.__version__, 'cuda', torch.version.cuda)"
+%labels
+    capability singlecell-scvi

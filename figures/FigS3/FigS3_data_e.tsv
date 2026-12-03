@@ -1,0 +1,15 @@
+row	programme	est	lo	hi
+CHI cortex 48 h (bulk)	homeo_astrocyte	0.3255092838782611	-0.3780646693050884	1.0290832370616108
+CHI cortex 48 h (bulk)	reactive_astro_pan			
+CCI hippocampus 1 d (bulk)	homeo_astrocyte	-0.1352118906073082	-0.4438437092148625	0.1734199280002459
+CCI hippocampus 1 d (bulk)	reactive_astro_pan	0.7489565751219676	0.269983735501171	1.2279294147427642
+CCI hippocampus 7 d (bulk)	homeo_astrocyte	0.0506235768493827	-0.3213194872611911	0.4225666409599566
+CCI hippocampus 7 d (bulk)	reactive_astro_pan	2.73297981850044	1.966627997165716	3.4993316398351646
+MCAO brain 24 h (bulk)	homeo_astrocyte	0.229791865585985	0.0425984503692221	0.4169852808027479
+MCAO brain 24 h (bulk)	reactive_astro_pan	0.2243294363858438	-0.1433988086416129	0.5920576814133006
+CCI 30 d astrocytes, 3 mo	homeo_astrocyte	-0.1299	-0.4199	0.16
+CCI 30 d astrocytes, 3 mo	reactive_astro_pan	0.6205	-0.0001868	1.241
+CCI 30 d astrocytes, 15 mo	homeo_astrocyte	0.05862	-0.2471	0.3643
+CCI 30 d astrocytes, 15 mo	reactive_astro_pan	1.024	0.6567	1.391
+CCI 30 d astrocytes, 20 mo	homeo_astrocyte	-0.07046	-0.3012	0.1602
+CCI 30 d astrocytes, 20 mo	reactive_astro_pan	0.5736	0.1832	0.964

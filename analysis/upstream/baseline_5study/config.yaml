@@ -1,0 +1,75 @@
+# scrna-multistudy-quant — example configuration.
+#
+# Capability pins are EXACT versions, never `current`. `current` is a human convenience
+# and must never be recorded as a provenance value (VERSION_GOVERNANCE).
+
+metadata_tsv: <GLIA_DATA_ROOT>/metadata_analysis_set.tsv
+outdir: <GLIA_DATA_ROOT>/quant
+
+# ---- pinned platform capabilities -------------------------------------------------
+# reference/index/star-GRCm38-gencode-vM25/2.7.11b-sjdb149
+star_index: ~/analysis/reference/index/star-GRCm38-gencode-vM25/2.7.11b-sjdb149/star_index
+star_bin:   <runtime>/miniforge3/envs/rnaseq/bin/STAR      # STAR 2.7.11b
+sra_bin:    <runtime>/miniforge3/envs/sra/bin              # sra-tools 3.4.1
+
+# Mouse mitochondrial genes are lowercase-prefixed (mt-Nd1, mt-Co1 ...).
+# For human this MUST be changed to "MT-". Getting it wrong is silent: the mito
+# filter matches nothing and every low-quality cell survives QC.
+mito_prefix: "mt-"
+
+# ---- chemistry table --------------------------------------------------------------
+# One entry per chemistry actually present. There is deliberately NO default: a sample
+# whose chemistry key is absent aborts the run rather than being guessed.
+#
+# whitelist: absolute path, or the literal string None for whitelist-free assays.
+#   Gzipped whitelists are fine — the workflow decompresses them (STARsolo itself reads
+#   the whitelist as plain text and will not accept .gz).
+#
+# Verify geometry empirically (scrna_chemistry_probe.py) before trusting a submitter's
+# declared chemistry — read length alone does not determine it. A 28 bp R1 is v3 only if
+# all 28 cycles are random; if the last two are polyT it is v2 with overhang.
+chemistries:
+  dropseq:
+    cb_len: 12
+    umi_len: 8
+    whitelist: None
+    strand: Forward
+  10xv2:
+    cb_len: 16
+    umi_len: 10
+    whitelist: ~/analysis/reference/singlecell/tenx-barcode-whitelists/2016.08-2018.02/whitelists/737K-august-2016.txt.gz
+    # Reverse, NOT the documented 10x default. Determined empirically: on GSE206940,
+    # Forward gives 1.65% gene assignment vs 47.6% for Reverse. Always verify per study —
+    # validate_strand enforces this and will abort if this value is wrong.
+    strand: Reverse
+  10xv3:
+    cb_len: 16
+    umi_len: 12
+    whitelist: ~/analysis/reference/singlecell/tenx-barcode-whitelists/2016.08-2018.02/whitelists/3M-february-2018.txt.gz
+    strand: Reverse
+
+# ---- resources ---------------------------------------------------------------------
+strand_probe_reads: 2000000   # subsample size for the per-study strand gate
+fetch_threads: 6
+star_threads: 12
+star_extra: ""      # appended verbatim to the STARsolo command line
+
+# Strandedness is per-SUBMISSION, not per-chemistry — GSE160763 and GSE206940 are both
+# 10x v2 yet require opposite strands. Each value below was determined empirically by
+# validate_strand on the study's own merged data.
+study_strand:
+  GSE101901: Forward    # verified 56.4% vs 15.3%
+  GSE180862: Forward    # verified 57.7% vs 11.0%
+  GSE160763: Forward    # verified 73.1% vs 16.0%  (overrides the 10xv2 Reverse default)
+  GSE206940: Reverse    # verified 47.6% vs 1.65%  (gate report 2026-08-08: 35.6% vs 5.2%)
+  GSE290150: Forward    # verified 73.6% vs 13.6%  (10xv3, overrides the 10xv3 Reverse default)
+  #
+  # GSE290150 determined 2026-08-10 from the interrupted v0.3 strand probe
+  # (quant/qc/strand/_GSE290150/{Forward,Reverse}/Solo.out/GeneFull/Summary.csv,
+  #  2 M reads, representative sample GSM8807031):
+  #     Forward: GeneFull unique 0.735529, median GeneFull/cell 125, 4159 cells
+  #     Reverse: GeneFull unique 0.136052, median GeneFull/cell  22, 6779 cells
+  # Both orientations show ~97% valid barcodes, so this is not a geometry problem.
+  # Note the trap this gate exists to catch: Reverse yields MORE cells (6779) but 6x
+  # fewer genes each — a plausible-looking but gene-assignment-collapsed matrix.
+  # Forward wins by 5.4x, so it is Forward despite the 10x v3 vendor convention.

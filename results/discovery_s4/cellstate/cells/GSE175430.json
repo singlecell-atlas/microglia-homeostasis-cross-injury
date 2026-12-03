@@ -1,0 +1,40 @@
+{
+ "study": "GSE175430",
+ "n_flags_missing_in_h5ad": 0,
+ "Microglia": {
+  "cells": 127037,
+  "control_cells": 53276,
+  "genes_detected": 10940,
+  "n_genes": {
+   "homeo_microglia": 15,
+   "homeo_astrocyte": 3,
+   "homeo_oligodendrocyte": 4,
+   "homeo_opc": 0,
+   "homeo_endothelial_bbb": 6,
+   "homeo_pericyte": 0,
+   "homeo_neuron_synaptic": 2,
+   "ifn_type1": 17,
+   "nfkb_cytokine": 14,
+   "mhc2_antigen": 6,
+   "complement": 6,
+   "dam_lipid": 16,
+   "reactive_astro_pan": 5,
+   "proliferation": 15,
+   "ribosome_biogenesis": 14,
+   "heat_shock": 11,
+   "er_stress_upr": 12,
+   "isr_atf4": 7,
+   "oxphos_nuclear": 74,
+   "oxphos_mito_encoded": 10,
+   "glycolysis": 13,
+   "cholesterol_synthesis": 10,
+   "lipid_handling": 11,
+   "ribosomal_proteins": 81,
+   "dissociation_ieg": 14,
+   "reactive_astro_pan_ambientlight": 3,
+   "nfkb_cytokine_ambientlight": 5,
+   "dam_lipid_ambientlight": 14,
+   "macrophage_panel": 5
+  }
+ }
+}

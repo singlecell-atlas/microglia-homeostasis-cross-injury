@@ -1,0 +1,6 @@
+band	tp	gsm	section	conf	homeo_microglia	dam_lipid	nfkb_cytokine	ifn_type1	mhc2_antigen	complement	reactive_astro_pan	homeo_astrocyte	proliferation	n_spots
+0-500	2d	GSM8035258	bottom	clear	-1.566	-2.485	-0.195	-1.283	-0.581	-1.64	-1.609	-4.985	0.359	99.0
+500-1000	2d	GSM8035258	bottom	clear	-1.398	-2.017	-0.077	-1.075	-0.561	-1.401	-0.985	-4.904	0.307	231.0
+1000-1500	2d	GSM8035258	bottom	clear	-0.693	0.298	0.381	-0.425	-0.206	-0.072	0.47	-4.371	1.192	329.0
+1500-2500	2d	GSM8035258	bottom	clear	0.133	2.158	1.539	1.108	0.141	1.466	4.738	-1.768	3.63	700.0
+>2500	2d	GSM8035258	bottom	clear	1.327	3.19	1.283	2.517	0.142	3.078	5.906	0.769	2.677	260.0

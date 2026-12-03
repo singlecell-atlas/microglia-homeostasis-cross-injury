@@ -1,0 +1,115 @@
+study	sample	run	chemistry	experiment	sample_title	injury	drug	temperature	tissue	timepoint	model	n_runs_this_sample	reads	analysis_include	deg_eligible	exclusion_reason
+GSE101901	GSM2718317	SRR5868574	dropseq	SRX3036174	Mouse hippocampus 24h Sham1	Sham	none	normo	hippocampus	24h	FPI	1	74483542	yes	yes	
+GSE101901	GSM2718320	SRR5868577	dropseq	SRX3036177	Mouse hippocampus 24h TBI1	TBI	none	normo	hippocampus	24h	FPI	1	40743434	yes	yes	
+GSE101901	GSM2718319	SRR5868576	dropseq	SRX3036176	Mouse hippocampus 24h Sham3	Sham	none	normo	hippocampus	24h	FPI	1	71098787	yes	yes	
+GSE101901	GSM2718321	SRR5868578	dropseq	SRX3036178	Mouse hippocampus 24h TBI2	TBI	none	normo	hippocampus	24h	FPI	1	60867864	yes	yes	
+GSE101901	GSM2718322	SRR5868579	dropseq	SRX3036179	Mouse hippocampus 24h TBI3	TBI	none	normo	hippocampus	24h	FPI	1	78323413	yes	yes	
+GSE101901	GSM2718318	SRR5868575	dropseq	SRX3036175	Mouse hippocampus 24h Sham2	Sham	none	normo	hippocampus	24h	FPI	1	58609481	yes	yes	
+GSE160763	GSM4878690	SRR12974363	10xv2	SRX9426572	TBI_Vehicle_1	TBI	vehicle	normo	cortex	7d	FPI-midline	4	30813410	yes	yes	
+GSE160763	GSM4878692	SRR12974366	10xv2	SRX9426574	TBI_PLX5622_1	TBI	PLX5622	normo	cortex	7d	FPI-midline	4	21730179	no	no	drug arm (PLX5622)
+GSE160763	GSM4878692	SRR12974368	10xv2	SRX9426574	TBI_PLX5622_1	TBI	PLX5622	normo	cortex	7d	FPI-midline	4	32183133	no	no	drug arm (PLX5622)
+GSE160763	GSM4878686	SRR12974372	10xv2	SRX9426568	Control_Vehicle_1	Sham	vehicle	normo	cortex	7d	FPI-midline	4	22964065	yes	yes	
+GSE160763	GSM4878688	SRR12974379	10xv2	SRX9426570	Control_PLX5622_1	Sham	PLX5622	normo	cortex	7d	FPI-midline	4	36259946	no	no	drug arm (PLX5622)
+GSE160763	GSM4878689	SRR12974380	10xv2	SRX9426571	Control_PLX5622_2	Sham	PLX5622	normo	cortex	7d	FPI-midline	1	114811087	no	no	drug arm (PLX5622)
+GSE160763	GSM4878690	SRR12974381	10xv2	SRX9426572	TBI_Vehicle_1	TBI	vehicle	normo	cortex	7d	FPI-midline	4	20790912	yes	yes	
+GSE160763	GSM4878692	SRR12974367	10xv2	SRX9426574	TBI_PLX5622_1	TBI	PLX5622	normo	cortex	7d	FPI-midline	4	21091153	no	no	drug arm (PLX5622)
+GSE160763	GSM4878693	SRR12974370	10xv2	SRX9426575	TBI_PLX5622_2	TBI	PLX5622	normo	cortex	7d	FPI-midline	1	112296081	no	no	drug arm (PLX5622)
+GSE160763	GSM4878686	SRR12974371	10xv2	SRX9426568	Control_Vehicle_1	Sham	vehicle	normo	cortex	7d	FPI-midline	4	23515797	yes	yes	
+GSE160763	GSM4878688	SRR12974377	10xv2	SRX9426570	Control_PLX5622_1	Sham	PLX5622	normo	cortex	7d	FPI-midline	4	38242028	no	no	drug arm (PLX5622)
+GSE160763	GSM4878690	SRR12974364	10xv2	SRX9426572	TBI_Vehicle_1	TBI	vehicle	normo	cortex	7d	FPI-midline	4	32645932	yes	yes	
+GSE160763	GSM4878691	SRR12974365	10xv2	SRX9426573	TBI_Vehicle_2	TBI	vehicle	normo	cortex	7d	FPI-midline	1	119759453	yes	yes	
+GSE160763	GSM4878692	SRR12974369	10xv2	SRX9426574	TBI_PLX5622_1	TBI	PLX5622	normo	cortex	7d	FPI-midline	4	23205748	no	no	drug arm (PLX5622)
+GSE160763	GSM4878686	SRR12974373	10xv2	SRX9426568	Control_Vehicle_1	Sham	vehicle	normo	cortex	7d	FPI-midline	4	25893971	yes	yes	
+GSE160763	GSM4878686	SRR12974374	10xv2	SRX9426568	Control_Vehicle_1	Sham	vehicle	normo	cortex	7d	FPI-midline	4	45351757	yes	yes	
+GSE160763	GSM4878687	SRR12974375	10xv2	SRX9426569	Control_Vehicle_2	Sham	vehicle	normo	cortex	7d	FPI-midline	1	114073879	yes	yes	
+GSE160763	GSM4878688	SRR12974376	10xv2	SRX9426570	Control_PLX5622_1	Sham	PLX5622	normo	cortex	7d	FPI-midline	4	4344945	no	no	drug arm (PLX5622)
+GSE160763	GSM4878688	SRR12974378	10xv2	SRX9426570	Control_PLX5622_1	Sham	PLX5622	normo	cortex	7d	FPI-midline	4	35330958	no	no	drug arm (PLX5622)
+GSE160763	GSM4878690	SRR12974382	10xv2	SRX9426572	TBI_Vehicle_1	TBI	vehicle	normo	cortex	7d	FPI-midline	4	32064080	yes	yes	
+GSE180862	GSM5473765	SRR15251295	dropseq	SRX11556799	ShamCortex4	Sham	none	normo	cortex	24hours	FPI	1	34628745	yes	yes	
+GSE180862	GSM5473767	SRR15251297	dropseq	SRX11556801	ShamHip2	Sham	none	normo	hippocampus	24hours	FPI	1	76656932	yes	yes	
+GSE180862	GSM5473769	SRR15251299	dropseq	SRX11556803	ShamHip6	Sham	none	normo	hippocampus	24hours	FPI	1	57417133	yes	yes	
+GSE180862	GSM5473770	SRR15251300	dropseq	SRX11556804	TBIBlood1	TBI	none	normo	blood	24hours	FPI	1	64332946	no	no	non-brain tissue
+GSE180862	GSM5473771	SRR15251301	dropseq	SRX11556805	TBIBlood3	TBI	none	normo	blood	24hours	FPI	1	51581004	no	no	non-brain tissue
+GSE180862	GSM5473772	SRR15251302	dropseq	SRX11556806	TBIBlood5	TBI	none	normo	blood	24hours	FPI	1	83294251	no	no	non-brain tissue
+GSE180862	GSM5473774	SRR15251304	dropseq	SRX11556808	TBICortex3	TBI	none	normo	cortex	24hours	FPI	1	43813573	yes	yes	
+GSE180862	GSM5473775	SRR15251305	dropseq	SRX11556809	TBICortex5	TBI	none	normo	cortex	24hours	FPI	1	92100850	yes	yes	
+GSE180862	GSM5473777	SRR15251307	dropseq	SRX11556811	TBIHip3	TBI	none	normo	hippocampus	24hours	FPI	1	30470631	yes	yes	
+GSE180862	GSM5473781	SRR15251311	dropseq	SRX11556815	S1Hip	Sham	none	normo	hippocampus	7days	FPI	1	16963955	yes	yes	
+GSE180862	GSM5473782	SRR15251312	dropseq	SRX11556816	S2Blood	Sham	none	normo	blood	7days	FPI	1	66557042	no	no	non-brain tissue
+GSE180862	GSM5473787	SRR15251317	dropseq	SRX11556821	S3Hip	Sham	none	normo	hippocampus	7days	FPI	1	64182735	yes	yes	
+GSE180862	GSM5473789	SRR15251319	dropseq	SRX11556823	T1Cortex	TBI	none	normo	cortex	7days	FPI	1	8492935	yes	yes	
+GSE180862	GSM5473791	SRR15251321	dropseq	SRX11556825	T2Blood	TBI	none	normo	blood	7days	FPI	1	48058702	no	no	non-brain tissue
+GSE180862	GSM5473799	SRR15251329	dropseq	SRX11556833	Cortex.HNTBI3	TBI	humanin	normo	cortex	24hours	FPI	1	165407041	no	no	drug arm (humanin)
+GSE180862	GSM5473804	SRR15251334	dropseq	SRX11556838	Hip.HNTBI4	TBI	humanin	normo	hippocampus	24hours	FPI	1	134997413	no	no	drug arm (humanin)
+GSE180862	GSM5473762	SRR15251292	dropseq	SRX11556796	ShamBlood4	Sham	none	normo	blood	24hours	FPI	1	52168090	no	no	non-brain tissue
+GSE180862	GSM5473766	SRR15251296	dropseq	SRX11556800	ShamCortex6	Sham	none	normo	cortex	24hours	FPI	1	28329655	yes	yes	
+GSE180862	GSM5473768	SRR15251298	dropseq	SRX11556802	ShamHip4	Sham	none	normo	hippocampus	24hours	FPI	1	64879881	yes	yes	
+GSE180862	GSM5473776	SRR15251306	dropseq	SRX11556810	TBIHip1	TBI	none	normo	hippocampus	24hours	FPI	1	34888031	yes	yes	
+GSE180862	GSM5473778	SRR15251308	dropseq	SRX11556812	TBIHip5	TBI	none	normo	hippocampus	24hours	FPI	1	70718253	yes	yes	
+GSE180862	GSM5473788	SRR15251318	dropseq	SRX11556822	T1Blood	TBI	none	normo	blood	7days	FPI	1	14543745	no	no	non-brain tissue
+GSE180862	GSM5473790	SRR15251320	dropseq	SRX11556824	T1Hip	TBI	none	normo	hippocampus	7days	FPI	1	20345934	yes	yes	
+GSE180862	GSM5473793	SRR15251323	dropseq	SRX11556827	T2Hip	TBI	none	normo	hippocampus	7days	FPI	1	60169095	yes	yes	
+GSE180862	GSM5473797	SRR15251327	dropseq	SRX11556831	Cortex.HNTBI1	TBI	humanin	normo	cortex	24hours	FPI	1	172201497	no	no	drug arm (humanin)
+GSE180862	GSM5473801	SRR15251331	dropseq	SRX11556835	Hip.HNTBI1	TBI	humanin	normo	hippocampus	24hours	FPI	1	151920243	no	no	drug arm (humanin)
+GSE180862	GSM5473761	SRR15251291	dropseq	SRX11556795	ShamBlood2	Sham	none	normo	blood	24hours	FPI	1	74420890	no	no	non-brain tissue
+GSE180862	GSM5473763	SRR15251293	dropseq	SRX11556797	ShamBlood6	Sham	none	normo	blood	24hours	FPI	1	61574364	no	no	non-brain tissue
+GSE180862	GSM5473764	SRR15251294	dropseq	SRX11556798	ShamCortex2	Sham	none	normo	cortex	24hours	FPI	1	53894069	yes	yes	
+GSE180862	GSM5473773	SRR15251303	dropseq	SRX11556807	TBICortex1	TBI	none	normo	cortex	24hours	FPI	1	23209604	yes	yes	
+GSE180862	GSM5473779	SRR15251309	dropseq	SRX11556813	S1Blood	Sham	none	normo	blood	7days	FPI	1	6768959	no	no	non-brain tissue
+GSE180862	GSM5473780	SRR15251310	dropseq	SRX11556814	S1Cortex	Sham	none	normo	cortex	7days	FPI	1	67799340	yes	yes	
+GSE180862	GSM5473783	SRR15251313	dropseq	SRX11556817	S2Cortex	Sham	none	normo	cortex	7days	FPI	1	129176404	yes	yes	
+GSE180862	GSM5473784	SRR15251314	dropseq	SRX11556818	S2Hip	Sham	none	normo	hippocampus	7days	FPI	1	84275216	yes	yes	
+GSE180862	GSM5473785	SRR15251315	dropseq	SRX11556819	S3Blood	Sham	none	normo	blood	7days	FPI	1	80241938	no	no	non-brain tissue
+GSE180862	GSM5473786	SRR15251316	dropseq	SRX11556820	S3Cortex	Sham	none	normo	cortex	7days	FPI	1	76834630	yes	yes	
+GSE180862	GSM5473792	SRR15251322	dropseq	SRX11556826	T2Cortex	TBI	none	normo	cortex	7days	FPI	1	97248626	yes	yes	
+GSE180862	GSM5473794	SRR15251324	dropseq	SRX11556828	T3Blood	TBI	none	normo	blood	7days	FPI	1	72673842	no	no	non-brain tissue
+GSE180862	GSM5473795	SRR15251325	dropseq	SRX11556829	T3Cortex	TBI	none	normo	cortex	7days	FPI	1	105526880	yes	yes	
+GSE180862	GSM5473796	SRR15251326	dropseq	SRX11556830	T3Hip	TBI	none	normo	hippocampus	7days	FPI	1	44110699	yes	yes	
+GSE180862	GSM5473798	SRR15251328	dropseq	SRX11556832	Cortex.HNTBI2	TBI	humanin	normo	cortex	24hours	FPI	1	222041287	no	no	drug arm (humanin)
+GSE180862	GSM5473800	SRR15251330	dropseq	SRX11556834	Cortex.HNTBI4	TBI	humanin	normo	cortex	24hours	FPI	1	263352124	no	no	drug arm (humanin)
+GSE180862	GSM5473802	SRR15251332	dropseq	SRX11556836	Hip.HNTBI2	TBI	humanin	normo	hippocampus	24hours	FPI	1	177136253	no	no	drug arm (humanin)
+GSE180862	GSM5473803	SRR15251333	dropseq	SRX11556837	Hip.HNTBI3	TBI	humanin	normo	hippocampus	24hours	FPI	1	172268472	no	no	drug arm (humanin)
+GSE206940	GSM6267034	SRR19850731	10xv2	SRX15894325	TBI_rep1	TBI	none	normo	meninges	7d	closed-skull-mild	16	16010452	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267034	SRR19850733	10xv2	SRX15894325	TBI_rep1	TBI	none	normo	meninges	7d	closed-skull-mild	16	16190373	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267034	SRR19850737	10xv2	SRX15894325	TBI_rep1	TBI	none	normo	meninges	7d	closed-skull-mild	16	20694325	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267034	SRR19850738	10xv2	SRX15894325	TBI_rep1	TBI	none	normo	meninges	7d	closed-skull-mild	16	17369248	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267034	SRR19850739	10xv2	SRX15894325	TBI_rep1	TBI	none	normo	meninges	7d	closed-skull-mild	16	17717919	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267034	SRR19850742	10xv2	SRX15894325	TBI_rep1	TBI	none	normo	meninges	7d	closed-skull-mild	16	11468578	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267034	SRR19850743	10xv2	SRX15894325	TBI_rep1	TBI	none	normo	meninges	7d	closed-skull-mild	16	11706361	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267034	SRR19850744	10xv2	SRX15894325	TBI_rep1	TBI	none	normo	meninges	7d	closed-skull-mild	16	11603006	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267033	SRR19850748	10xv2	SRX15894324	Sham_rep1	Sham	none	normo	meninges	7d	closed-skull-mild	16	13718525	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267033	SRR19850749	10xv2	SRX15894324	Sham_rep1	Sham	none	normo	meninges	7d	closed-skull-mild	16	13566173	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267033	SRR19850752	10xv2	SRX15894324	Sham_rep1	Sham	none	normo	meninges	7d	closed-skull-mild	16	16166350	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267033	SRR19850753	10xv2	SRX15894324	Sham_rep1	Sham	none	normo	meninges	7d	closed-skull-mild	16	16015596	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267033	SRR19850754	10xv2	SRX15894324	Sham_rep1	Sham	none	normo	meninges	7d	closed-skull-mild	16	18206517	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267033	SRR19850757	10xv2	SRX15894324	Sham_rep1	Sham	none	normo	meninges	7d	closed-skull-mild	16	17301606	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267034	SRR19850732	10xv2	SRX15894325	TBI_rep1	TBI	none	normo	meninges	7d	closed-skull-mild	16	16331929	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267034	SRR19850735	10xv2	SRX15894325	TBI_rep1	TBI	none	normo	meninges	7d	closed-skull-mild	16	20466684	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267034	SRR19850740	10xv2	SRX15894325	TBI_rep1	TBI	none	normo	meninges	7d	closed-skull-mild	16	17558078	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267034	SRR19850741	10xv2	SRX15894325	TBI_rep1	TBI	none	normo	meninges	7d	closed-skull-mild	16	11530108	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267034	SRR19850745	10xv2	SRX15894325	TBI_rep1	TBI	none	normo	meninges	7d	closed-skull-mild	16	16114807	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267033	SRR19850747	10xv2	SRX15894324	Sham_rep1	Sham	none	normo	meninges	7d	closed-skull-mild	16	13442221	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267033	SRR19850750	10xv2	SRX15894324	Sham_rep1	Sham	none	normo	meninges	7d	closed-skull-mild	16	16012278	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267033	SRR19850756	10xv2	SRX15894324	Sham_rep1	Sham	none	normo	meninges	7d	closed-skull-mild	16	18408336	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267033	SRR19850758	10xv2	SRX15894324	Sham_rep1	Sham	none	normo	meninges	7d	closed-skull-mild	16	17148529	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267033	SRR19850759	10xv2	SRX15894324	Sham_rep1	Sham	none	normo	meninges	7d	closed-skull-mild	16	17487801	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267034	SRR19850730	10xv2	SRX15894325	TBI_rep1	TBI	none	normo	meninges	7d	closed-skull-mild	16	17462288	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267034	SRR19850734	10xv2	SRX15894325	TBI_rep1	TBI	none	normo	meninges	7d	closed-skull-mild	16	20627859	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267034	SRR19850736	10xv2	SRX15894325	TBI_rep1	TBI	none	normo	meninges	7d	closed-skull-mild	16	20868535	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267033	SRR19850746	10xv2	SRX15894324	Sham_rep1	Sham	none	normo	meninges	7d	closed-skull-mild	16	18399755	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267033	SRR19850751	10xv2	SRX15894324	Sham_rep1	Sham	none	normo	meninges	7d	closed-skull-mild	16	15877575	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267033	SRR19850755	10xv2	SRX15894324	Sham_rep1	Sham	none	normo	meninges	7d	closed-skull-mild	16	18605033	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267033	SRR19850760	10xv2	SRX15894324	Sham_rep1	Sham	none	normo	meninges	7d	closed-skull-mild	16	17336669	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE206940	GSM6267033	SRR19850761	10xv2	SRX15894324	Sham_rep1	Sham	none	normo	meninges	7d	closed-skull-mild	16	13495806	yes	no	n=1 per group (pooled) - pseudobulk DEG impossible
+GSE290150	GSM8807041	SRR32419427	10xv3	SRX27748608	TBI_Normothermia_rep3	TBI	none	normo	cortex	24h	CCI	1	708265888	yes	yes	
+GSE290150	GSM8807038	SRR32419428	10xv3	SRX27748605	TBI_Hypothermia_rep2	TBI	none	hypo	cortex	24h	CCI	1	587562498	no	no	hypothermia arm
+GSE290150	GSM8807033	SRR32419431	10xv3	SRX27748600	Sham_Hypothermia_rep2	Sham	none	hypo	cortex	24h	CCI	1	812297464	no	no	hypothermia arm
+GSE290150	GSM8807032	SRR32419432	10xv3	SRX27748599	Sham_Hypothermia_rep1	Sham	none	hypo	cortex	24h	CCI	1	519768101	no	no	hypothermia arm
+GSE290150	GSM8807031	SRR32419435	10xv3	SRX27748598	TBI_Normothermia_rep1	TBI	none	normo	cortex	24h	CCI	1	592523283	yes	yes	
+GSE290150	GSM8807030	SRR32419436	10xv3	SRX27748597	TBI_Hypothermia_rep1	TBI	none	hypo	cortex	24h	CCI	1	595445837	no	no	hypothermia arm
+GSE290150	GSM8807040	SRR32419425	10xv3	SRX27748607	TBI_Normothermia_rep2	TBI	none	normo	cortex	24h	CCI	1	769437174	yes	yes	
+GSE290150	GSM8807037	SRR32419429	10xv3	SRX27748604	Sham_Normothermia_rep3	Sham	none	normo	cortex	24h	CCI	1	837711014	yes	yes	
+GSE290150	GSM8807034	SRR32419433	10xv3	SRX27748601	Sham_Hypothermia_rep3	Sham	none	hypo	cortex	24h	CCI	1	513970578	no	no	hypothermia arm
+GSE290150	GSM8807039	SRR32419426	10xv3	SRX27748606	TBI_Hypothermia_rep3	TBI	none	hypo	cortex	24h	CCI	1	604037712	no	no	hypothermia arm
+GSE290150	GSM8807035	SRR32419430	10xv3	SRX27748602	Sham_Normothermia_rep1	Sham	none	normo	cortex	24h	CCI	1	469494775	yes	yes	
+GSE290150	GSM8807036	SRR32419434	10xv3	SRX27748603	Sham_Normothermia_rep2	Sham	none	normo	cortex	24h	CCI	1	621928458	yes	yes	

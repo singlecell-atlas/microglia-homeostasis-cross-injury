@@ -1,0 +1,17 @@
+cat	layer	n	g
+Focal ischemia	proteomics	2	2
+Focal ischemia	scRNA	5	5
+Focal ischemia	snRNA	1	1
+Focal ischemia	spatial	1	1
+Focal ischemia	translatome	1	1
+Human	bulkRNA	1	1
+Human	snRNA	2	2
+Neonatal HI	proteomics	1	1
+Stab wound	scRNA	1	1
+TBI	bulkRNA	4	3
+TBI	flow	1	1
+TBI	histology	1	1
+TBI	proteomics	4	4
+TBI	scRNA	9	7
+TBI	snRNA	1	1
+TBI	spatial	2	1

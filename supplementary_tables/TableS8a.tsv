@@ -1,0 +1,189 @@
+dataset	category	contrast	primary	program	n_proteins	est	se	df	lo	hi	n_inj	n_ctl	source	analysis	n_pairs	n_pairs_down
+PXD011418	TBI_bulk	CHI 1-hit 48 h vs sham, ipsilateral cortex	True	homeo_astrocyte	5	0.3255092838782611	0.2534081988029175	4	-0.3780646693050884	1.0290832370616108	3.0	3.0	bulk and PXD033628			
+PXD011418	TBI_bulk	CHI 1-hit 48 h vs sham, ipsilateral cortex	True	homeo_oligodendrocyte	9	0.1098274809998775	0.308134535035738	4	-0.7456911405424953	0.9653461025422504	3.0	3.0	bulk and PXD033628			
+PXD011418	TBI_bulk	CHI 1-hit 48 h vs sham, ipsilateral cortex	True	homeo_neuron_synaptic	9	0.5653746264962649	0.1791450231852483	4	0.067988303753037	1.0627609492394927	3.0	3.0	bulk and PXD033628			
+PXD011418	TBI_bulk	CHI 1-hit 48 h vs sham, ipsilateral cortex	True	heat_shock	4	0.4206666173201355	0.0948938415792136	4	0.1571990753541128	0.6841341592861581	3.0	3.0	bulk and PXD033628			
+PXD011418	TBI_bulk	CHI 1-hit 48 h vs sham, ipsilateral cortex	True	glycolysis	11	0.1221542140345114	0.2160583000008658	4	-0.477719795440249	0.7220282235092719	3.0	3.0	bulk and PXD033628			
+PXD011418	TBI_bulk	CHI 1- and 3-hit 48 h vs sham (sensitivity)	False	homeo_astrocyte	5	0.5349021294696268	0.2084810828234582	7	0.0419227050269536	1.0278815539123	6.0	3.0	bulk and PXD033628			
+PXD011418	TBI_bulk	CHI 1- and 3-hit 48 h vs sham (sensitivity)	False	homeo_oligodendrocyte	9	-0.1277592526269383	0.2477877320145703	7	-0.7136841329957652	0.4581656277418885	6.0	3.0	bulk and PXD033628			
+PXD011418	TBI_bulk	CHI 1- and 3-hit 48 h vs sham (sensitivity)	False	homeo_neuron_synaptic	9	0.5070919181659173	0.1110710209831782	7	0.2444506882999229	0.7697331480319116	6.0	3.0	bulk and PXD033628			
+PXD011418	TBI_bulk	CHI 1- and 3-hit 48 h vs sham (sensitivity)	False	heat_shock	4	0.3043487583371809	0.1109523316155163	7	0.0419881842283662	0.5667093324459955	6.0	3.0	bulk and PXD033628			
+PXD011418	TBI_bulk	CHI 1- and 3-hit 48 h vs sham (sensitivity)	False	glycolysis	11	0.0594234484646139	0.1540361492939462	7	-0.3048141657778179	0.4236610627070459	6.0	3.0	bulk and PXD033628			
+PXD011418	TBI_bulk	CHI 1-hit 1 wk vs sham 48 h (secondary)	False	homeo_astrocyte	5	-0.7009438030610444	0.4220308223703108	4	-1.8726892140736933	0.4708016079516046	3.0	3.0	bulk and PXD033628			
+PXD011418	TBI_bulk	CHI 1-hit 1 wk vs sham 48 h (secondary)	False	homeo_oligodendrocyte	4	0.3697583096294465	0.3297972854973393	4	-0.5459057493971604	1.2854223686560535	3.0	3.0	bulk and PXD033628			
+PXD011418	TBI_bulk	CHI 1-hit 1 wk vs sham 48 h (secondary)	False	homeo_neuron_synaptic	8	0.3713872292597855	0.2999678633537952	4	-0.4614570766654999	1.204231535185071	3.0	3.0	bulk and PXD033628			
+PXD011418	TBI_bulk	CHI 1-hit 1 wk vs sham 48 h (secondary)	False	glycolysis	5	-0.20927643744737	0.402421111012537	4	-1.3265765613463865	0.9080236864516462	3.0	3.0	bulk and PXD033628			
+PXD051093	TBI_bulk	CCI 1 d vs sham, hippocampus	True	homeo_astrocyte	13	-0.1352118906073082	0.1111607854337776	4	-0.4438437092148625	0.1734199280002459	3.0	3.0	bulk and PXD033628			
+PXD051093	TBI_bulk	CCI 1 d vs sham, hippocampus	True	homeo_oligodendrocyte	8	0.5008276720351335	0.2066449818575835	4	-0.0729107763570411	1.074566120427308	3.0	3.0	bulk and PXD033628			
+PXD051093	TBI_bulk	CCI 1 d vs sham, hippocampus	True	homeo_opc	4	-0.156517923264975	0.2206250013316924	4	-0.7690711282966092	0.4560352817666591	3.0	3.0	bulk and PXD033628			
+PXD051093	TBI_bulk	CCI 1 d vs sham, hippocampus	True	homeo_endothelial_bbb	6	-0.0199686811696104	0.0808693765635036	4	-0.2444980658897473	0.2045607035505263	3.0	3.0	bulk and PXD033628			
+PXD051093	TBI_bulk	CCI 1 d vs sham, hippocampus	True	homeo_neuron_synaptic	14	0.0891022395012788	0.0888324391699217	4	-0.157536151414831	0.3357406304173886	3.0	3.0	bulk and PXD033628			
+PXD051093	TBI_bulk	CCI 1 d vs sham, hippocampus	True	dam_lipid	4	-0.640062568705117	0.2605724762527659	4	-1.3635277449463774	0.0834026075361433	3.0	3.0	bulk and PXD033628			
+PXD051093	TBI_bulk	CCI 1 d vs sham, hippocampus	True	reactive_astro_pan	5	0.7489565751219676	0.172512987461596	4	0.269983735501171	1.2279294147427642	3.0	3.0	bulk and PXD033628			
+PXD051093	TBI_bulk	CCI 1 d vs sham, hippocampus	True	ribosome_biogenesis	7	0.2514501550054284	0.180283485773889	4	-0.2490970466194818	0.7519973566303386	3.0	3.0	bulk and PXD033628			
+PXD051093	TBI_bulk	CCI 1 d vs sham, hippocampus	True	heat_shock	10	0.3649006018929172	0.1498210422640992	4	-0.0510692975568729	0.7808705013427073	3.0	3.0	bulk and PXD033628			
+PXD051093	TBI_bulk	CCI 1 d vs sham, hippocampus	True	er_stress_upr	6	-0.0819037475932325	0.2250251137264452	4	-0.7066736231455982	0.542866127959133	3.0	3.0	bulk and PXD033628			
+PXD051093	TBI_bulk	CCI 1 d vs sham, hippocampus	True	glycolysis	12	0.162055858430817	0.041108123653689	4	0.0479214097286665	0.2761903071329675	3.0	3.0	bulk and PXD033628			
+PXD051093	TBI_bulk	CCI 7 d vs sham, hippocampus (secondary)	False	homeo_astrocyte	13	0.0506235768493827	0.1339637738251182	4	-0.3213194872611911	0.4225666409599566	3.0	3.0	bulk and PXD033628			
+PXD051093	TBI_bulk	CCI 7 d vs sham, hippocampus (secondary)	False	homeo_oligodendrocyte	8	0.0249001277232946	0.1190506672382228	4	-0.3056375146008004	0.3554377700473898	3.0	3.0	bulk and PXD033628			
+PXD051093	TBI_bulk	CCI 7 d vs sham, hippocampus (secondary)	False	homeo_opc	4	0.443691484222125	0.4613211982352757	4	-0.837141498542187	1.7245244669864372	3.0	3.0	bulk and PXD033628			
+PXD051093	TBI_bulk	CCI 7 d vs sham, hippocampus (secondary)	False	homeo_endothelial_bbb	6	0.2943254830235682	0.1527700210533004	4	-0.1298320941508317	0.7184830601979681	3.0	3.0	bulk and PXD033628			
+PXD051093	TBI_bulk	CCI 7 d vs sham, hippocampus (secondary)	False	homeo_neuron_synaptic	14	-0.2442509378338402	0.0872788789862202	4	-0.486575954182282	-0.0019259214853985	3.0	3.0	bulk and PXD033628			
+PXD051093	TBI_bulk	CCI 7 d vs sham, hippocampus (secondary)	False	dam_lipid	4	0.9880137608169768	0.2821271214122594	4	0.2047032955283656	1.771324226105588	3.0	3.0	bulk and PXD033628			
+PXD051093	TBI_bulk	CCI 7 d vs sham, hippocampus (secondary)	False	reactive_astro_pan	5	2.73297981850044	0.2760190791815168	4	1.966627997165716	3.4993316398351646	3.0	3.0	bulk and PXD033628			
+PXD051093	TBI_bulk	CCI 7 d vs sham, hippocampus (secondary)	False	ribosome_biogenesis	7	0.2531919741737072	0.2427188160695082	4	-0.4207034946418825	0.9270874429892968	3.0	3.0	bulk and PXD033628			
+PXD051093	TBI_bulk	CCI 7 d vs sham, hippocampus (secondary)	False	heat_shock	10	0.2667107038998201	0.2011705083532697	4	-0.2918281693277675	0.8252495771274078	3.0	3.0	bulk and PXD033628			
+PXD051093	TBI_bulk	CCI 7 d vs sham, hippocampus (secondary)	False	er_stress_upr	6	0.200820823302511	0.117748971797667	4	-0.1261027330871946	0.5277443796922168	3.0	3.0	bulk and PXD033628			
+PXD051093	TBI_bulk	CCI 7 d vs sham, hippocampus (secondary)	False	glycolysis	12	0.1089644696755115	0.0492110660703082	4	-0.0276673538369611	0.2455962931879842	3.0	3.0	bulk and PXD033628			
+PXD055505	Isc_bulk	MCAO 24 h vs sham, brain	True	homeo_astrocyte	13	0.229791865585985	0.0811765305876996	8	0.0425984503692221	0.4169852808027479	5.0	5.0	bulk and PXD033628			
+PXD055505	Isc_bulk	MCAO 24 h vs sham, brain	True	homeo_oligodendrocyte	12	-0.0804517816318189	0.1266162172630631	8	-0.3724293022243517	0.2115257389607137	5.0	5.0	bulk and PXD033628			
+PXD055505	Isc_bulk	MCAO 24 h vs sham, brain	True	homeo_endothelial_bbb	7	-0.0543897687711666	0.0906582920356648	8	-0.2634481650959567	0.1546686275536233	5.0	5.0	bulk and PXD033628			
+PXD055505	Isc_bulk	MCAO 24 h vs sham, brain	True	homeo_neuron_synaptic	15	0.1137155044701358	0.0943961991224545	8	-0.1039625210538002	0.3313935299940719	5.0	5.0	bulk and PXD033628			
+PXD055505	Isc_bulk	MCAO 24 h vs sham, brain	True	complement	4	-0.028877794413141	0.190349187420481	8	-0.4678238077375229	0.4100682189112409	5.0	5.0	bulk and PXD033628			
+PXD055505	Isc_bulk	MCAO 24 h vs sham, brain	True	dam_lipid	7	0.0968534045125568	0.102926708123326	8	-0.1404960100427852	0.3342028190678988	5.0	5.0	bulk and PXD033628			
+PXD055505	Isc_bulk	MCAO 24 h vs sham, brain	True	reactive_astro_pan	5	0.2243294363858438	0.1594655618407637	8	-0.1433988086416129	0.5920576814133006	5.0	5.0	bulk and PXD033628			
+PXD055505	Isc_bulk	MCAO 24 h vs sham, brain	True	ribosome_biogenesis	6	0.1350212506261231	0.0837310284862127	8	-0.0580628473079813	0.3281053485602276	5.0	5.0	bulk and PXD033628			
+PXD055505	Isc_bulk	MCAO 24 h vs sham, brain	True	heat_shock	10	-0.0324601635481605	0.0383436364253934	8	-0.1208807477038828	0.0559604206075617	5.0	5.0	bulk and PXD033628			
+PXD055505	Isc_bulk	MCAO 24 h vs sham, brain	True	er_stress_upr	9	0.0057876311023278	0.1111223063904516	8	-0.2504608669474778	0.2620361291521336	5.0	5.0	bulk and PXD033628			
+PXD055505	Isc_bulk	MCAO 24 h vs sham, brain	True	glycolysis	12	0.0060683536495673	0.035078882007939	8	-0.074823693319079	0.0869604006182137	5.0	5.0	bulk and PXD033628			
+PXD055505	Isc_bulk	MCAO 24 h vs sham, brain	True	cholesterol_synthesis	5	-0.06702560875033	0.0749319616125073	8	-0.2398190220877318	0.1057678045870717	5.0	5.0	bulk and PXD033628			
+PXD055505	Isc_bulk	MCAO 24 h vs sham, brain	True	lipid_handling	4	-0.0910880174719924	0.1166705419050402	8	-0.3601307695615261	0.1779547346175412	5.0	5.0	bulk and PXD033628			
+PXD033628	TBI_microglia	mFPI 3 d vs naive, sorted microglia	True	homeo_microglia	5	0.1155433107203182	0.0819272681826085	22	-0.0543634442905439	0.2854500657311805	12.0	12.0	bulk and PXD033628			
+PXD033628	TBI_microglia	mFPI 3 d vs naive, sorted microglia	True	homeo_neuron_synaptic	5	-2.60511250287986	0.436670786410592	22	-3.5107122863572577	-1.6995127194024624	12.0	12.0	bulk and PXD033628			
+PXD033628	TBI_microglia	mFPI 3 d vs naive, sorted microglia	True	dam_lipid	4	0.2831176441869553	0.1639521158508912	22	-0.0568982333020888	0.6231335216759994	12.0	12.0	bulk and PXD033628			
+PXD033628	TBI_microglia	mFPI 3 d vs naive, sorted microglia	True	ribosome_biogenesis	5	-0.0053474965470656	0.1097684157272645	22	-0.2329932576303323	0.2222982645362009	12.0	12.0	bulk and PXD033628			
+PXD033628	TBI_microglia	mFPI 3 d vs naive, sorted microglia	True	heat_shock	5	-0.1623657076779434	0.1058340925295302	22	-0.3818521818409989	0.0571207664851119	12.0	12.0	bulk and PXD033628			
+PXD033628	TBI_microglia	mFPI 3 d vs naive, sorted microglia	True	er_stress_upr	8	0.4770958488408635	0.1228835652090673	22	0.2222509324657507	0.7319407652159764	12.0	12.0	bulk and PXD033628			
+PXD033628	TBI_microglia	mFPI 3 d vs naive, sorted microglia	True	glycolysis	11	-0.2234368257887065	0.1334169659265389	22	-0.5001266782252247	0.0532530266478115	12.0	12.0	bulk and PXD033628			
+PXD033628	TBI_microglia	mFPI 7 d vs naive, sorted microglia	False	homeo_microglia	5	0.0592054068092899	0.1118748046764429	18	-0.1758348360831101	0.2942456497016901	8.0	12.0	bulk and PXD033628			
+PXD033628	TBI_microglia	mFPI 7 d vs naive, sorted microglia	False	homeo_oligodendrocyte	4	-0.6617253590678532	0.649254334001651	18	-2.0257580990939386	0.702307380958232	8.0	12.0	bulk and PXD033628			
+PXD033628	TBI_microglia	mFPI 7 d vs naive, sorted microglia	False	homeo_neuron_synaptic	5	-1.2982438106600331	0.6342042120762866	18	-2.630657417824805	0.0341697965047391	8.0	12.0	bulk and PXD033628			
+PXD033628	TBI_microglia	mFPI 7 d vs naive, sorted microglia	False	dam_lipid	4	0.2421948732387995	0.1926310220920723	18	-0.1625078867085936	0.6468976331861926	8.0	12.0	bulk and PXD033628			
+PXD033628	TBI_microglia	mFPI 7 d vs naive, sorted microglia	False	ribosome_biogenesis	8	0.2607529709299903	0.2106165244802185	18	-0.181735927389467	0.7032418692494478	8.0	12.0	bulk and PXD033628			
+PXD033628	TBI_microglia	mFPI 7 d vs naive, sorted microglia	False	heat_shock	7	-0.2736291292522068	0.124366904185095	18	-0.5349142993312184	-0.0123439591731953	8.0	12.0	bulk and PXD033628			
+PXD033628	TBI_microglia	mFPI 7 d vs naive, sorted microglia	False	er_stress_upr	8	0.1353295443184995	0.1155404841356596	18	-0.1074120053422277	0.3780710939792268	8.0	12.0	bulk and PXD033628			
+PXD033628	TBI_microglia	mFPI 7 d vs naive, sorted microglia	False	glycolysis	9	-0.26474746186985	0.1790649354416522	18	-0.6409489313735559	0.1114540076338558	8.0	12.0	bulk and PXD033628			
+PXD033628	TBI_microglia	mFPI 28 d vs naive, sorted microglia	False	homeo_oligodendrocyte	4	0.3420273169819504	0.7225857610086855	17	-1.1824953779147154	1.8665500118786165	7.0	12.0	bulk and PXD033628			
+PXD033628	TBI_microglia	mFPI 28 d vs naive, sorted microglia	False	dam_lipid	4	0.0746115667512996	0.1810602879541855	17	-0.3073922493014269	0.4566153828040261	7.0	12.0	bulk and PXD033628			
+PXD033628	TBI_microglia	mFPI 28 d vs naive, sorted microglia	False	ribosome_biogenesis	5	-0.262356346012088	0.1383364824340656	17	-0.5542208116341445	0.0295081196099685	7.0	12.0	bulk and PXD033628			
+PXD033628	TBI_microglia	mFPI 28 d vs naive, sorted microglia	False	heat_shock	5	-0.0957450668957194	0.1222422621198327	17	-0.3536536957857259	0.162163561994287	7.0	12.0	bulk and PXD033628			
+PXD033628	TBI_microglia	mFPI 28 d vs naive, sorted microglia	False	er_stress_upr	6	-0.6169183485664378	0.2120310947406072	17	-1.0642648552352223	-0.169571841897653	7.0	12.0	bulk and PXD033628			
+PXD033628	TBI_microglia	mFPI 28 d vs naive, sorted microglia	False	glycolysis	12	-0.1952988642412647	0.1430242255234069	17	-0.4970536032580939	0.1064558747755644	7.0	12.0	bulk and PXD033628			
+				homeo_microglia	10	0.1022	0.1674	8	-0.2837	0.4882			PXD067584	PXD067584_microglia_3mo_TBIveh_vs_sham		
+				homeo_astrocyte	11	-0.1027	0.3038	8	-0.8032	0.5978			PXD067584	PXD067584_microglia_3mo_TBIveh_vs_sham		
+				homeo_oligodendrocyte	4	1.087	0.3243	8	0.3395	1.835			PXD067584	PXD067584_microglia_3mo_TBIveh_vs_sham		
+				homeo_neuron_synaptic	8	0.3378	0.1101	8	0.08383	0.5917			PXD067584	PXD067584_microglia_3mo_TBIveh_vs_sham		
+				dam_lipid	6	0.6559	0.3138	8	-0.06768	1.379			PXD067584	PXD067584_microglia_3mo_TBIveh_vs_sham		
+				reactive_astro_pan	4	-0.1894	0.767	8	-1.958	1.579			PXD067584	PXD067584_microglia_3mo_TBIveh_vs_sham		
+				ribosome_biogenesis	12	0.0493	0.1097	8	-0.2036	0.3022			PXD067584	PXD067584_microglia_3mo_TBIveh_vs_sham		
+				heat_shock	10	-0.2005	0.2541	8	-0.7864	0.3854			PXD067584	PXD067584_microglia_3mo_TBIveh_vs_sham		
+				er_stress_upr	9	0.1941	0.06233	8	0.05034	0.3378			PXD067584	PXD067584_microglia_3mo_TBIveh_vs_sham		
+				glycolysis	13	0.03511	0.2428	8	-0.5249	0.5951			PXD067584	PXD067584_microglia_3mo_TBIveh_vs_sham		
+				lipid_handling	8	0.4503	0.1654	8	0.06874	0.8318			PXD067584	PXD067584_microglia_3mo_TBIveh_vs_sham		
+				homeo_microglia	13	-0.1279	0.09035	8	-0.3363	0.08044			PXD067584	PXD067584_microglia_15mo_TBIveh_vs_sham		
+				homeo_astrocyte	12	-0.09552	0.1923	8	-0.539	0.348			PXD067584	PXD067584_microglia_15mo_TBIveh_vs_sham		
+				homeo_oligodendrocyte	9	0.5696	0.2964	8	-0.1138	1.253			PXD067584	PXD067584_microglia_15mo_TBIveh_vs_sham		
+				homeo_endothelial_bbb	7	-0.6578	0.3499	8	-1.465	0.1491			PXD067584	PXD067584_microglia_15mo_TBIveh_vs_sham		
+				homeo_neuron_synaptic	9	0.1951	0.1665	8	-0.1889	0.5791			PXD067584	PXD067584_microglia_15mo_TBIveh_vs_sham		
+				ifn_type1	7	0.6698	0.1594	8	0.3022	1.037			PXD067584	PXD067584_microglia_15mo_TBIveh_vs_sham		
+				mhc2_antigen	6	0.4501	0.3197	8	-0.2871	1.187			PXD067584	PXD067584_microglia_15mo_TBIveh_vs_sham		
+				complement	4	0.1796	0.08409	8	-0.01431	0.3735			PXD067584	PXD067584_microglia_15mo_TBIveh_vs_sham		
+				dam_lipid	11	0.9222	0.1025	8	0.6857	1.159			PXD067584	PXD067584_microglia_15mo_TBIveh_vs_sham		
+				reactive_astro_pan	4	0.03324	0.2372	8	-0.5137	0.5802			PXD067584	PXD067584_microglia_15mo_TBIveh_vs_sham		
+				proliferation	4	-0.2935	0.08127	8	-0.4809	-0.1061			PXD067584	PXD067584_microglia_15mo_TBIveh_vs_sham		
+				ribosome_biogenesis	15	-0.01429	0.07113	8	-0.1783	0.1497			PXD067584	PXD067584_microglia_15mo_TBIveh_vs_sham		
+				heat_shock	10	-0.02724	0.08038	8	-0.2126	0.1581			PXD067584	PXD067584_microglia_15mo_TBIveh_vs_sham		
+				er_stress_upr	9	0.0632	0.06117	8	-0.07785	0.2042			PXD067584	PXD067584_microglia_15mo_TBIveh_vs_sham		
+				glycolysis	13	0.3098	0.1109	8	0.05417	0.5654			PXD067584	PXD067584_microglia_15mo_TBIveh_vs_sham		
+				cholesterol_synthesis	4	0.1378	0.09222	8	-0.07489	0.3504			PXD067584	PXD067584_microglia_15mo_TBIveh_vs_sham		
+				lipid_handling	8	0.5589	0.09309	8	0.3442	0.7735			PXD067584	PXD067584_microglia_15mo_TBIveh_vs_sham		
+				homeo_microglia	12	-0.1492	0.07649	8	-0.3256	0.02713			PXD067584	PXD067584_microglia_20mo_TBIveh_vs_sham		
+				homeo_astrocyte	9	0.2629	0.5745	8	-1.062	1.588			PXD067584	PXD067584_microglia_20mo_TBIveh_vs_sham		
+				homeo_oligodendrocyte	7	0.06501	0.2766	8	-0.5728	0.7029			PXD067584	PXD067584_microglia_20mo_TBIveh_vs_sham		
+				homeo_endothelial_bbb	5	0.1457	0.1658	8	-0.2366	0.5281			PXD067584	PXD067584_microglia_20mo_TBIveh_vs_sham		
+				homeo_neuron_synaptic	9	-0.07209	0.1442	8	-0.4046	0.2604			PXD067584	PXD067584_microglia_20mo_TBIveh_vs_sham		
+				ifn_type1	7	0.4529	0.08811	8	0.2497	0.6561			PXD067584	PXD067584_microglia_20mo_TBIveh_vs_sham		
+				mhc2_antigen	4	0.2182	0.241	8	-0.3376	0.774			PXD067584	PXD067584_microglia_20mo_TBIveh_vs_sham		
+				complement	4	0.01687	0.09904	8	-0.2115	0.2453			PXD067584	PXD067584_microglia_20mo_TBIveh_vs_sham		
+				dam_lipid	11	0.6182	0.1507	8	0.2706	0.9659			PXD067584	PXD067584_microglia_20mo_TBIveh_vs_sham		
+				ribosome_biogenesis	13	-0.186	0.125	8	-0.4744	0.1023			PXD067584	PXD067584_microglia_20mo_TBIveh_vs_sham		
+				heat_shock	9	0.3959	0.2286	8	-0.1313	0.9232			PXD067584	PXD067584_microglia_20mo_TBIveh_vs_sham		
+				er_stress_upr	9	-0.01608	0.06191	8	-0.1589	0.1267			PXD067584	PXD067584_microglia_20mo_TBIveh_vs_sham		
+				glycolysis	12	0.2431	0.1458	8	-0.09321	0.5794			PXD067584	PXD067584_microglia_20mo_TBIveh_vs_sham		
+				cholesterol_synthesis	4	-0.01759	0.1494	8	-0.3621	0.3269			PXD067584	PXD067584_microglia_20mo_TBIveh_vs_sham		
+				lipid_handling	8	0.3448	0.07563	8	0.1704	0.5192			PXD067584	PXD067584_microglia_20mo_TBIveh_vs_sham		
+				homeo_astrocyte	16	-0.1299	0.1257	8	-0.4199	0.16			PXD067584	PXD067584_astrocyte_3mo_TBIveh_vs_sham		
+				homeo_oligodendrocyte	9	0.6462	0.3084	8	-0.06496	1.357			PXD067584	PXD067584_astrocyte_3mo_TBIveh_vs_sham		
+				homeo_endothelial_bbb	8	0.1361	0.1232	8	-0.148	0.4202			PXD067584	PXD067584_astrocyte_3mo_TBIveh_vs_sham		
+				homeo_neuron_synaptic	10	0.7669	0.3371	8	-0.01044	1.544			PXD067584	PXD067584_astrocyte_3mo_TBIveh_vs_sham		
+				dam_lipid	8	-0.06353	0.08809	8	-0.2667	0.1396			PXD067584	PXD067584_astrocyte_3mo_TBIveh_vs_sham		
+				reactive_astro_pan	4	0.6205	0.2692	8	-0.0001868	1.241			PXD067584	PXD067584_astrocyte_3mo_TBIveh_vs_sham		
+				ribosome_biogenesis	9	-0.2107	0.1488	8	-0.554	0.1325			PXD067584	PXD067584_astrocyte_3mo_TBIveh_vs_sham		
+				heat_shock	10	0.1949	0.08429	8	0.0005569	0.3893			PXD067584	PXD067584_astrocyte_3mo_TBIveh_vs_sham		
+				er_stress_upr	9	0.1275	0.05404	8	0.002892	0.2521			PXD067584	PXD067584_astrocyte_3mo_TBIveh_vs_sham		
+				glycolysis	12	-0.06075	0.1345	8	-0.371	0.2495			PXD067584	PXD067584_astrocyte_3mo_TBIveh_vs_sham		
+				cholesterol_synthesis	7	-0.4794	0.1021	8	-0.7149	-0.2438			PXD067584	PXD067584_astrocyte_3mo_TBIveh_vs_sham		
+				lipid_handling	6	0.05817	0.08318	8	-0.1336	0.25			PXD067584	PXD067584_astrocyte_3mo_TBIveh_vs_sham		
+				homeo_astrocyte	16	0.05862	0.1326	8	-0.2471	0.3643			PXD067584	PXD067584_astrocyte_15mo_TBIveh_vs_sham		
+				homeo_oligodendrocyte	11	0.3681	0.1908	8	-0.07194	0.8082			PXD067584	PXD067584_astrocyte_15mo_TBIveh_vs_sham		
+				homeo_endothelial_bbb	10	0.3399	0.2036	8	-0.1296	0.8094			PXD067584	PXD067584_astrocyte_15mo_TBIveh_vs_sham		
+				homeo_neuron_synaptic	11	0.2177	0.2048	8	-0.2545	0.69			PXD067584	PXD067584_astrocyte_15mo_TBIveh_vs_sham		
+				ifn_type1	4	0.5776	0.2847	8	-0.07896	1.234			PXD067584	PXD067584_astrocyte_15mo_TBIveh_vs_sham		
+				dam_lipid	8	0.3767	0.07167	8	0.2114	0.542			PXD067584	PXD067584_astrocyte_15mo_TBIveh_vs_sham		
+				reactive_astro_pan	5	1.024	0.1592	8	0.6567	1.391			PXD067584	PXD067584_astrocyte_15mo_TBIveh_vs_sham		
+				ribosome_biogenesis	9	-0.4339	0.1472	8	-0.7733	-0.09446			PXD067584	PXD067584_astrocyte_15mo_TBIveh_vs_sham		
+				heat_shock	10	0.1659	0.1227	8	-0.117	0.4488			PXD067584	PXD067584_astrocyte_15mo_TBIveh_vs_sham		
+				er_stress_upr	8	0.0863	0.07555	8	-0.08792	0.2605			PXD067584	PXD067584_astrocyte_15mo_TBIveh_vs_sham		
+				glycolysis	12	-0.003553	0.1128	8	-0.2636	0.2565			PXD067584	PXD067584_astrocyte_15mo_TBIveh_vs_sham		
+				cholesterol_synthesis	7	-0.3468	0.1053	8	-0.5896	-0.1041			PXD067584	PXD067584_astrocyte_15mo_TBIveh_vs_sham		
+				lipid_handling	8	-0.004105	0.1112	8	-0.2606	0.2524			PXD067584	PXD067584_astrocyte_15mo_TBIveh_vs_sham		
+				homeo_astrocyte	15	-0.07046	0.1	8	-0.3012	0.1602			PXD067584	PXD067584_astrocyte_20mo_TBIveh_vs_sham		
+				homeo_oligodendrocyte	8	0.3781	0.4527	8	-0.6657	1.422			PXD067584	PXD067584_astrocyte_20mo_TBIveh_vs_sham		
+				homeo_endothelial_bbb	7	0.03872	0.2499	8	-0.5375	0.6149			PXD067584	PXD067584_astrocyte_20mo_TBIveh_vs_sham		
+				homeo_neuron_synaptic	7	0.1414	0.3395	8	-0.6414	0.9242			PXD067584	PXD067584_astrocyte_20mo_TBIveh_vs_sham		
+				dam_lipid	5	-0.107	0.09311	8	-0.3217	0.1077			PXD067584	PXD067584_astrocyte_20mo_TBIveh_vs_sham		
+				reactive_astro_pan	4	0.5736	0.1693	8	0.1832	0.964			PXD067584	PXD067584_astrocyte_20mo_TBIveh_vs_sham		
+				ribosome_biogenesis	6	-0.276	0.2171	8	-0.7767	0.2247			PXD067584	PXD067584_astrocyte_20mo_TBIveh_vs_sham		
+				heat_shock	10	0.08068	0.09471	8	-0.1377	0.2991			PXD067584	PXD067584_astrocyte_20mo_TBIveh_vs_sham		
+				er_stress_upr	8	-0.05343	0.1988	8	-0.512	0.4051			PXD067584	PXD067584_astrocyte_20mo_TBIveh_vs_sham		
+				glycolysis	12	-0.2522	0.08656	8	-0.4518	-0.05261			PXD067584	PXD067584_astrocyte_20mo_TBIveh_vs_sham		
+				cholesterol_synthesis	7	-0.26	0.0754	8	-0.4339	-0.08615			PXD067584	PXD067584_astrocyte_20mo_TBIveh_vs_sham		
+				lipid_handling	8	0.01792	0.06748	8	-0.1377	0.1735			PXD067584	PXD067584_astrocyte_20mo_TBIveh_vs_sham		
+				homeo_microglia	11	-0.2713	0.1165	8	-0.5398	-0.002695			PXD045168	PXD045168_neonatalHI72h_microglia_HI_vs_sham		
+				homeo_astrocyte	10	-0.3236	0.1841	8	-0.748	0.1009			PXD045168	PXD045168_neonatalHI72h_microglia_HI_vs_sham		
+				homeo_oligodendrocyte	4	-0.6142	0.3032	8	-1.313	0.08491			PXD045168	PXD045168_neonatalHI72h_microglia_HI_vs_sham		
+				homeo_endothelial_bbb	9	-0.809	0.2468	8	-1.378	-0.2399			PXD045168	PXD045168_neonatalHI72h_microglia_HI_vs_sham		
+				homeo_neuron_synaptic	6	0.0834	0.1972	8	-0.3714	0.5382			PXD045168	PXD045168_neonatalHI72h_microglia_HI_vs_sham		
+				ifn_type1	5	0.7114	0.08193	8	0.5225	0.9004			PXD045168	PXD045168_neonatalHI72h_microglia_HI_vs_sham		
+				complement	6	0.08382	0.07351	8	-0.08569	0.2533			PXD045168	PXD045168_neonatalHI72h_microglia_HI_vs_sham		
+				dam_lipid	10	1.166	0.1716	8	0.7706	1.562			PXD045168	PXD045168_neonatalHI72h_microglia_HI_vs_sham		
+				reactive_astro_pan	4	-0.6675	0.1931	8	-1.113	-0.2223			PXD045168	PXD045168_neonatalHI72h_microglia_HI_vs_sham		
+				proliferation	11	0.2285	0.05029	8	0.1125	0.3444			PXD045168	PXD045168_neonatalHI72h_microglia_HI_vs_sham		
+				ribosome_biogenesis	15	0.03382	0.06702	8	-0.1207	0.1884			PXD045168	PXD045168_neonatalHI72h_microglia_HI_vs_sham		
+				heat_shock	8	0.4034	0.06785	8	0.2469	0.5599			PXD045168	PXD045168_neonatalHI72h_microglia_HI_vs_sham		
+				er_stress_upr	9	0.07304	0.071	8	-0.09068	0.2368			PXD045168	PXD045168_neonatalHI72h_microglia_HI_vs_sham		
+				isr_atf4	4	0.5145	0.1383	8	0.1957	0.8334			PXD045168	PXD045168_neonatalHI72h_microglia_HI_vs_sham		
+				glycolysis	13	0.1698	0.1492	8	-0.1742	0.5139			PXD045168	PXD045168_neonatalHI72h_microglia_HI_vs_sham		
+				cholesterol_synthesis	8	-0.4824	0.1136	8	-0.7442	-0.2205			PXD045168	PXD045168_neonatalHI72h_microglia_HI_vs_sham		
+				lipid_handling	11	0.9582	0.1852	8	0.5312	1.385			PXD045168	PXD045168_neonatalHI72h_microglia_HI_vs_sham		
+				homeo_endothelial_bbb	14	-0.8524441554801673	0.1573168289105237	5	-1.2568399383174655	-0.448048372642869			PXD055588 (paired IL - CL)		6.0	6.0
+				homeo_pericyte	6	-0.4348558766023645	0.0864037952590714	5	-0.6569639032253727	-0.2127478499793563			PXD055588 (paired IL - CL)		6.0	6.0
+				homeo_oligodendrocyte	11	-0.4080107834731463	0.3937483521535901	5	-1.420173145330896	0.6041515783846034			PXD055588 (paired IL - CL)		6.0	4.0
+				reactive_astro_pan	8	-0.2344627845205935	0.1277371839250584	5	-0.5628216692536838	0.0938961002124967			PXD055588 (paired IL - CL)		6.0	5.0
+				homeo_astrocyte	14	-0.1692820280025105	0.2763864216851352	5	-0.8797559432028379	0.541191887197817			PXD055588 (paired IL - CL)		6.0	3.0
+				homeo_neuron_synaptic	12	-0.0196629014871556	0.563088577665213	5	-1.4671281710876405	1.4278023681133292			PXD055588 (paired IL - CL)		6.0	2.0
+				cholesterol_synthesis	8	-0.0022437999246315	0.0391169742938741	5	-0.1027971835095171	0.0983095836602539			PXD055588 (paired IL - CL)		6.0	4.0
+				heat_shock	10	0.0137320632987563	0.116002338310882	5	-0.2844614404545356	0.3119255670520483			PXD055588 (paired IL - CL)		6.0	2.0
+				glycolysis	14	0.0495527757379262	0.143698043177857	5	-0.319834803871556	0.4189403553474084			PXD055588 (paired IL - CL)		6.0	2.0
+				er_stress_upr	11	0.1894049580170781	0.0757276518889119	5	-0.0052591683839488	0.3840690844181051			PXD055588 (paired IL - CL)		6.0	1.0
+				complement	6	0.2199052168125221	0.1205323154555115	5	-0.089932963904602	0.5297433975296464			PXD055588 (paired IL - CL)		6.0	2.0
+				homeo_microglia	12	0.2372120656779364	0.1110226749572826	5	-0.0481808059110089	0.5226049372668818			PXD055588 (paired IL - CL)		6.0	1.0
+				nfkb_cytokine	4	0.2873928430318463	0.1164816368061391	5	-0.0120327367272012	0.586818422790894			PXD055588 (paired IL - CL)		6.0	1.0
+				dam_lipid	11	0.3601389919388997	0.0961643598942507	5	0.1129406351591453	0.6073373487186542			PXD055588 (paired IL - CL)		6.0	1.0
+				lipid_handling	11	0.3729369927569021	0.0747049145613241	5	0.1809018963527995	0.5649720891610047			PXD055588 (paired IL - CL)		6.0	0.0
+				mhc2_antigen	6	0.4025985624275691	0.2152023958453644	5	-0.1505968073179406	0.9557939321730788			PXD055588 (paired IL - CL)		6.0	1.0
+				dissociation_ieg	9	0.410374164447551	0.1706556947614924	5	-0.0283102646542368	0.8490585935493389			PXD055588 (paired IL - CL)		6.0	1.0
+				ifn_type1	11	0.4375156242639915	0.1564822180858026	5	0.0352652768525467	0.8397659716754363			PXD055588 (paired IL - CL)		6.0	1.0
+				ribosome_biogenesis	15	0.5981815844991846	0.1053305756923469	5	0.3274207198873217	0.8689424491110475			PXD055588 (paired IL - CL)		6.0	0.0
+				isr_atf4	4	0.7729220860293434	0.1478610740566067	5	0.3928330948617543	1.1530110771969326			PXD055588 (paired IL - CL)		6.0	0.0
+				proliferation	6	0.8170761520025226	0.1678809900033355	5	0.3855243285513066	1.2486279754537386			PXD055588 (paired IL - CL)		6.0	0.0

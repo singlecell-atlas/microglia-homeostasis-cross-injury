@@ -1,0 +1,8 @@
+row	est	lo	hi	n
+Microglia-enriched	0.4478	0.4083	0.4868	172
+Astrocyte-enriched	-0.118	-0.3428	-0.01004	29
+Oligodendrocyte-enriched	0.002705	-0.1177	0.1675	26
+Endothelial-enriched	-0.4066	-0.5691	-0.2951	57
+Pericyte-enriched	-0.3252	-0.6514	-0.04204	13
+Homeostatic program	0.2372120656779364	-0.0481808059110089	0.5226049372668818	12
+Homeostatic, purity-corrected	-0.1682	-0.326	-0.01036	12

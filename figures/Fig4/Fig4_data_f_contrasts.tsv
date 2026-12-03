@@ -1,0 +1,3 @@
+study	celltype	mutant	programme	contrast	est	se	df	lo	hi	p	n_groups	n_genes
+GSE175430	composition	KO	frac_mac_mono	injury_effect_WT	0.1121600574528373	0.0281787298929535	7	0.0455279493688768	0.1787921655367977	0.0053217972944482	{'KO_Control': np.int64(2), 'KO_TBI': np.int64(3), 'WT_Control': np.int64(3), 'WT_TBI': np.int64(3)}	
+GSE175430	composition	KO	frac_mac_mono	KO_minus_WT_in_TBI	-0.1224812005486826	0.0281787298929535	7	-0.189113308632643	-0.0558490924647222	0.0033688739967872	{'KO_Control': np.int64(2), 'KO_TBI': np.int64(3), 'WT_Control': np.int64(3), 'WT_TBI': np.int64(3)}	

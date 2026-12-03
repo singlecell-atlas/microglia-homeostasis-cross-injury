@@ -1,0 +1,10 @@
+# third-party inputs downloaded by the user (never commit; see external/README.md)
+external/GSE313407/
+# raw and intermediate data of a full re-run
+data/
+logs/
+regenerated/
+__pycache__/
+*.pyc
+*.sif
+.DS_Store

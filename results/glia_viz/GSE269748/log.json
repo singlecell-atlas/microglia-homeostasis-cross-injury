@@ -1,0 +1,21 @@
+{
+ "study": "GSE269748",
+ "lab": "Jha_Pitt",
+ "h5ad": "<GLIA_DATA_ROOT>/expansion/stage4_annot/GSE269748_annotated.h5ad",
+ "n_cells": 244876,
+ "n_genes": 31053,
+ "markers_missing": [],
+ "tissue_umap_cells": 60000,
+ "microglia_cells": 81911,
+ "animals_ctrl": 10,
+ "animals_inj": 12,
+ "R_cuts": [
+  -0.5553899999999999,
+  -0.21385000000000004,
+  0.10417999999999993,
+  0.5087400000000002,
+  1.198969999999999
+ ],
+ "microglia_id_match": 1.0,
+ "microglia_umap_cells": 29813
+}

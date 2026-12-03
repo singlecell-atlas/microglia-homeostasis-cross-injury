@@ -1,0 +1,8 @@
+gsm	section	split_hires_y	timepoint	confidence	x_hires	y_hires	note
+GSM8035258	top	<850	rest	none	NA	NA	uninjured 'rest' section (hippocampus intact, no lesion); used as the only control
+GSM8035258	bottom	>=850	2d	clear	1050	1200	dorsal cortex: sharply bounded honeycomb green-fluorescent region (infarct) under the pial surface; centre of that region
+GSM8035259	top	<850	7d	clear	900	450	dorsal cortex: bounded green-fluorescent lesion with tissue clefts; centre of region
+GSM8035259	bottom	>=850	7d	probable	1000	1330	dorsal cortical surface partly torn; green-fluorescent fragments along the top edge; centre placed at the fragments' midpoint
+GSM8035260	top	<800	21d	probable	1250	520	contracted cortical scar at the ventral (flipped) edge with pink/green border; centre of scar band
+GSM8035260	bottom	>=800	21d	probable	850	1250	dorsal cortical scar with surface retraction and dense DAPI/pink cells; centre of scar
+GSM8035261	both	NA	21d_deleter	excluded	NA	NA	Cthrc1-creER;R26-DTA deleter, discarded by the authors; not analysed

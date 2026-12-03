@@ -1,0 +1,104 @@
+claim	location	statement	source	column	stated	observed	status
+C01	R2	microglial NF-kB/cytokine, TBI category mean	Table S4 (TBI v ischemia program summaries)	tbi_mean	1.99	1.9942	PASS
+C02	R2	microglial NF-kB/cytokine, ischemia category mean	Table S4 (TBI v ischemia program summaries)	isc_mean	1.42	1.4232	PASS
+C03	R2	microglial DAM/lipid, TBI	Table S4 (TBI v ischemia program summaries)	tbi_mean	1.68	1.683	PASS
+C04	R2	microglial DAM/lipid, ischemia	Table S4 (TBI v ischemia program summaries)	isc_mean	2.1	2.1029	PASS
+C05	R2	astrocyte pan-reactive, TBI	Table S4 (TBI v ischemia program summaries)	tbi_mean	3.17	3.1656	PASS
+C06	R2	astrocyte pan-reactive, ischemia	Table S4 (TBI v ischemia program summaries)	isc_mean	3.15	3.1506	PASS
+C07	R2	number of shared program x cell-type summaries	Table S4 (TBI v ischemia program summaries)	__count__	19.0	19.0	PASS
+C08	R2	smallest injury-difference FDR	Table S4 (TBI v ischemia program summaries)	__min:d_fdr	0.97	0.9653	PASS
+C09	R2	gene-level TBI vs ischemia Spearman, microglia	Gene-level TBI-ischemia concordance (Figure 2d; Data S1)	spearman_all	0.85	0.8513	PASS
+C10	R2	gene-level Spearman, astrocytes	Gene-level TBI-ischemia concordance (Figure 2d; Data S1)	spearman_all	0.73	0.7291	PASS
+C11	R3	ischemia within-stratum microglial H shift	Table S5b (cell-state category means)	mean	-1.71	-1.7082	PASS
+C12	R3	ischemia within-stratum lower CI	Table S5b (cell-state category means)	lo	-3.03	-3.0261	PASS
+C13	R3	ischemia within-stratum upper CI	Table S5b (cell-state category means)	hi	-0.39	-0.3902	PASS
+C14	R3	ischemia composition	Table S5b (cell-state category means)	mean	-0.11	-0.1076	PASS
+C15	R3	ischemia total H shift	Table S5b (cell-state category means)	mean	-1.81	-1.8134	PASS
+C16	R3	TBI within-stratum (4 labs)	Table S5b (cell-state category means)	mean	-0.89	-0.8913	PASS
+C17	R3	TBI within-stratum upper CI	Table S5b (cell-state category means)	hi	0.43	0.4332	PASS
+C18	R3	TBI low-reactive H, original prespecified (k=4)	Table S5c (validation and criterion re-evaluation)	mean	-1.01	-1.006	PASS
+C19	R3	TBI low-reactive H k=4 lower CI	Table S5c (validation and criterion re-evaluation)	lo	-2.48	-2.477	PASS
+C20	R3	TBI low-reactive H k=4 upper CI	Table S5c (validation and criterion re-evaluation)	hi	0.47	0.4649	PASS
+C21	R3	astrocyte within-stratum, TBI	Table S5b (cell-state category means)	mean	-0.22	-0.2247	PASS
+C22	R3	astrocyte within-stratum, ischemia	Table S5b (cell-state category means)	mean	-0.43	-0.4305	PASS
+C23	R3	microglial coupling change TBI	Table S5b (cell-state category means)	mean	-0.16	-0.1618	PASS
+C24	R3	microglial coupling change ischemia	Table S5b (cell-state category means)	mean	-0.34	-0.3375	PASS
+C25	R4	validation within-stratum FE	Table S5c (validation and criterion re-evaluation)	fe_est	-0.68	-0.6762	PASS
+C26	R4	validation within-stratum FE lower	Table S5c (validation and criterion re-evaluation)	fe_lo	-0.85	-0.8543	PASS
+C27	R4	validation within-stratum FE upper	Table S5c (validation and criterion re-evaluation)	fe_hi	-0.5	-0.498	PASS
+C28	R4	validation lowR FE	Table S5c (validation and criterion re-evaluation)	fe_est	-0.74	-0.7439	PASS
+C29	R4	validation within Hsieh	Table S5c (validation and criterion re-evaluation)	e_Hsieh_UCSF	-0.47	-0.466	PASS
+C30	R4	validation within Newell	Table S5c (validation and criterion re-evaluation)	e_Newell_Iowa	-0.79	-0.79	PASS
+C31	R4	secondary k=6 lowR	Table S5c (validation and criterion re-evaluation)	mean	-0.89	-0.8907	PASS
+C32	R4	secondary k=6 lowR lower	Table S5c (validation and criterion re-evaluation)	lo	-1.62	-1.619	PASS
+C33	R4	secondary k=6 lowR upper	Table S5c (validation and criterion re-evaluation)	hi	-0.16	-0.1627	PASS
+C34	R3	Lv fraction of injured microglia below control median	Table S5d (capture and distribution of the shift)	inj_below_ctrl_median	0.99	0.9913	PASS
+C35	R3	Yang fraction below control median	Table S5d (capture and distribution of the shift)	inj_below_ctrl_median	0.76	0.7632	PASS
+C36	R3	Ji (snRNA) fraction below control median	Table S5d (capture and distribution of the shift)	inj_below_ctrl_median	0.45	0.4535	PASS
+C37	R4	RiboTag microglia 3 d homeostatic	Table S6 (RiboTag and 8-month sorted microglia)	est	-0.82	-0.8156	PASS
+C38	R4	RiboTag 3 d lower	Table S6 (RiboTag and 8-month sorted microglia)	lo	-1.04	-1.0421	PASS
+C39	R4	RiboTag 3 d upper	Table S6 (RiboTag and 8-month sorted microglia)	hi	-0.59	-0.589	PASS
+C40	R4	RiboTag 4 h homeostatic	Table S6 (RiboTag and 8-month sorted microglia)	est	-0.34	-0.3388	PASS
+C41	R5	RiboTag NF-kB 4 h	Table S6 (RiboTag and 8-month sorted microglia)	est	1.77	1.7717	PASS
+C42	R5	RiboTag NF-kB 3 d	Table S6 (RiboTag and 8-month sorted microglia)	est	1.29	1.2882	PASS
+C43	R5	RiboTag IFN 3 d	Table S6 (RiboTag and 8-month sorted microglia)	est	3.03	3.0263	PASS
+C44	R5	RiboTag DAM 3 d	Table S6 (RiboTag and 8-month sorted microglia)	est	2.09	2.0873	PASS
+C45	R4	RiboTag IP enrichment of microglia-enriched genes (3 d)	Table S6 (RiboTag and 8-month sorted microglia)	pc_a_IP_enrichment_median_log2	4.73	4.7297	PASS
+C46	R5	8-month CCI homeostatic	Table S6 (RiboTag and 8-month sorted microglia)	est	0.02	0.0241	PASS
+C47	R4	CCR2 KO monocyte/macrophage fraction	Table S7 (perturbation contrasts)	est	-0.12	-0.1225	PASS
+C48	R6	CCI 2 d NF-kB near-far, exp 1	Table S9 (spatial readings)	est	2.08	2.0793	PASS
+C49	R6	CCI 2 d astro pan-reactive near-far, replication	Table S9 (spatial readings)	est	3.54	3.5378	PASS
+C50	R7	PXD055588 homeostatic protein program	Table S8a (protein program effects)	est	0.24	0.2372	PASS
+C51	R7	TP homeostatic attenuation (24 h)	Table S8b (transcript-protein comparisons)	homeo_A	1.37	1.372	PASS
+C52	R7	purity shift microglia-enriched proteins	Table S8b (transcript-protein comparisons)	est	0.45	0.4478	PASS
+C53	R7	purity-corrected homeostatic protein (24 h)	Table S8b (transcript-protein comparisons)	est	-0.17	-0.1682	PASS
+C54	R7	homeostatic minus MG-enriched transcript-down attenuation	Table S8b (transcript-protein comparisons)	est	0.25	0.2488	PASS
+C55	R7	genome-wide RNA-protein slope	Genome-wide transcript-protein comparison (Figure S6a; Data S1)	slope	0.13	0.134	PASS
+C56	R7	CCI 30 d homeostatic protein (3 months)	Table S8a (protein program effects)	est	0.1	0.1022	PASS
+C57	R7	neonatal HI 72 h homeostatic protein	Table S8a (protein program effects)	est	-0.27	-0.2713	PASS
+C58	R7	flow P2Y12 7 d	Table S8c (flow cytometry and histology)	est	-0.16	-0.1628	PASS
+C59	R7	Mercurio western blot cortex 4 d	Table S8c (flow cytometry and histology)	est_log2_TBI_vs_sham	-0.96	-0.96	PASS
+C60	R7	mFPI 3 d homeostatic protein	Table S8a (protein program effects)	est	0.12	0.1155	PASS
+C61	R6	IKK2 GoF astrocyte homeostatic (sham)	Table S7 (perturbation contrasts)	est	-2.98	-2.9765	PASS
+C62	R6	PLX3397 astrocyte pan-reactive	Table S7 (perturbation contrasts)	est	0.02	0.0195	PASS
+C63	R6	PLX3397 microglial homeostatic (control)	Table S7 (perturbation contrasts)	est	-1.18	-1.1754	PASS
+C64	R5	human chronic TBI homeostatic (Micro-PVM)	Table S10 (human data)	est	0.85	0.8505	PASS
+C65	R3	ischemia least-reactive H (prespecified reading)	Table S5b (cell-state category means)	mean	-1.52	-1.515	PASS
+C66	R3	ischemia least-reactive lower CI	Table S5b (cell-state category means)	lo	-3.32	-3.3171	PASS
+C67	R3	ischemia least-reactive upper CI	Table S5b (cell-state category means)	hi	0.29	0.287	PASS
+C68	R4	validation pooled composition	Table S5c (validation and criterion re-evaluation)	fe_est	-0.22	-0.2194	PASS
+C69	R4	Newell fraction below control median	Table S5d (capture and distribution of the shift)	inj_below_ctrl_median	0.8	0.8046	PASS
+C70	R6	CCI 2 d set 1 astro - DAM mid band	Table S9 (spatial readings)	est	4.06	4.0638	PASS
+C71	R4	CCR2 WT homeostatic injury effect	Table S7 (perturbation contrasts)	est	-0.34	-0.3447	PASS
+C72	R5	GSE271769 homeostatic 28 d	Temporal program effects (Figure 5a; Data S1)	eff_28d	-0.11	-0.1096	PASS
+C73	R5	GSE271769 NF-kB 7 d	Temporal program effects (Figure 5a; Data S1)	eff_7d	0.55	0.5498	PASS
+C74	R7	CCI 30 d homeostatic protein (15 months)	Table S8a (protein program effects)	est	-0.13	-0.1279	PASS
+C75	R7	CCI 30 d homeostatic protein (20 months)	Table S8a (protein program effects)	est	-0.15	-0.1492	PASS
+C76	R1	Jha: microglial fraction of annotated cells, control mean	Figure 1 source data (Data S1: Fig1_data_f_GSE269748.tsv)	__mean:Microglia	0.6	0.6009	PASS
+C77	R1	Jha: microglial fraction, injured mean	Figure 1 source data (Data S1: Fig1_data_f_GSE269748.tsv)	__mean:Microglia	0.3	0.295	PASS
+C78	R1	Jha: neutrophil fraction, injured mean	Figure 1 source data (Data S1: Fig1_data_f_GSE269748.tsv)	__mean:Neutrophil	0.21	0.2093	PASS
+C79	R1	Jha: neutrophil fraction, control mean	Figure 1 source data (Data S1: Fig1_data_f_GSE269748.tsv)	__mean:Neutrophil	0.001	0.0008	PASS
+C80	R3	Jha: strata in which every injured animal is below every control animal (of 6)	Figure 3 source data (Data S1: Fig3_data_f.tsv)	__sepstrata	6.0	6.0	PASS
+C81	R3	Jha: injured animals	Figure 3 source data (Data S1: Fig3_data_f.tsv)	__nunique:unit	12.0	12.0	PASS
+C82	R3	Jha: control animals	Figure 3 source data (Data S1: Fig3_data_f.tsv)	__nunique:unit	10.0	10.0	PASS
+C83	R4	validation labs: labs in which every injured animal is below every control (lowR_H)	Figure 4 source data (Data S1: Fig4_data_b.tsv)	__seplabs	2.0	2.0	PASS
+C84	R4	RiboTag: stroke samples below the sham mean (homeostatic), both times	Figure 4 source data (Data S1: Fig4_data_d.tsv)	__count__	21.0	21.0	PASS
+C85	R4	RiboTag: stroke samples, both times	Figure 4 source data (Data S1: Fig4_data_d.tsv)	__count__	21.0	21.0	PASS
+C86	R7	PXD055588: homeostatic proteins quantified	Figure 6 source data (Data S1: Fig6_data_a.tsv)	__count__	12.0	12.0	PASS
+C87	R7	PXD055588: lowest mean IL-CL among homeostatic proteins	Figure 6 source data (Data S1: Fig6_data_a.tsv)	__min:p	-0.03	-0.0271	PASS
+C88	R7	PXD055588: highest mean IL-CL among homeostatic proteins	Figure 6 source data (Data S1: Fig6_data_a.tsv)	__max:p	0.76	0.7558	PASS
+C89	R7	ischemic transcript estimate, least negative homeostatic gene	Figure 6 source data (Data S1: Fig6_data_b.tsv)	__max:transcript_est	-0.39	-0.394	PASS
+C91	R3	capture meta-regression slope (k=12)	Capture meta-regression across laboratories (analysis output; Results)	delta	-0.37	-0.3684	PASS
+C92	R3	capture meta-regression lower CI	Capture meta-regression across laboratories (analysis output; Results)	d_lo	-3.74	-3.736	PASS
+C93	R3	capture meta-regression upper CI	Capture meta-regression across laboratories (analysis output; Results)	d_hi	3.0	2.999	PASS
+C94	R3	coupling in injured animals, TBI	Table S5b (cell-state category means)	mean	-0.19	-0.1881	PASS
+C95	R3	coupling in injured animals, ischemia	Table S5b (cell-state category means)	mean	-0.27	-0.2738	PASS
+C96	R3	bootstrap: ischemia within-stratum lower CI	Table S5e (bootstrap sensitivity analysis)	lo_bootSE_HK	-3.03	-3.0273	PASS
+C97	R3	bootstrap: TBI within-stratum mean	Table S5e (bootstrap sensitivity analysis)	mean	-0.88	-0.8822	PASS
+C98	R3	bootstrap: TBI within-stratum upper CI	Table S5e (bootstrap sensitivity analysis)	hi_bootSE_HK	0.49	0.4855	PASS
+C99	Methods	largest decomposition remainder	Bootstrap sensitivity analysis, decomposition remainder (Note S5)	__max:max_abs_remainder	0.028	0.0282	PASS
+C100	R7	flow 3 h CCI-sham	Table S8c (flow cytometry and histology)	est	-0.11	-0.1112	PASS
+C101	R7	flow 3 h lower CI	Table S8c (flow cytometry and histology)	lo	-0.23	-0.2342	PASS
+C102	R4	RiboTag 3 d neuronal synaptic program in microglial IP	Table S6 (RiboTag and 8-month sorted microglia)	est	-1.04	-1.0444	PASS
+C103	R4	RiboTag 3 d MHC-II	Table S6 (RiboTag and 8-month sorted microglia)	est	-0.63	-0.6325	PASS
+C90	R7	ischemic transcript estimate, most negative homeostatic gene	Figure 6 source data (Data S1: Fig6_data_b.tsv)	__min:transcript_est	-1.93	-1.929	PASS

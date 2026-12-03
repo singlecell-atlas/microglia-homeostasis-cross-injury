@@ -1,0 +1,13 @@
+Bootstrap: docker
+From: mambaorg/micromamba@sha256:fb18405d6004af757a38ec498a078240b4fd5549146990a484c28bb7e78aace4
+%post
+    micromamba install -y -n base -c conda-forge -c bioconda \
+        scanpy python-igraph leidenalg louvain harmonypy scrublet scikit-misc anndata celltypist
+    micromamba clean -a -y
+    micromamba run -n base python -c "import scanpy as sc, anndata, leidenalg, harmonypy, scrublet, celltypist; print('scanpy-ok', sc.__version__, 'celltypist', celltypist.__version__)"
+%environment
+    export PATH=/opt/conda/bin:$PATH
+%runscript
+    exec "$@"
+%labels
+    capability singlecell-scanpy

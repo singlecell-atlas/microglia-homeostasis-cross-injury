@@ -1,0 +1,26 @@
+program	group	home_celltype	genes	source
+homeo_microglia	identity	Microglia	P2ry12,P2ry13,Tmem119,Cx3cr1,Sall1,Fcrls,Gpr34,Siglech,Olfml3,Hexb,Csf1r,Selplg,Tgfbr1,Slc2a5,Mef2c	Butovsky et al. 2014 Nat Neurosci; Keren-Shaul et al. 2017 Cell (homeostatic genes down in DAM)
+homeo_astrocyte	identity	Astrocyte	Slc1a2,Slc1a3,Glul,Kcnj10,Aqp4,Gja1,Gjb6,Atp1a2,Atp1b2,Slc4a4,Mlc1,Aldh1l1,Sparcl1,Ntsr2,Gpr37l1,Slc6a11,Fgfr3	Cahoy et al. 2008; Zhang et al. 2014 J Neurosci (astrocyte-enriched homeostatic transporters/channels)
+homeo_oligodendrocyte	identity	Oligodendrocyte	Mbp,Plp1,Mog,Mag,Mobp,Cldn11,Cnp,Opalin,Ermn,Tspan2,Mal,Aspa,Trf,Ugt8a,Fa2h,Gjc2,Pllp,Car2	Cahoy et al. 2008; Marques et al. 2016 Science (myelinating oligodendrocyte genes)
+homeo_opc	identity	OPC	Pdgfra,Cspg4,Vcan,Ptprz1,Lhfpl3,Matn4,Megf11,Susd5,Sapcd2,C1ql1	Marques et al. 2016 Science (OPC genes)
+homeo_endothelial_bbb	identity	Endothelial	Cldn5,Ocln,Tjp1,Slc2a1,Mfsd2a,Abcb1a,Abcg2,Lsr,Slco1a4,Slco1c1,Esam,Itm2a,Tfrc,Slc7a5,Slc16a1	Daneman et al. 2010 PLoS One; Munji et al. 2019 Nat Neurosci (BBB module)
+homeo_pericyte	identity	Pericyte	Pdgfrb,Kcnj8,Abcc9,Vtn,Rgs5,Higd1b,Notch3,Atp13a5,Cspg4	Vanlandewijck et al. 2018 Nature (pericyte markers)
+homeo_neuron_synaptic	identity	Neuron_pan	Snap25,Syt1,Syn1,Syn2,Stmn2,Gria1,Gria2,Grin1,Grin2b,Camk2a,Nrgn,Dlg4,Syp,Rbfox3,Atp1a3,Nefl	canonical neuronal/synaptic genes (Cahoy et al. 2008; Zeisel et al. 2015)
+ifn_type1	acquisition		Ifit1,Ifit2,Ifit3,Isg15,Irf7,Rsad2,Oasl2,Ifi27l2a,Bst2,Usp18,Stat1,Ifitm3,Oas1a,Mx1,Zbp1,Rtp4,Xaf1	interferon-stimulated genes (Schoggins 2011; Hammond et al. 2019 IRM)
+nfkb_cytokine	acquisition		Tnf,Il1b,Nfkbia,Ccl2,Ccl3,Ccl4,Cxcl10,Cxcl2,Ccl12,Tnfaip3,Icam1,Socs3,Il6,Ptgs2,Irf1	NF-kB target/cytokine genes (standard)
+mhc2_antigen	acquisition		H2-Aa,H2-Ab1,H2-Eb1,Cd74,H2-DMa,H2-DMb1,Ciita	MHC class II pathway
+complement	acquisition		C1qa,C1qb,C1qc,C3,C4b,C3ar1,C5ar1,Serping1,Cfb,C2	classical/alternative complement components
+dam_lipid	acquisition		Apoe,Lpl,Cst7,Itgax,Spp1,Lgals3,Cd63,Fabp5,Clec7a,Axl,Trem2,Tyrobp,Cd9,Ctsb,Ctsd,Ctsl	Keren-Shaul et al. 2017 (DAM); Hammond et al. 2019
+reactive_astro_pan	acquisition		Lcn2,Steap4,S1pr3,Timp1,Hspb1,Cxcl10,Cd44,Osmr,Cp,Serpina3n,Aspg,Vim,Gfap	Zamanian et al. 2012; Liddelow et al. 2017 (pan-reactive)
+proliferation	acquisition		Mki67,Top2a,Cdk1,Ccnb1,Ccnb2,Birc5,Pcna,Mcm2,Mcm5,Mcm6,Tyms,Rrm2,Cenpf,Ube2c,Hmgb2	cell-cycle genes (Tirosh et al. 2016)
+ribosome_biogenesis	acquisition		Ncl,Npm1,Nop56,Nop58,Fbl,Dkc1,Rrp9,Rrp12,Nop2,Bop1,Pes1,Wdr43,Utp20,Nolc1,Gnl3	nucleolar ribosome biogenesis factors
+heat_shock	stress		Hspa1a,Hspa1b,Hsph1,Dnajb1,Hspa8,Hsp90aa1,Hspb1,Hspd1,Hspe1,Dnaja1,Bag3	HSF1 targets
+er_stress_upr	stress		Hspa5,Xbp1,Herpud1,Sdf2l1,Pdia4,Pdia6,Manf,Creld2,Dnajb9,Hyou1,Calr,Pdia3	UPR/ATF6-XBP1 targets
+isr_atf4	stress		Atf4,Ddit3,Atf3,Trib3,Asns,Chac1,Sesn2,Ppp1r15a,Slc7a11,Mthfd2,Psat1	integrated stress response / ATF4 targets
+oxphos_nuclear	metabolic		PATTERN:^(Nduf[abcsv][0-9]+[a-z]?|Sdh[abcd]|Uqcr[a-z0-9]*|Cox(4i1|5a|5b|6a1|6b1|6c|7a2|7b|7c|8a)|Atp5[a-z0-9]+)$	nuclear-encoded OXPHOS subunits (gene-symbol families; assembly factors excluded)
+oxphos_mito_encoded	metabolic		PATTERN:^mt-	mitochondrial-genome transcripts (technical as well as biological)
+glycolysis	metabolic		Hk1,Hk2,Gpi1,Pfkl,Pfkp,Pfkm,Aldoa,Tpi1,Gapdh,Pgk1,Pgam1,Eno1,Pkm,Ldha,Slc16a3	glycolytic enzymes
+cholesterol_synthesis	metabolic		Hmgcr,Hmgcs1,Sqle,Idi1,Fdps,Fdft1,Cyp51,Dhcr7,Dhcr24,Ldlr,Insig1,Msmo1,Lss,Mvd,Sc5d	SREBP2 targets
+lipid_handling	metabolic		Plin2,Abca1,Abcg1,Cd36,Lipa,Npc2,Soat1,Npc1,Lpl,Apoe,Fabp5,Plin3	lipid uptake/efflux/droplet genes
+ribosomal_proteins	metabolic		PATTERN:^Rp[ls][0-9]+[a-z]?[0-9]?$	cytosolic ribosomal protein genes (global abundant-transcript control)
+dissociation_ieg	technical		Fos,Fosb,Jun,Junb,Jund,Egr1,Egr2,Ier2,Ier3,Dusp1,Nr4a1,Klf2,Klf4,Zfp36	van den Brink et al. 2017 Nat Methods (dissociation-induced genes)

@@ -1,0 +1,4 @@
+contrast	study	celltype	mutant	programme	est	se	df	lo	hi	p	n_groups	n_genes
+injury_effect_Control	GSE276182	Astrocyte	IKK2_LoF	nfkb_cytokine	1.739401387515639	0.4786376545711898	13	0.7053676007771761	2.773435174254102	0.0030280985167854	{'Control_Control': np.int64(5), 'Control_TBI': np.int64(4), 'IKK2_LoF_Control': np.int64(4), 'IKK2_LoF_TBI': np.int64(4)}	15
+injury_effect_IKK2_LoF	GSE276182	Astrocyte	IKK2_LoF	nfkb_cytokine	1.5777369390633358	0.5045283874552877	13	0.4877696245092173	2.6677042536174542	0.0080166144340129	{'Control_Control': np.int64(5), 'Control_TBI': np.int64(4), 'IKK2_LoF_Control': np.int64(4), 'IKK2_LoF_TBI': np.int64(4)}	15
+mutant_minus_control_in_TBI	GSE276182	Astrocyte	IKK2_LoF	nfkb_cytokine	0.0198589762503534	0.5045283874552877	13	-1.070108338303765	1.1098262908044718	0.9692002692143168	{'Control_Control': np.int64(5), 'Control_TBI': np.int64(4), 'IKK2_LoF_Control': np.int64(4), 'IKK2_LoF_TBI': np.int64(4)}	15

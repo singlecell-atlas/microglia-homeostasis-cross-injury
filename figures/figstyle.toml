@@ -1,0 +1,88 @@
+# Figure-style profile of this repository (read by figures/figstyle.py). Inherits the project conventions
+# (Arial; sizes 6/7/8/10; lower-case bold panel labels; one entity = one colour in every figure) and adds the
+# injury-category, species, data-layer and programme colours used by this manuscript. Okabe-Ito based.
+name = "P0003-glia-v1"
+
+[font]
+family = "Arial"
+allowed_sizes = [5, 6, 7, 8, 9, 10]
+require_exact_family = true
+
+# Size hierarchy at final print size (D88, 2026-12-03; author: axis titles looked oversized at the kit default of 8 pt):
+# panel letters 9 pt bold > axis titles 7 pt > tick labels, legends and panel headings 6 pt > dense annotations 5 pt.
+[sizes]
+base = 6
+label = 7
+tick = 6
+legend = 6
+panel = 9
+
+[panel_label]
+case = "lower"
+weight = "bold"
+dx = -0.12
+dy = 1.04
+expect_sequential = true
+
+[export]
+formats = ["pdf", "png"]
+dpi = 600
+
+[colors]
+sequential = "Blues"
+diverging = "RdBu_r"
+strict_categorical = false
+min_distance = 12.0
+
+[colors.categorical]
+# injury categories and roles
+TBI = "#C1484B"
+Ischaemia = "#2C6FAC"
+StabWound = "#8E6BB0"
+HeldOut = "#1B9E77"
+Pooled = "#1A1A1A"
+control = "#9AA0A6"
+neutral = "#6E7276"
+ns = "#BDBDBD"
+# species (always paired with marker shape: mouse circle, rat triangle, human square)
+mouse = "#4D4D4D"
+rat = "#B8863B"
+human = "#7A5C8A"
+# data layers
+scRNA = "#E69F00"
+snRNA = "#F2C76E"
+spatial = "#009E73"
+bulkRNA = "#56B4E9"
+translatome = "#0072B2"
+proteomics = "#CC79A7"
+flow = "#D55E00"
+histology = "#8C5A3C"
+# programmes
+homeo_microglia = "#1A1A1A"
+nfkb_cytokine = "#D55E00"
+ifn_type1 = "#CC79A7"
+dam_lipid = "#E69F00"
+mhc2_antigen = "#56B4E9"
+complement = "#8C5A3C"
+reactive_astro_pan = "#009E73"
+homeo_astrocyte = "#0072B2"
+proliferation = "#7A5C8A"
+# cell-type groups: validated 8-slot categorical palette in fixed order (dataviz validator, light mode: ALL CHECKS PASS;
+# contrast WARN for aqua/yellow/magenta -> clusters are direct-labelled). Order = stacking/legend order.
+Endothelial = "#2a78d6"
+Microglia = "#eb6834"
+Astrocyte = "#1baf7a"
+Neutrophil = "#eda100"
+MacMono = "#e87ba4"
+Mural = "#008300"
+OtherImmune = "#6250d6"
+OligoLineage = "#e34948"
+Oligodendrocyte = "#e34948"
+OPC = "#e34948"
+Pericyte = "#008300"
+Ependymal = "#9AA0A6"
+Neuron = "#7A7F85"
+other_celltype = "#CFCFCF"
+# times (sequential greys->blue for 4 h ... 3 d)
+early = "#9ECAE1"
+late = "#08519C"

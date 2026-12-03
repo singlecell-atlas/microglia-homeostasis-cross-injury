@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the archived version of this repository and, once published, the accompanying article."
+title: "Microglial homeostatic transcripts decline within activation states after traumatic and ischemic brain injury in mice: analysis code and derived data"
+type: software
+authors:
+  - family-names: "Ha"
+    given-names: "Hongseok"
+    orcid: "https://orcid.org/0000-0002-0923-9187"
+    affiliation: "Department of Genomic Medicine, Biomedical Research Institute, Seoul National University Hospital, Seoul, Republic of Korea"
+version: "1.0.0"
+repository-code: "https://github.com/singlecell-atlas/microglia-homeostasis-cross-injury"
+abstract: "Analysis code, derived result tables, rendered figures with panel source data and supplementary tables of a reanalysis of 37 public datasets (single-cell, spatial, bulk and translatome transcriptomics, proteomics, flow cytometry and histology; mouse, rat and human) testing whether the decline of microglial homeostatic transcripts after brain injury is shared by traumatic and focal ischemic injury and occurs within comparable activation states. The accompanying article has not yet been published."
+keywords:
+  - microglia
+  - homeostatic genes
+  - traumatic brain injury
+  - ischemic stroke
+  - single-cell RNA-seq
+  - cell-state decomposition
+  - spatial transcriptomics
+  - cross-laboratory meta-analysis
+  - mouse
+license:
+  - MIT
+  - CC-BY-4.0
+references:
+  - type: software
+    title: "Cross-laboratory single-cell analysis of acute transcriptional responses to experimental traumatic brain injury in mice: analysis code and derived data"
+    authors:
+      - family-names: "Ha"
+        given-names: "Hongseok"
+    version: "1.0.0"
+    doi: "10.5281/zenodo.24366986"
+    notes: "Earlier, separate research object (original TBI analysis); source of the upstream preprocessing code and of one input table. It does not archive this study."

@@ -1,0 +1,7 @@
+celltype	tested	VOTE2	R2	FINAL	FINAL_R3	FINAL_every_removal	R3	FINAL_up	FINAL_down	flex_tested	flex_same
+Ependymal	5335	0	9	2	0	0	0	2	0	1.0	1.0
+OPC	7975	10	4	4	0	0	0	4	0	2.0	2.0
+Endothelial	11716	61	35	5	0	0	0	5	0	5.0	3.0
+Oligodendrocyte	8113	37	16	14	0	0	0	14	0		
+Astrocyte	11392	461	199	140	7	10	14	132	8	114.0	114.0
+Microglia	13408	1386	945	854	13	13	17	632	222	751.0	726.0
