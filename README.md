@@ -6,8 +6,8 @@ Analysis code, derived data, figures and supplementary tables for the study
 > mice** — Hongseok Ha (manuscript; not yet peer reviewed or published).
 
 **Status.** Version 1.0.0, a pre-publication snapshot of the author's analysis repository at source commit
-`02eb975` ([provenance/SOURCE_COMMIT](provenance/SOURCE_COMMIT)). No persistent identifier has been assigned to this
-snapshot yet; when the archived version is published, its DOI is recorded in [CITATION.cff](CITATION.cff).
+`02eb975` ([provenance/SOURCE_COMMIT](provenance/SOURCE_COMMIT)). Archive DOI:
+[10.5281/zenodo.24783135](https://doi.org/10.5281/zenodo.24783135) ([CITATION.cff](CITATION.cff)).
 Original code is licensed under MIT; original derived results, figures, tables and documentation under CC BY 4.0;
 third-party material keeps its own terms ([LICENSING.md](LICENSING.md), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).
 

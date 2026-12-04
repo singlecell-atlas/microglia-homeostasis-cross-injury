@@ -1,10 +1,10 @@
 file	figure	panel_key	rows	columns	generating_script	derived_from
-Fig1_data_b.tsv	Figure 1	b	16	4	figures/Fig1/Fig1.py	/log.json; manuscript/crossinjury_v1/audit/species_design_audit.tsv
-Fig1_data_cd_GSE174574.tsv	Figure 1	cd_GSE174574	53933	7	figures/Fig1/Fig1.py	/log.json; manuscript/crossinjury_v1/audit/species_design_audit.tsv
-Fig1_data_cd_GSE269748.tsv	Figure 1	cd_GSE269748	60000	7	figures/Fig1/Fig1.py	/log.json; manuscript/crossinjury_v1/audit/species_design_audit.tsv
-Fig1_data_e.tsv	Figure 1	e	352	7	figures/Fig1/Fig1.py	/log.json; manuscript/crossinjury_v1/audit/species_design_audit.tsv
-Fig1_data_f_GSE174574.tsv	Figure 1	f_GSE174574	6	11	figures/Fig1/Fig1.py	/log.json; manuscript/crossinjury_v1/audit/species_design_audit.tsv
-Fig1_data_f_GSE269748.tsv	Figure 1	f_GSE269748	22	11	figures/Fig1/Fig1.py	/log.json; manuscript/crossinjury_v1/audit/species_design_audit.tsv
+Fig1_data_b.tsv	Figure 1	b	16	4	figures/Fig1/Fig1.py	manuscript/crossinjury_v1/audit/species_design_audit.tsv
+Fig1_data_cd_GSE174574.tsv	Figure 1	cd_GSE174574	53933	7	figures/Fig1/Fig1.py	manuscript/crossinjury_v1/audit/species_design_audit.tsv
+Fig1_data_cd_GSE269748.tsv	Figure 1	cd_GSE269748	60000	7	figures/Fig1/Fig1.py	manuscript/crossinjury_v1/audit/species_design_audit.tsv
+Fig1_data_e.tsv	Figure 1	e	352	7	figures/Fig1/Fig1.py	manuscript/crossinjury_v1/audit/species_design_audit.tsv
+Fig1_data_f_GSE174574.tsv	Figure 1	f_GSE174574	6	11	figures/Fig1/Fig1.py	manuscript/crossinjury_v1/audit/species_design_audit.tsv
+Fig1_data_f_GSE269748.tsv	Figure 1	f_GSE269748	22	11	figures/Fig1/Fig1.py	manuscript/crossinjury_v1/audit/species_design_audit.tsv
 Fig2_data_a_c.tsv	Figure 2	a_c	157	13	figures/Fig2/Fig2.py	gene_delta.tsv.gz; results/discovery_s3_comparators/category_meta_regression.tsv
 Fig2_data_b.tsv	Figure 2	b	12	11	figures/Fig2/Fig2.py	gene_delta.tsv.gz; results/discovery_s3_comparators/category_meta_regression.tsv
 Fig2_data_d.tsv	Figure 2	d	7935	4	figures/Fig2/Fig2.py	gene_delta.tsv.gz; results/discovery_s3_comparators/category_meta_regression.tsv
