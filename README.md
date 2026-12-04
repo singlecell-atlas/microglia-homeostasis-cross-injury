@@ -6,7 +6,7 @@ Analysis code, derived data, figures and supplementary tables for the study
 > mice** — Hongseok Ha (manuscript; not yet peer reviewed or published).
 
 **Status.** Version 1.0.0, a pre-publication snapshot of the author's analysis repository at source commit
-`02eb975` ([provenance/SOURCE_COMMIT](provenance/SOURCE_COMMIT)). Archive DOI:
+`d146447` ([provenance/SOURCE_COMMIT](provenance/SOURCE_COMMIT)). Archive DOI:
 [10.5281/zenodo.24783135](https://doi.org/10.5281/zenodo.24783135) ([CITATION.cff](CITATION.cff)).
 Original code is licensed under MIT; original derived results, figures, tables and documentation under CC BY 4.0;
 third-party material keeps its own terms ([LICENSING.md](LICENSING.md), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).
@@ -32,15 +32,13 @@ Analysis plans for each stage after the original TBI analysis were committed bef
 ([docs/analysis_plans/](docs/analysis_plans/README.md)). Every principal number of the manuscript was checked
 programmatically against the analysis outputs (Table S11, `metadata/claims_check.tsv`).
 
-## 2. Relation to the earlier TBI analysis
+## 2. Upstream TBI analysis
 
-The four discovery TBI datasets were processed, quality-controlled and annotated for an earlier cross-laboratory TBI
-analysis by the same author, whose code and derived data are archived separately (Zenodo,
-doi:[10.5281/zenodo.24366986](https://doi.org/10.5281/zenodo.24366986)). **That record is a different research object
-and does not contain the analyses of this study.** This repository is self-contained for the present study: the
-upstream preprocessing code it depends on is included under [`analysis/upstream/`](analysis/upstream) (no changes since
-the commit archived in that record), and one result table of the earlier analysis is used as an input
-(`results/core_markers_v4/tiers_by_celltype.tsv`, Figure S1; byte-identical to the archived copy).
+The four discovery TBI datasets were processed, quality-controlled and annotated in an earlier cross-laboratory TBI
+analysis by the same author. This repository includes the upstream preprocessing code under
+[`analysis/upstream/`](analysis/upstream) and the earlier result table used as an input
+(`results/core_markers_v4/tiers_by_celltype.tsv`, Figure S1). The current archive contains the code and derived data
+needed for this study without requiring a separate TBI archive.
 
 ## 3. Repository map
 

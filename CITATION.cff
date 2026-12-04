@@ -25,12 +25,3 @@ keywords:
 license:
   - MIT
   - CC-BY-4.0
-references:
-  - type: software
-    title: "Cross-laboratory single-cell analysis of acute transcriptional responses to experimental traumatic brain injury in mice: analysis code and derived data"
-    authors:
-      - family-names: "Ha"
-        given-names: "Hongseok"
-    version: "1.0.0"
-    doi: "10.5281/zenodo.24366986"
-    notes: "Earlier, separate research object (original TBI analysis); source of the upstream preprocessing code and of one input table. It does not archive this study."
