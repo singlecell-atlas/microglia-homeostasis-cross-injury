@@ -1,0 +1,13 @@
+lab	category	accession	assay	model	region	time	n_injured	n_control	microglia_per_unit_median	median_umi_ctrl	median_genes_ctrl	det_ctrl_P2ry12	det_ctrl_Tmem119	det_ctrl_Sall1	det_ctrl_Gpr34	det_ctrl_Siglech	det_ctrl_mean10	within_est	within_lo	within_hi	nuclear
+Jha_Pitt	TBI	GSE269748	scRNA (10x)	CCI; CCI+haemorrhagic shock	cortex+hippocampus	24 h	12	10	3487	2343	1148	0.9052	0.8664	0.3918	0.8512	0.819	0.8203	-1.486	-1.834	-1.138	False
+Ji_Petretto	TBI	GSE277487	snRNA	severe CCI	cortex	6 h, 2 d (4 d secondary)	6	3	307	960.5	729.5	0.4151	0.3882	0.1161	0.2645	0.3409	0.3595	0.1144	-0.8435	1.072	True
+Dietrich_Miami	TBI	GSE290150	scRNA	CCI	cortex	24 h	3	3	3332	8838	3201	0.9701	0.9506	0.8075	0.9649	0.963	0.9454	-1.882	-3.766	0.00103	False
+Yang_UCLA	TBI	GSE180862	scRNA	FPI	cortex+hippocampus (summed per animal)	24 h (7 d secondary)	3	3	505	748	514	0.821	0.4082	0.1976	0.5419	0.7651	0.6369	-0.5786	-0.8621	-0.2952	False
+Hao	Ischaemia	GSE174574	scRNA	MCAO	brain (ischemic)	24 h	3	3	2096	2417	1215	0.9947	0.9865	0.2682	0.9694	0.9062	0.8801	-2.234	-2.437	-2.031	False
+Lv	Ischaemia	GSE245386	scRNA	tMCAO 1 h	hemisphere	24 h	2	3	4325	9587	3125	0.9724	0.9552	0.5927	0.9558	0.941	0.917	-3.1	-3.966	-2.233	False
+Dong	Ischaemia	GSE332910	snRNA	tMCAO/R	striatum	24 h (0 h-14 d time course)	3	3	423	1155	769	0.6064	0.3825	0.1784	0.326	0.5953	0.5396	-0.2921	-1.17	0.5858	True
+ZhangW	Ischaemia	GSE349751	scRNA	dMCAO	peri-infarct cortex	3 d	3	3	3124	5995	2229	0.9658	0.9458	0.7733	0.9622	0.9589	0.9363	-1.038	-1.493	-0.583	False
+LiP	Ischaemia	GSE319066	scRNA (BD Rhapsody)	tMCAO	brain	1 d (3 d secondary)	2	2	6148	3892	1845	0.9082	0.8057	0.7392	0.751	0.8618	0.8487	-1.816	-2.727	-0.9045	False
+Ninkovic	StabWound	GSE226207	scRNA	stab wound	cortex	3 d (5 d secondary)	2	5	666	3833	1616	0.9549	0.9561	0.3953	0.9389	0.9239	0.886	-1.188	-2.102	-0.2728	False
+Hsieh_UCSF	TBI_val	GSE175430	scRNA	CCI; Ccr2-/- vs WT	brain (CD45+)	4 d	3	3	1.304e+04	2829	1420	0.9469	0.8626	0.4804	0.9353	0.7702	0.8295	-0.466	-0.8919	-0.04007	False
+Newell_Iowa	TBI_val	GSE328709	scRNA	TBI; microglial Ifnar1 KO vs WT	forebrain (sorted microglia)	7 d	4	3	3202	6555	2813	0.955	0.8063	0.7573	0.8887	0.9315	0.8854	-0.79	-1.08	-0.4998	False

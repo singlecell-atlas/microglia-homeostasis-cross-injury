@@ -1,0 +1,193 @@
+family	spec	quantity	cat	k	mean	lo	hi	p	n_neg	n_ci_below0	e_Jha_Pitt	e_Ji_Petretto	e_Dietrich_Miami	e_Yang_UCLA	e_Hao	e_Lv	e_Dong	e_ZhangW	e_LiP	e_Hsieh_UCSF	e_Newell_Iowa
+A1_separate_axis	A1_dam_lipid_only	composition	TBI	4	-0.038	-0.10939	0.033386	0.18883	3	1	-0.01395	0.089546	-0.090889	-0.058277							
+A1_separate_axis	A1_dam_lipid_only	composition	Ischemia	5	0.027173	-0.37934	0.43369	0.8618	1	1					-0.54071	0.25793	0.18338	0.055611	0.1886		
+A1_separate_axis	A1_dam_lipid_only	composition	TBI_val	2	-0.059434	-1.7029	1.584	0.72579	1	1										-0.16777	0.094989
+A1_separate_axis	A1_dam_lipid_only	composition	TBI_plus_val_secondary	6	-0.058388	-0.14484	0.028066	0.14306	4	2	-0.01395	0.089546	-0.090889	-0.058277						-0.16777	0.094989
+A1_separate_axis	A1_dam_lipid_only	lowR_H	TBI	4	-1.0595	-2.6593	0.54037	0.12566	4	3	-1.5615	-0.14508	-2.5967	-0.55117							
+A1_separate_axis	A1_dam_lipid_only	lowR_H	Ischemia	5	-1.5658	-3.2291	0.097442	0.059184	4	3					-2.4986	-3.1588	0.083435	-1.6639	-0.52687		
+A1_separate_axis	A1_dam_lipid_only	lowR_H	TBI_val	2	-0.76326	-3.0554	1.5288	0.14775	2	2										-0.96009	-0.59794
+A1_separate_axis	A1_dam_lipid_only	lowR_H	TBI_plus_val_secondary	6	-0.90329	-1.661	-0.14564	0.027952	6	5	-1.5615	-0.14508	-2.5967	-0.55117						-0.96009	-0.59794
+A1_separate_axis	A1_dam_lipid_only	top_H	TBI	4	-1.2791	-3.4927	0.93457	0.16322	3	3	-2.2508	0.66401	-2.4819	-1.1978							
+A1_separate_axis	A1_dam_lipid_only	top_H	Ischemia	5	-2.1521	-3.888	-0.41622	0.026242	5	4					-3.7758	-2.6369	-0.20763	-1.2853	-2.8117		
+A1_separate_axis	A1_dam_lipid_only	top_H	TBI_val	2	-0.852	-1.2349	-0.46906	0.02251	2	2										-0.82502	-0.88567
+A1_separate_axis	A1_dam_lipid_only	top_H	TBI_plus_val_secondary	6	-1.1185	-2.2053	-0.031606	0.045682	5	5	-2.2508	0.66401	-2.4819	-1.1978						-0.82502	-0.88567
+A1_separate_axis	A1_dam_lipid_only	total	TBI	4	-1.0622	-2.6814	0.55696	0.12805	3	3	-1.8007	0.1981	-2.2232	-0.74564							
+A1_separate_axis	A1_dam_lipid_only	total	Ischemia	5	-1.8134	-3.3678	-0.25902	0.031701	5	4					-3.1044	-2.9291	-0.08624	-1.1671	-1.7325		
+A1_separate_axis	A1_dam_lipid_only	total	TBI_val	2	-0.70898	-0.90247	-0.51549	0.013672	2	2										-0.72697	-0.69609
+A1_separate_axis	A1_dam_lipid_only	total	TBI_plus_val_secondary	6	-0.91284	-1.6666	-0.15911	0.026454	5	5	-1.8007	0.1981	-2.2232	-0.74564						-0.72697	-0.69609
+A1_separate_axis	A1_dam_lipid_only	within	TBI	4	-1.037	-2.5862	0.51214	0.12297	3	2	-1.7867	0.11069	-2.1304	-0.68771							
+A1_separate_axis	A1_dam_lipid_only	within	Ischemia	5	-1.8461	-3.2411	-0.451	0.021316	5	4					-2.5637	-3.1867	-0.26645	-1.2227	-1.9136		
+A1_separate_axis	A1_dam_lipid_only	within	TBI_val	2	-0.69624	-2.1291	0.73658	0.10222	2	2										-0.5587	-0.78869
+A1_separate_axis	A1_dam_lipid_only	within	TBI_plus_val_secondary	6	-0.87606	-1.6066	-0.14549	0.027392	5	4	-1.7867	0.11069	-2.1304	-0.68771						-0.5587	-0.78869
+A1_separate_axis	A1_nfkb_cytokine_only	composition	TBI	4	-0.14336	-0.30639	0.019662	0.067931	4	2	-0.25167	-0.039094	-0.17286	-0.11382							
+A1_separate_axis	A1_nfkb_cytokine_only	composition	Ischemia	5	-0.082697	-0.32665	0.16126	0.3999	3	2					-0.42557	0.037527	-0.026124	0.015187	-0.0064722		
+A1_separate_axis	A1_nfkb_cytokine_only	composition	TBI_val	2	-0.017847	-0.53952	0.50383	0.73895	1	1										-0.053837	0.02899
+A1_separate_axis	A1_nfkb_cytokine_only	composition	TBI_plus_val_secondary	6	-0.085673	-0.20021	0.028865	0.11253	5	3	-0.25167	-0.039094	-0.17286	-0.11382						-0.053837	0.02899
+A1_separate_axis	A1_nfkb_cytokine_only	lowR_H	TBI	4	-0.89425	-2.5005	0.71205	0.17456	3	3	-1.6243	0.32785	-1.963	-0.55817							
+A1_separate_axis	A1_nfkb_cytokine_only	lowR_H	Ischemia	5	-1.8818	-3.6643	-0.099347	0.042763	5	3					-3.706	-2.8544	-0.018455	-1.4052	-1.4098		
+A1_separate_axis	A1_nfkb_cytokine_only	lowR_H	TBI_val	2	-0.75342	-1.0124	-0.49445	0.017217	2	2										-0.73091	-0.77187
+A1_separate_axis	A1_nfkb_cytokine_only	lowR_H	TBI_plus_val_secondary	6	-0.82205	-1.5705	-0.073555	0.036969	5	5	-1.6243	0.32785	-1.963	-0.55817						-0.73091	-0.77187
+A1_separate_axis	A1_nfkb_cytokine_only	top_H	TBI	4	-1.4736	-3.1128	0.16557	0.064524	3	3	-1.933	0.047407	-2.686	-1.3163							
+A1_separate_axis	A1_nfkb_cytokine_only	top_H	Ischemia	5	-1.893	-3.3598	-0.42627	0.023099	5	4					-3.1068	-2.8922	-0.21226	-1.2816	-1.8707		
+A1_separate_axis	A1_nfkb_cytokine_only	top_H	TBI_val	2	-0.95174	-3.543	1.6395	0.13438	2	2										-1.1817	-0.77086
+A1_separate_axis	A1_nfkb_cytokine_only	top_H	TBI_plus_val_secondary	6	-1.2727	-2.1025	-0.44285	0.010934	5	5	-1.933	0.047407	-2.686	-1.3163						-1.1817	-0.77086
+A1_separate_axis	A1_nfkb_cytokine_only	total	TBI	4	-1.0622	-2.6814	0.55696	0.12805	3	3	-1.8007	0.1981	-2.2232	-0.74564							
+A1_separate_axis	A1_nfkb_cytokine_only	total	Ischemia	5	-1.8134	-3.3678	-0.25902	0.031701	5	4					-3.1044	-2.9291	-0.08624	-1.1671	-1.7325		
+A1_separate_axis	A1_nfkb_cytokine_only	total	TBI_val	2	-0.70898	-0.90247	-0.51549	0.013672	2	2										-0.72697	-0.69609
+A1_separate_axis	A1_nfkb_cytokine_only	total	TBI_plus_val_secondary	6	-0.91284	-1.6666	-0.15911	0.026454	5	5	-1.8007	0.1981	-2.2232	-0.74564						-0.72697	-0.69609
+A1_separate_axis	A1_nfkb_cytokine_only	within	TBI	4	-0.94171	-2.4269	0.54349	0.13694	3	3	-1.5488	0.23858	-2.05	-0.62745							
+A1_separate_axis	A1_nfkb_cytokine_only	within	Ischemia	5	-1.7316	-3.1774	-0.28573	0.029238	5	4					-2.6788	-2.9665	-0.066776	-1.1821	-1.7253		
+A1_separate_axis	A1_nfkb_cytokine_only	within	TBI_val	2	-0.70472	-1.0096	-0.39986	0.021666	2	2										-0.67311	-0.72293
+A1_separate_axis	A1_nfkb_cytokine_only	within	TBI_plus_val_secondary	6	-0.83866	-1.5067	-0.17064	0.023278	5	5	-1.5488	0.23858	-2.05	-0.62745						-0.67311	-0.72293
+A2_joint_strata	A2_nfkb_x_dam_tertiles_9strata	composition	TBI	4	-0.066106	-0.25555	0.12334	0.34778	3	1	-0.13481	0.11714	-0.10479	-0.10823							
+A2_joint_strata	A2_nfkb_x_dam_tertiles_9strata	composition	Ischemia	5	0.04551	-0.25892	0.34994	0.6994	1	1					-0.38613	0.18026	0.1925	0.14261	0.10465		
+A2_joint_strata	A2_nfkb_x_dam_tertiles_9strata	composition	TBI_val	2	0.0090973	-1.0428	1.061	0.93032	1	1										-0.046046	0.13339
+A2_joint_strata	A2_nfkb_x_dam_tertiles_9strata	composition	TBI_plus_val_secondary	6	-0.050499	-0.15711	0.056109	0.27768	4	2	-0.13481	0.11714	-0.10479	-0.10823						-0.046046	0.13339
+A2_joint_strata	A2_nfkb_x_dam_tertiles_9strata	top_H	TBI	4	-1.2568	-3.1974	0.68387	0.13137	3	3	-2.0456	0.47481	-2.4536	-1.1197							
+A2_joint_strata	A2_nfkb_x_dam_tertiles_9strata	top_H	Ischemia	5	-1.9103	-3.5014	-0.31926	0.029009	5	4					-3.2258	-2.8331	-0.094144	-1.0962	-2.2237		
+A2_joint_strata	A2_nfkb_x_dam_tertiles_9strata	top_H	TBI_val	2	-0.71654	-2.3245	0.89143	0.11129	2	2										-0.85892	-0.60406
+A2_joint_strata	A2_nfkb_x_dam_tertiles_9strata	top_H	TBI_plus_val_secondary	6	-1.0526	-2.0032	-0.10204	0.03597	5	5	-2.0456	0.47481	-2.4536	-1.1197						-0.85892	-0.60406
+A2_joint_strata	A2_nfkb_x_dam_tertiles_9strata	total	TBI	4	-1.0622	-2.6814	0.55696	0.12805	3	3	-1.8007	0.1981	-2.2232	-0.74564							
+A2_joint_strata	A2_nfkb_x_dam_tertiles_9strata	total	Ischemia	5	-1.8134	-3.3678	-0.25902	0.031701	5	4					-3.1044	-2.9291	-0.08624	-1.1671	-1.7325		
+A2_joint_strata	A2_nfkb_x_dam_tertiles_9strata	total	TBI_val	2	-0.70898	-0.90247	-0.51549	0.013672	2	2										-0.72697	-0.69609
+A2_joint_strata	A2_nfkb_x_dam_tertiles_9strata	total	TBI_plus_val_secondary	6	-0.91284	-1.6666	-0.15911	0.026454	5	5	-1.8007	0.1981	-2.2232	-0.74564						-0.72697	-0.69609
+A2_joint_strata	A2_nfkb_x_dam_tertiles_9strata	within	TBI	4	-1.0061	-2.4948	0.4825	0.1206	3	3	-1.6657	0.085862	-2.1206	-0.63356							
+A2_joint_strata	A2_nfkb_x_dam_tertiles_9strata	within	Ischemia	5	-1.8571	-3.2501	-0.46406	0.020811	5	4					-2.7184	-3.1089	-0.26916	-1.3093	-1.8298		
+A2_joint_strata	A2_nfkb_x_dam_tertiles_9strata	within	TBI_val	2	-0.77729	-1.657	0.10242	0.056556	2	2										-0.68037	-0.82675
+A2_joint_strata	A2_nfkb_x_dam_tertiles_9strata	within	TBI_plus_val_secondary	6	-0.89077	-1.5711	-0.21044	0.019983	5	5	-1.6657	0.085862	-2.1206	-0.63356						-0.68037	-0.82675
+A3_continuous	A3a_R_continuous	within	TBI	4	-0.77173	-2.0085	0.46504	0.14126	3	2	-1.3012	0.24246	-1.6829	-0.56095							
+A3_continuous	A3a_R_continuous	within	Ischemia	5	-1.4993	-2.7548	-0.24376	0.029503	5	4					-1.5939	-3.0371	-0.21246	-0.92574	-1.7612		
+A3_continuous	A3a_R_continuous	within	TBI_val	2	-0.62254	-3.3097	2.0646	0.20848	2	1										-0.39546	-0.8195
+A3_continuous	A3a_R_continuous	within	TBI_plus_val_secondary	6	-0.70712	-1.2821	-0.13211	0.025062	5	3	-1.3012	0.24246	-1.6829	-0.56095						-0.39546	-0.8195
+A3_continuous	A3b_nfkb_dam	within	TBI	4	-0.82162	-2.1825	0.53927	0.15044	3	2	-1.4264	0.26422	-1.7627	-0.60525							
+A3_continuous	A3b_nfkb_dam	within	Ischemia	5	-1.5493	-2.9318	-0.16674	0.035827	5	4					-1.6801	-3.1658	-0.28163	-0.67204	-1.9172		
+A3_continuous	A3b_nfkb_dam	within	TBI_val	2	-0.54672	-3.8029	2.7095	0.27905	2	1										-0.28002	-0.79297
+A3_continuous	A3b_nfkb_dam	within	TBI_plus_val_secondary	6	-0.70497	-1.3813	-0.028673	0.043843	5	3	-1.4264	0.26422	-1.7627	-0.60525						-0.28002	-0.79297
+A3_continuous	A3c_five_axis	within	TBI	4	-0.80563	-2.0886	0.47736	0.13955	3	2	-1.3624	0.2037	-1.7465	-0.58968							
+A3_continuous	A3c_five_axis	within	Ischemia	5	-1.5256	-2.9347	-0.11662	0.039697	5	4					-1.7628	-3.1141	-0.24795	-0.58232	-1.9259		
+A3_continuous	A3c_five_axis	within	TBI_val	2	-0.4488	-4.1046	3.207	0.36293	2	1										-0.14744	-0.7235
+A3_continuous	A3c_five_axis	within	TBI_plus_val_secondary	6	-0.65385	-1.3131	0.005434	0.051304	5	3	-1.3624	0.2037	-1.7465	-0.58968						-0.14744	-0.7235
+A3_continuous	A3d_five_axis_overlap_restricted	within	TBI	4	-0.834	-2.132	0.46395	0.13342	3	2	-1.4213	0.14876	-1.7763	-0.52707							
+A3_continuous	A3d_five_axis_overlap_restricted	within	Ischemia	5	-1.5949	-2.93	-0.25992	0.029461	5	4					-1.84	-3.1431	-0.30512	-0.81862	-1.8242		
+A3_continuous	A3d_five_axis_overlap_restricted	within	TBI_val	2	-0.43796	-3.8243	2.9484	0.34802	2	1										-0.15453	-0.68856
+A3_continuous	A3d_five_axis_overlap_restricted	within	TBI_plus_val_secondary	6	-0.66437	-1.3296	0.00090794	0.050213	5	3	-1.4213	0.14876	-1.7763	-0.52707						-0.15453	-0.68856
+B3_binning	B3i_quintiles_5strata	composition	TBI	4	-0.081849	-0.27938	0.11568	0.27891	3	2	-0.12636	0.1112	-0.18003	-0.10803							
+B3_binning	B3i_quintiles_5strata	composition	Ischemia	5	-0.0012367	-0.33199	0.32951	0.99221	2	2					-0.44456	0.17935	0.18899	-0.040334	0.12173		
+B3_binning	B3i_quintiles_5strata	composition	TBI_val	2	-0.025126	-1.5451	1.4948	0.8682	1	1										-0.12772	0.11435
+B3_binning	B3i_quintiles_5strata	composition	TBI_plus_val_secondary	6	-0.094991	-0.19777	0.0077884	0.063495	4	3	-0.12636	0.1112	-0.18003	-0.10803						-0.12772	0.11435
+B3_binning	B3i_quintiles_5strata	lowR_H	TBI	4	-1.006	-2.477	0.4649	0.11772	4	3	-1.7238	-0.13258	-2.0394	-0.41295							
+B3_binning	B3i_quintiles_5strata	lowR_H	Ischemia	5	-1.515	-3.3171	0.28705	0.079884	4	4					-3.0262	-3.0687	0.082576	-1.2462	-0.41983		
+B3_binning	B3i_quintiles_5strata	lowR_H	TBI_val	2	-0.74391	-1.8982	0.41041	0.077362	2	2										-0.87329	-0.68012
+B3_binning	B3i_quintiles_5strata	lowR_H	TBI_plus_val_secondary	6	-0.89069	-1.6186	-0.16275	0.025514	6	5	-1.7238	-0.13258	-2.0394	-0.41295						-0.87329	-0.68012
+B3_binning	B3i_quintiles_5strata	top_H	TBI	4	-1.2628	-2.9265	0.40093	0.094548	3	3	-1.8943	0.28742	-2.3759	-1.1267							
+B3_binning	B3i_quintiles_5strata	top_H	Ischemia	5	-1.9145	-3.4422	-0.38667	0.025372	5	4					-3.1671	-2.7825	-0.11336	-1.2418	-2.2083		
+B3_binning	B3i_quintiles_5strata	top_H	TBI_val	2	-0.69338	-1.7042	0.31746	0.072724	2	2										-0.79298	-0.62984
+B3_binning	B3i_quintiles_5strata	top_H	TBI_plus_val_secondary	6	-1.0402	-1.8555	-0.22491	0.021961	5	5	-1.8943	0.28742	-2.3759	-1.1267						-0.79298	-0.62984
+B3_binning	B3i_quintiles_5strata	total	TBI	4	-1.0622	-2.6814	0.55696	0.12805	3	3	-1.8007	0.1981	-2.2232	-0.74564							
+B3_binning	B3i_quintiles_5strata	total	Ischemia	5	-1.8134	-3.3678	-0.25902	0.031701	5	4					-3.1044	-2.9291	-0.08624	-1.1671	-1.7325		
+B3_binning	B3i_quintiles_5strata	total	TBI_val	2	-0.70898	-0.90247	-0.51549	0.013672	2	2										-0.72697	-0.69609
+B3_binning	B3i_quintiles_5strata	total	TBI_plus_val_secondary	6	-0.91284	-1.6666	-0.15911	0.026454	5	5	-1.8007	0.1981	-2.2232	-0.74564						-0.72697	-0.69609
+B3_binning	B3i_quintiles_5strata	within	TBI	4	-0.98881	-2.4448	0.46718	0.11943	3	3	-1.6742	0.088577	-2.0438	-0.63317							
+B3_binning	B3i_quintiles_5strata	within	Ischemia	5	-1.8156	-3.2219	-0.40927	0.023076	5	4					-2.6599	-3.108	-0.27335	-1.1265	-1.849		
+B3_binning	B3i_quintiles_5strata	within	TBI_val	2	-0.73052	-2.019	0.55792	0.087807	2	2										-0.59887	-0.80862
+B3_binning	B3i_quintiles_5strata	within	TBI_plus_val_secondary	6	-0.86173	-1.5323	-0.19116	0.021395	5	5	-1.6742	0.088577	-2.0438	-0.63317						-0.59887	-0.80862
+B3_binning	B3ii_deciles_10strata	composition	TBI	4	-0.13301	-0.38581	0.1198	0.19265	3	1	-0.22473	0.09676	-0.24999	-0.14623							
+B3_binning	B3ii_deciles_10strata	composition	Ischemia	5	-0.059638	-0.51993	0.40066	0.73724	2	2					-0.69179	0.18074	0.18046	-0.079477	0.11987		
+B3_binning	B3ii_deciles_10strata	composition	TBI_val	2	-0.068689	-1.9007	1.7633	0.71696	1	1										-0.19752	0.092678
+B3_binning	B3ii_deciles_10strata	composition	TBI_plus_val_secondary	6	-0.1277	-0.28437	0.028958	0.090275	4	2	-0.22473	0.09676	-0.24999	-0.14623						-0.19752	0.092678
+B3_binning	B3ii_deciles_10strata	lowR_H	TBI	4	-1.006	-2.477	0.4649	0.11772	4	3	-1.7238	-0.13258	-2.0394	-0.41295							
+B3_binning	B3ii_deciles_10strata	lowR_H	Ischemia	5	-1.515	-3.3171	0.28705	0.079884	4	4					-3.0262	-3.0687	0.082576	-1.2462	-0.41983		
+B3_binning	B3ii_deciles_10strata	lowR_H	TBI_val	2	-0.74391	-1.8982	0.41041	0.077362	2	2										-0.87329	-0.68012
+B3_binning	B3ii_deciles_10strata	lowR_H	TBI_plus_val_secondary	6	-0.89069	-1.6186	-0.16275	0.025514	6	5	-1.7238	-0.13258	-2.0394	-0.41295						-0.87329	-0.68012
+B3_binning	B3ii_deciles_10strata	top_H	TBI	4	-1.3708	-3.0842	0.34264	0.084234	3	3	-1.9634	0.28039	-2.4996	-1.2534							
+B3_binning	B3ii_deciles_10strata	top_H	Ischemia	5	-1.9889	-3.5135	-0.46441	0.022313	5	4					-3.2478	-2.7252	-0.16748	-1.3244	-2.4252		
+B3_binning	B3ii_deciles_10strata	top_H	TBI_val	2	-0.77588	-1.6801	0.12834	0.058228	2	2										-0.86935	-0.7217
+B3_binning	B3ii_deciles_10strata	top_H	TBI_plus_val_secondary	6	-1.1406	-1.9868	-0.29441	0.017946	5	5	-1.9634	0.28039	-2.4996	-1.2534						-0.86935	-0.7217
+B3_binning	B3ii_deciles_10strata	total	TBI	4	-1.0622	-2.6814	0.55696	0.12805	3	3	-1.8007	0.1981	-2.2232	-0.74564							
+B3_binning	B3ii_deciles_10strata	total	Ischemia	5	-1.8134	-3.3678	-0.25902	0.031701	5	4					-3.1044	-2.9291	-0.08624	-1.1671	-1.7325		
+B3_binning	B3ii_deciles_10strata	total	TBI_val	2	-0.70898	-0.90247	-0.51549	0.013672	2	2										-0.72697	-0.69609
+B3_binning	B3ii_deciles_10strata	total	TBI_plus_val_secondary	6	-0.91284	-1.6666	-0.15911	0.026454	5	5	-1.8007	0.1981	-2.2232	-0.74564						-0.72697	-0.69609
+B3_binning	B3ii_deciles_10strata	within	TBI	4	-0.93645	-2.3329	0.45999	0.12253	3	2	-1.5758	0.10302	-1.9734	-0.59617							
+B3_binning	B3ii_deciles_10strata	within	Ischemia	5	-1.7565	-3.116	-0.39689	0.023024	5	4					-2.4126	-3.1092	-0.26649	-1.0874	-1.8459		
+B3_binning	B3ii_deciles_10strata	within	TBI_val	2	-0.67891	-2.2948	0.93697	0.11789	2	2										-0.52904	-0.78682
+B3_binning	B3ii_deciles_10strata	within	TBI_plus_val_secondary	6	-0.81337	-1.4571	-0.16961	0.02275	5	4	-1.5758	0.10302	-1.9734	-0.59617						-0.52904	-0.78682
+B3_binning	B3iii_tertiles_3strata	composition	TBI	4	-0.045342	-0.19757	0.10689	0.41311	3	1	-0.068847	0.13517	-0.10335	-0.079658							
+B3_binning	B3iii_tertiles_3strata	composition	Ischemia	5	0.025083	-0.20299	0.25316	0.77534	2	2					-0.27393	0.15808	0.16064	-0.011117	0.10684		
+B3_binning	B3iii_tertiles_3strata	composition	TBI_val	2	0.010126	-1.2561	1.2763	0.93553	1	1										-0.072329	0.13056
+B3_binning	B3iii_tertiles_3strata	composition	TBI_plus_val_secondary	6	-0.061653	-0.1196	-0.0037068	0.041034	4	2	-0.068847	0.13517	-0.10335	-0.079658						-0.072329	0.13056
+B3_binning	B3iii_tertiles_3strata	lowR_H	TBI	4	-1.006	-2.477	0.4649	0.11772	4	3	-1.7238	-0.13258	-2.0394	-0.41295							
+B3_binning	B3iii_tertiles_3strata	lowR_H	Ischemia	5	-1.515	-3.3171	0.28705	0.079884	4	4					-3.0262	-3.0687	0.082576	-1.2462	-0.41983		
+B3_binning	B3iii_tertiles_3strata	lowR_H	TBI_val	2	-0.74391	-1.8982	0.41041	0.077362	2	2										-0.87329	-0.68012
+B3_binning	B3iii_tertiles_3strata	lowR_H	TBI_plus_val_secondary	6	-0.89069	-1.6186	-0.16275	0.025514	6	5	-1.7238	-0.13258	-2.0394	-0.41295						-0.87329	-0.68012
+B3_binning	B3iii_tertiles_3strata	top_H	TBI	4	-1.176	-2.8102	0.45826	0.10595	3	3	-1.8452	0.27572	-2.3041	-0.99684							
+B3_binning	B3iii_tertiles_3strata	top_H	Ischemia	5	-1.8685	-3.4031	-0.33396	0.027768	5	4					-3.1271	-2.8295	-0.084409	-1.1986	-2.0431		
+B3_binning	B3iii_tertiles_3strata	top_H	TBI_val	2	-0.64241	-1.8779	0.5931	0.095634	2	2										-0.75345	-0.55726
+B3_binning	B3iii_tertiles_3strata	top_H	TBI_plus_val_secondary	6	-0.96309	-1.7444	-0.18181	0.02485	5	5	-1.8452	0.27572	-2.3041	-0.99684						-0.75345	-0.55726
+B3_binning	B3iii_tertiles_3strata	total	TBI	4	-1.0622	-2.6814	0.55696	0.12805	3	3	-1.8007	0.1981	-2.2232	-0.74564							
+B3_binning	B3iii_tertiles_3strata	total	Ischemia	5	-1.8134	-3.3678	-0.25902	0.031701	5	4					-3.1044	-2.9291	-0.08624	-1.1671	-1.7325		
+B3_binning	B3iii_tertiles_3strata	total	TBI_val	2	-0.70898	-0.90247	-0.51549	0.013672	2	2										-0.72697	-0.69609
+B3_binning	B3iii_tertiles_3strata	total	TBI_plus_val_secondary	6	-0.91284	-1.6666	-0.15911	0.026454	5	5	-1.8007	0.1981	-2.2232	-0.74564						-0.72697	-0.69609
+B3_binning	B3iii_tertiles_3strata	within	TBI	4	-1.0286	-2.519	0.46174	0.11555	3	3	-1.7318	0.064525	-2.1212	-0.66341							
+B3_binning	B3iii_tertiles_3strata	within	Ischemia	5	-1.8421	-3.2934	-0.3908	0.02436	5	4					-2.8302	-3.0866	-0.24363	-1.156	-1.8358		
+B3_binning	B3iii_tertiles_3strata	within	TBI_val	2	-0.76536	-1.7988	0.26809	0.0674	2	2										-0.65431	-0.82493
+B3_binning	B3iii_tertiles_3strata	within	TBI_plus_val_secondary	6	-0.89785	-1.5807	-0.21504	0.019671	5	5	-1.7318	0.064525	-2.1212	-0.66341						-0.65431	-0.82493
+B3_binning	B3iv_primary_plus_q99_7strata	composition	TBI	4	-0.22877	-0.63433	0.17678	0.1705	3	1	-0.45247	0.093506	-0.40888	-0.1734							
+B3_binning	B3iv_primary_plus_q99_7strata	composition	Ischemia	5	-0.21937	-0.93613	0.4974	0.44334	2	2					-1.2164	0.10809	0.20553	-0.1973	0.005671		
+B3_binning	B3iv_primary_plus_q99_7strata	composition	TBI_val	2	-0.13963	-2.557	2.2777	0.59692	1	1										-0.323	0.057759
+B3_binning	B3iv_primary_plus_q99_7strata	composition	TBI_plus_val_secondary	6	-0.1963	-0.44392	0.05131	0.097127	4	2	-0.45247	0.093506	-0.40888	-0.1734						-0.323	0.057759
+B3_binning	B3iv_primary_plus_q99_7strata	lowR_H	TBI	4	-1.006	-2.477	0.4649	0.11772	4	3	-1.7238	-0.13258	-2.0394	-0.41295							
+B3_binning	B3iv_primary_plus_q99_7strata	lowR_H	Ischemia	5	-1.515	-3.3171	0.28705	0.079884	4	4					-3.0262	-3.0687	0.082576	-1.2462	-0.41983		
+B3_binning	B3iv_primary_plus_q99_7strata	lowR_H	TBI_val	2	-0.74391	-1.8982	0.41041	0.077362	2	2										-0.87329	-0.68012
+B3_binning	B3iv_primary_plus_q99_7strata	lowR_H	TBI_plus_val_secondary	6	-0.89069	-1.6186	-0.16275	0.025514	6	5	-1.7238	-0.13258	-2.0394	-0.41295						-0.87329	-0.68012
+B3_binning	B3iv_primary_plus_q99_7strata	top_H	TBI	4	-1.7086	-3.5517	0.1346	0.060022	3	3	-2.2665	0.15514	-2.8924	-1.4998							
+B3_binning	B3iv_primary_plus_q99_7strata	top_H	Ischemia	5	-2.2685	-3.8769	-0.66012	0.017307	5	4					-3.7179	-2.6534	-0.27057	-1.7707	-2.8348		
+B3_binning	B3iv_primary_plus_q99_7strata	top_H	TBI_val	2	-1.1682	-2.9044	0.56796	0.074125	2	2										-1.3235	-1.048
+B3_binning	B3iv_primary_plus_q99_7strata	top_H	TBI_plus_val_secondary	6	-1.5148	-2.3943	-0.6353	0.0068443	5	5	-2.2665	0.15514	-2.8924	-1.4998						-1.3235	-1.048
+B3_binning	B3iv_primary_plus_q99_7strata	total	TBI	4	-1.0622	-2.6814	0.55696	0.12805	3	3	-1.8007	0.1981	-2.2232	-0.74564							
+B3_binning	B3iv_primary_plus_q99_7strata	total	Ischemia	5	-1.8134	-3.3678	-0.25902	0.031701	5	4					-3.1044	-2.9291	-0.08624	-1.1671	-1.7325		
+B3_binning	B3iv_primary_plus_q99_7strata	total	TBI_val	2	-0.70898	-0.90247	-0.51549	0.013672	2	2										-0.72697	-0.69609
+B3_binning	B3iv_primary_plus_q99_7strata	total	TBI_plus_val_secondary	6	-0.91284	-1.6666	-0.15911	0.026454	5	5	-1.8007	0.1981	-2.2232	-0.74564						-0.72697	-0.69609
+B3_binning	B3iv_primary_plus_q99_7strata	within	TBI	4	-0.83894	-2.0522	0.37434	0.11511	3	2	-1.3481	0.10635	-1.8152	-0.56805							
+B3_binning	B3iv_primary_plus_q99_7strata	within	Ischemia	5	-1.5853	-2.8263	-0.34424	0.023872	5	4					-1.888	-3.0367	-0.28961	-0.96952	-1.7328		
+B3_binning	B3iv_primary_plus_q99_7strata	within	TBI_val	2	-0.59473	-2.7964	1.607	0.18049	2	1										-0.40353	-0.75176
+B3_binning	B3iv_primary_plus_q99_7strata	within	TBI_plus_val_secondary	6	-0.72729	-1.285	-0.16959	0.020278	5	3	-1.3481	0.10635	-1.8152	-0.56805						-0.40353	-0.75176
+B3_binning	B3v_equalwidth_Rz_edges-1,0,1,2,3	composition	TBI	4	-0.23319	-0.64603	0.17966	0.1701	3	1	-0.45659	0.075826	-0.44828	-0.15019							
+B3_binning	B3v_equalwidth_Rz_edges-1,0,1,2,3	composition	Ischemia	5	-0.2252	-0.93313	0.48274	0.42702	3	2					-1.2069	0.088415	0.21011	-0.20591	-0.0070447		
+B3_binning	B3v_equalwidth_Rz_edges-1,0,1,2,3	composition	TBI_val	2	-0.15456	-2.5383	2.2292	0.56129	1	1										-0.33602	0.039397
+B3_binning	B3v_equalwidth_Rz_edges-1,0,1,2,3	composition	TBI_plus_val_secondary	6	-0.20286	-0.45097	0.045258	0.089562	4	2	-0.45659	0.075826	-0.44828	-0.15019						-0.33602	0.039397
+B3_binning	B3v_equalwidth_Rz_edges-1,0,1,2,3	lowR_H	TBI	4	-1.006	-2.477	0.4649	0.11772	4	3	-1.7238	-0.13258	-2.0394	-0.41295							
+B3_binning	B3v_equalwidth_Rz_edges-1,0,1,2,3	lowR_H	Ischemia	5	-1.515	-3.3171	0.28705	0.079884	4	4					-3.0262	-3.0687	0.082576	-1.2462	-0.41983		
+B3_binning	B3v_equalwidth_Rz_edges-1,0,1,2,3	lowR_H	TBI_val	2	-0.74391	-1.8982	0.41041	0.077362	2	2										-0.87329	-0.68012
+B3_binning	B3v_equalwidth_Rz_edges-1,0,1,2,3	lowR_H	TBI_plus_val_secondary	6	-0.89069	-1.6186	-0.16275	0.025514	6	5	-1.7238	-0.13258	-2.0394	-0.41295						-0.87329	-0.68012
+B3_binning	B3v_equalwidth_Rz_edges-1,0,1,2,3	top_H	TBI	4	-1.794	-3.6231	0.035196	0.052422	3	3	-2.2816	0.27161	-2.9067	-1.6884							
+B3_binning	B3v_equalwidth_Rz_edges-1,0,1,2,3	top_H	Ischemia	5	-2.31	-3.9083	-0.71176	0.015958	5	4					-3.7197	-2.6821	-0.27363	-1.9095	-2.8621		
+B3_binning	B3v_equalwidth_Rz_edges-1,0,1,2,3	top_H	TBI_val	2	-1.1887	-2.468	0.090488	0.053789	2	2										-1.3107	-1.1056
+B3_binning	B3v_equalwidth_Rz_edges-1,0,1,2,3	top_H	TBI_plus_val_secondary	6	-1.5676	-2.4932	-0.64208	0.0073326	5	5	-2.2816	0.27161	-2.9067	-1.6884						-1.3107	-1.1056
+B3_binning	B3v_equalwidth_Rz_edges-1,0,1,2,3	total	TBI	4	-1.0622	-2.6814	0.55696	0.12805	3	3	-1.8007	0.1981	-2.2232	-0.74564							
+B3_binning	B3v_equalwidth_Rz_edges-1,0,1,2,3	total	Ischemia	5	-1.8134	-3.3678	-0.25902	0.031701	5	4					-3.1044	-2.9291	-0.08624	-1.1671	-1.7325		
+B3_binning	B3v_equalwidth_Rz_edges-1,0,1,2,3	total	TBI_val	2	-0.70898	-0.90247	-0.51549	0.013672	2	2										-0.72697	-0.69609
+B3_binning	B3v_equalwidth_Rz_edges-1,0,1,2,3	total	TBI_plus_val_secondary	6	-0.91284	-1.6666	-0.15911	0.026454	5	5	-1.8007	0.1981	-2.2232	-0.74564						-0.72697	-0.69609
+B3_binning	B3v_equalwidth_Rz_edges-1,0,1,2,3	within	TBI	4	-0.83994	-2.0369	0.35698	0.11166	3	2	-1.344	0.12205	-1.7755	-0.59182							
+B3_binning	B3v_equalwidth_Rz_edges-1,0,1,2,3	within	Ischemia	5	-1.5784	-2.809	-0.34773	0.023566	5	4					-1.8975	-3.017	-0.29227	-0.96087	-1.7198		
+B3_binning	B3v_equalwidth_Rz_edges-1,0,1,2,3	within	TBI_val	2	-0.57918	-2.7502	1.5918	0.18263	2	1										-0.3905	-0.7339
+B3_binning	B3v_equalwidth_Rz_edges-1,0,1,2,3	within	TBI_plus_val_secondary	6	-0.72396	-1.2789	-0.169	0.020253	5	3	-1.344	0.12205	-1.7755	-0.59182						-0.3905	-0.7339
+primary	primary_6strata_q20-40-60-80-95	composition	TBI	4	-0.17842	-0.49292	0.13607	0.16875	3	1	-0.31438	0.085492	-0.34131	-0.16255							
+primary	primary_6strata_q20-40-60-80-95	composition	Ischemia	5	-0.10758	-0.66274	0.44759	0.61912	2	2					-0.87051	0.171	0.20795	-0.12865	0.088425		
+primary	primary_6strata_q20-40-60-80-95	composition	TBI_val	2	-0.092406	-2.3555	2.1706	0.69532	1	1										-0.26067	0.096117
+primary	primary_6strata_q20-40-60-80-95	composition	TBI_plus_val_secondary	6	-0.15165	-0.35524	0.051939	0.11369	4	2	-0.31438	0.085492	-0.34131	-0.16255						-0.26067	0.096117
+primary	primary_6strata_q20-40-60-80-95	lowR_H	TBI	4	-1.006	-2.477	0.4649	0.11772	4	3	-1.7238	-0.13258	-2.0394	-0.41295							
+primary	primary_6strata_q20-40-60-80-95	lowR_H	Ischemia	5	-1.515	-3.3171	0.28705	0.079884	4	4					-3.0262	-3.0687	0.082576	-1.2462	-0.41983		
+primary	primary_6strata_q20-40-60-80-95	lowR_H	TBI_val	2	-0.74391	-1.8982	0.41041	0.077362	2	2										-0.87329	-0.68012
+primary	primary_6strata_q20-40-60-80-95	lowR_H	TBI_plus_val_secondary	6	-0.89069	-1.6186	-0.16275	0.025514	6	5	-1.7238	-0.13258	-2.0394	-0.41295						-0.87329	-0.68012
+primary	primary_6strata_q20-40-60-80-95	top_H	TBI	4	-1.4928	-3.2486	0.26298	0.073426	3	3	-2.0477	0.29271	-2.6263	-1.3798							
+primary	primary_6strata_q20-40-60-80-95	top_H	Ischemia	5	-2.0676	-3.6068	-0.52846	0.020302	5	4					-3.3632	-2.6782	-0.20686	-1.4373	-2.5982		
+primary	primary_6strata_q20-40-60-80-95	top_H	TBI_val	2	-0.88264	-1.7882	0.022964	0.051295	2	2										-0.97336	-0.82665
+primary	primary_6strata_q20-40-60-80-95	top_H	TBI_plus_val_secondary	6	-1.2582	-2.1286	-0.3879	0.013766	5	5	-2.0477	0.29271	-2.6263	-1.3798						-0.97336	-0.82665
+primary	primary_6strata_q20-40-60-80-95	total	TBI	4	-1.0622	-2.6814	0.55696	0.12805	3	3	-1.8007	0.1981	-2.2232	-0.74564							
+primary	primary_6strata_q20-40-60-80-95	total	Ischemia	5	-1.8134	-3.3678	-0.25902	0.031701	5	4					-3.1044	-2.9291	-0.08624	-1.1671	-1.7325		
+primary	primary_6strata_q20-40-60-80-95	total	TBI_val	2	-0.70898	-0.90247	-0.51549	0.013672	2	2										-0.72697	-0.69609
+primary	primary_6strata_q20-40-60-80-95	total	TBI_plus_val_secondary	6	-0.91284	-1.6666	-0.15911	0.026454	5	5	-1.8007	0.1981	-2.2232	-0.74564						-0.72697	-0.69609
+primary	primary_6strata_q20-40-60-80-95	within	TBI	4	-0.89128	-2.2157	0.43319	0.12167	3	2	-1.4862	0.11443	-1.8824	-0.57861							
+primary	primary_6strata_q20-40-60-80-95	within	Ischemia	5	-1.7082	-3.0261	-0.3902	0.02279	5	4					-2.2339	-3.0996	-0.29214	-1.0382	-1.8157		
+primary	primary_6strata_q20-40-60-80-95	within	TBI_val	2	-0.64461	-2.6921	1.4029	0.15595	2	2										-0.46596	-0.78996
+primary	primary_6strata_q20-40-60-80-95	within	TBI_plus_val_secondary	6	-0.77734	-1.3908	-0.16387	0.022514	5	4	-1.4862	0.11443	-1.8824	-0.57861						-0.46596	-0.78996

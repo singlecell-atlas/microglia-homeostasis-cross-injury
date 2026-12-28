@@ -1,0 +1,13 @@
+lab	category	accession	independence_group	unit_type	n_injured_units	n_control_units	injured_groups	injured_timepoints	control_groups	samples_per_unit_max	shared_control_note	datasets_in_group
+Jha_Pitt	TBI	GSE269748	IG01	animal	12	10	CCI+HS|TBI; CCI|TBI	24h	CCI+HS|Control	1	several injured groups or time points pooled against one control set (one contrast per laboratory)	GSE269748
+Ji_Petretto	TBI	GSE277487	IG02	animal	6	3	severe_CCI|TBI	6h; D2	severe_CCI|Control	1	several injured groups or time points pooled against one control set (one contrast per laboratory)	GSE277487
+Dietrich_Miami	TBI	GSE290150	IG03	animal	3	3	CCI|TBI	24h	CCI|Control	1	one injured group vs its controls	GSE290150
+Yang_UCLA	TBI	GSE180862	IG04	animal	3	3	FPI|TBI	24h	FPI|Control	2	one injured group vs its controls	GSE180862; GSE101901; GSE247339
+Hao	Ischemia	GSE174574	IG07	animal	3	3	Stroke	24h	Control	1	one injured group vs its controls	GSE174574
+Lv	Ischemia	GSE245386	IG08	animal	2	3	Stroke	24h	Control	1	one injured group vs its controls	GSE245386
+Dong	Ischemia	GSE332910	IG09	animal	3	3	Stroke	24h	Control	1	one injured group vs its controls	GSE332910
+ZhangW	Ischemia	GSE349751	IG10	pool of 10 mice	3	3	Stroke	3d	Control	1	one injured group vs its controls	GSE349751
+LiP	Ischemia	GSE319066	IG11	animal	2	2	Stroke	1d	Control	1	one injured group vs its controls	GSE319066
+Ninkovic	StabWound	GSE226207	IG12	animal	2	5	StabWound	3d	Control	1	one injured group vs its controls	GSE226207
+Hsieh_UCSF	TBI_val	GSE175430	IG13	animal	3	3	WT|TBI	4d	WT|Control	1	one injured group vs its controls	GSE175430
+Newell_Iowa	TBI_val	GSE328709	IG14	animal	4	3	WT|TBI	7d	WT|Control	1	one injured group vs its controls	GSE328709

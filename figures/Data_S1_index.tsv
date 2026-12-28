@@ -34,6 +34,12 @@ FigS1_data_a.tsv	Figure S1	a	6	12	figures/FigS1/FigS1.py	audit/species_design_au
 FigS1_data_b.tsv	Figure S1	b	12	12	figures/FigS1/FigS1.py	audit/species_design_audit.tsv; results/core_markers_v4/tiers_by_celltype.tsv; results/discovery_s4/cellstate/cellstate_lab_effects.tsv; results/discovery_s4/stage4d/cs_capture_annotation.tsv; stage4d/cs_lab_effects_with_validation.tsv
 FigS1_data_c.tsv	Figure S1	c	46	7	figures/FigS1/FigS1.py	audit/species_design_audit.tsv; results/core_markers_v4/tiers_by_celltype.tsv; results/discovery_s4/cellstate/cellstate_lab_effects.tsv; results/discovery_s4/stage4d/cs_capture_annotation.tsv; stage4d/cs_lab_effects_with_validation.tsv
 FigS1_data_d.tsv	Figure S1	d	53	5	figures/FigS1/FigS1.py	audit/species_design_audit.tsv; results/core_markers_v4/tiers_by_celltype.tsv; results/discovery_s4/cellstate/cellstate_lab_effects.tsv; results/discovery_s4/stage4d/cs_capture_annotation.tsv; stage4d/cs_lab_effects_with_validation.tsv
+FigS10_data_a.tsv	Figure S10	a	12	8	figures/FigS10/FigS10.py	results/discovery_s6/s6_C_category_summaries.tsv; s6_D2_assay_boundary.tsv
+FigS10_data_b.tsv	Figure S10	b	20	8	figures/FigS10/FigS10.py	results/discovery_s6/s6_C_category_summaries.tsv; s6_D2_assay_boundary.tsv
+FigS10_data_c.tsv	Figure S10	c	44	8	figures/FigS10/FigS10.py	results/discovery_s6/s6_C_category_summaries.tsv; s6_D2_assay_boundary.tsv
+FigS10_data_d.tsv	Figure S10	d	12	22	figures/FigS10/FigS10.py	results/discovery_s6/s6_C_category_summaries.tsv; s6_D2_assay_boundary.tsv
+FigS11_data_a.tsv	Figure S11	a	50	3	figures/FigS11/FigS11.py	docs/discovery/public_dataset_inventory.tsv; results/discovery_s6/s6_E1_dataset_flow.tsv
+FigS11_data_b_phase1_roles.tsv	Figure S11	b_phase1_roles	5	2	figures/FigS11/FigS11.py	docs/discovery/public_dataset_inventory.tsv; results/discovery_s6/s6_E1_dataset_flow.tsv
 FigS2_data_ac.tsv	Figure S2	ac	12084	25	figures/FigS2/FigS2.py	cellstate/cellstate_animals.tsv.gz; cellstate/cellstate_category_meta.tsv; stage4d/cs_lab_effects_with_validation.tsv; stage4d/cs_population_vs_universal.tsv
 FigS2_data_d.tsv	Figure S2	d	36	4	figures/FigS2/FigS2.py	cellstate/cellstate_animals.tsv.gz; cellstate/cellstate_category_meta.tsv; stage4d/cs_lab_effects_with_validation.tsv; stage4d/cs_population_vs_universal.tsv
 FigS2_data_e.tsv	Figure S2	e	20	6	figures/FigS2/FigS2.py	cellstate/cellstate_animals.tsv.gz; cellstate/cellstate_category_meta.tsv; stage4d/cs_lab_effects_with_validation.tsv; stage4d/cs_population_vs_universal.tsv
@@ -62,3 +68,11 @@ FigS6_data_d.tsv	Figure S6	d	15	10	figures/FigS6/FigS6.py	reference/fornasiero20
 FigS6_data_e.tsv	Figure S6	e	7	5	figures/FigS6/FigS6.py	reference/fornasiero2018_cortex_halflife.tsv; stage4d/tp_gene_level.tsv.gz; stage4d/tp_purity_exploratory.tsv; tp_determinants.tsv; tp_homeostatic_readings.tsv
 FigS7_data_a.tsv	Figure S7	a	4	13	figures/FigS7/FigS7.py	assay/dostalova_assay_contrasts.tsv; human/GSE162955_programme_effects.tsv; stage4d/human_GSE294775_programmes.tsv
 FigS7_data_b.tsv	Figure S7	b	12	9	figures/FigS7/FigS7.py	assay/dostalova_assay_contrasts.tsv; human/GSE162955_programme_effects.tsv; stage4d/human_GSE294775_programmes.tsv
+FigS8_data_a.tsv	Figure S8	a	26	8	figures/FigS8/FigS8.py	results/discovery_s6/s6_category_summaries.tsv; s6_D1_heterogeneity.tsv; s6_D1_leave_one_lab_out.tsv; s6_lab_effects.tsv
+FigS8_data_b.tsv	Figure S8	b	9	10	figures/FigS8/FigS8.py	results/discovery_s6/s6_category_summaries.tsv; s6_D1_heterogeneity.tsv; s6_D1_leave_one_lab_out.tsv; s6_lab_effects.tsv
+FigS8_data_c_labs.tsv	Figure S8	c_labs	12	12	figures/FigS8/FigS8.py	results/discovery_s6/s6_category_summaries.tsv; s6_D1_heterogeneity.tsv; s6_D1_leave_one_lab_out.tsv; s6_lab_effects.tsv
+FigS8_data_c_pooled.tsv	Figure S8	c_pooled	9	14	figures/FigS8/FigS8.py	results/discovery_s6/s6_category_summaries.tsv; s6_D1_heterogeneity.tsv; s6_D1_leave_one_lab_out.tsv; s6_lab_effects.tsv
+FigS9_data_a_densities.tsv	Figure S9	a_densities	720	6	figures/FigS9/FigS9.py	results/discovery_s6/s6_B2_R_densities.tsv; s6_B2_overlap.tsv; s6_B4_worked_example.tsv
+FigS9_data_a_overlap.tsv	Figure S9	a_overlap	12	11	figures/FigS9/FigS9.py	results/discovery_s6/s6_B2_R_densities.tsv; s6_B2_overlap.tsv; s6_B4_worked_example.tsv
+FigS9_data_b.tsv	Figure S9	b	7	11	figures/FigS9/FigS9.py	results/discovery_s6/s6_B2_R_densities.tsv; s6_B2_overlap.tsv; s6_B4_worked_example.tsv
+GA_data_estimates.tsv	Graphical abstract	estimates	4	11	figures/GA/GA.py	results/discovery_s6/s6_D1_heterogeneity.tsv; results/discovery_s6/s6_D2_assay_boundary.tsv

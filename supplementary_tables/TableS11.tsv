@@ -101,4 +101,73 @@ C100	R7	flow 3 h CCI-sham	Table S8c (flow cytometry and histology)	est	-0.11	-0.
 C101	R7	flow 3 h lower CI	Table S8c (flow cytometry and histology)	lo	-0.23	-0.2342	PASS
 C102	R4	RiboTag 3 d neuronal synaptic program in microglial IP	Table S6 (RiboTag and 8-month sorted microglia)	est	-1.04	-1.0444	PASS
 C103	R4	RiboTag 3 d MHC-II	Table S6 (RiboTag and 8-month sorted microglia)	est	-0.63	-0.6325	PASS
+S01	Robustness	ischemia within, minimum over 13 specifications (most negative)	Table S13a (robustness, category estimates)	__min:mean	-1.86	-1.8571	PASS
+S02	Robustness	ischemia within, maximum over 13 specifications	Table S13a (robustness, category estimates)	__max:mean	-1.5	-1.4993	PASS
+S03	Robustness	ischemia within, largest upper CI over 13 specifications (all < 0)	Table S13a (robustness, category estimates)	__max:hi	-0.12	-0.1166	PASS
+S04	Robustness	TBI within, smallest upper CI over 13 specifications (all > 0)	Table S13a (robustness, category estimates)	__min:hi	0.36	0.357	PASS
+S05	Robustness	TBI within, maximum point estimate (all < 0)	Table S13a (robustness, category estimates)	__max:mean	-0.77	-0.7717	PASS
+S06	Robustness	maximum VIF (NF-kB axis has the largest)	Table S13e (support and collinearity)	__max:VIF_nfkb_cytokine	1.24	1.235	PASS
+S07	Robustness	Ninkovic injured cells in control support	Table S13e (support and collinearity)	frac_inj_cells_in_control_support	0.5	0.5033	PASS
+S08	Robustness	Hao injured cells in control support	Table S13e (support and collinearity)	frac_inj_cells_in_control_support	0.64	0.6394	PASS
+S09	Robustness	maximum injured fraction in control support	Table S13e (support and collinearity)	__max:frac_inj_cells_in_control_support	0.94	0.9413	PASS
+S10	Robustness	minimum injured fraction in top stratum	Table S13g (R-score overlap, top stratum)	__min:frac_inj_cells_top	0.22	0.2215	PASS
+S11	Robustness	maximum injured fraction in top stratum	Table S13g (R-score overlap, top stratum)	__max:frac_inj_cells_top	0.82	0.8185	PASS
+S12	Robustness	A3d overlap-restricted ischemia within	Table S13a (robustness, category estimates)	mean	-1.59	-1.5949	PASS
+S13	Robustness	primary+q99 ischemia within	Table S13a (robustness, category estimates)	mean	-1.59	-1.5853	PASS
+S14	Heterogeneity	I2 TBI	Table S13c (heterogeneity)	I2	0.9	0.8974	PASS
+S15	Heterogeneity	I2 ischemia	Table S13c (heterogeneity)	I2	0.96	0.956	PASS
+S16	Heterogeneity	PI lower TBI	Table S13c (heterogeneity)	pi_lo	-4.16	-4.1612	PASS
+S17	Heterogeneity	PI upper TBI	Table S13c (heterogeneity)	pi_hi	2.38	2.3786	PASS
+S18	Abstract; Heterogeneity	PI lower ischemia	Table S13c (heterogeneity)	pi_lo	-4.7	-4.6955	PASS
+S19	Abstract; Heterogeneity	PI upper ischemia	Table S13c (heterogeneity)	pi_hi	1.28	1.2791	PASS
+S20	Heterogeneity	REML ischemia mean	Table S13c (heterogeneity)	mean	-1.7	-1.7038	PASS
+S21	Heterogeneity	REML ischemia upper CI	Table S13c (heterogeneity)	hi	-0.38	-0.3767	PASS
+S22	Heterogeneity	PM ischemia upper CI	Table S13c (heterogeneity)	hi	-0.38	-0.3762	PASS
+S23	Heterogeneity	LOLO ischemia without Hao	Table S13d (leave-one-laboratory-out)	mean	-1.56	-1.5646	PASS
+S24	Heterogeneity	LOLO ischemia without Hao upper CI	Table S13d (leave-one-laboratory-out)	hi	0.33	0.3266	PASS
+S25	Heterogeneity	LOLO ischemia without Li P	Table S13d (leave-one-laboratory-out)	mean	-1.68	-1.6777	PASS
+S26	Heterogeneity	LOLO ischemia without Li P upper CI	Table S13d (leave-one-laboratory-out)	hi	0.28	0.279	PASS
+S27	Abstract; Corroboration	corroboration random effects mean	Table S13c (heterogeneity)	mean	-0.64	-0.6446	PASS
+S28	Abstract; Corroboration	corroboration random effects lower CI	Table S13c (heterogeneity)	lo	-2.69	-2.6922	PASS
+S29	Abstract; Corroboration	corroboration random effects upper CI	Table S13c (heterogeneity)	hi	1.4	1.4029	PASS
+S30	Corroboration	TBI+corroboration within (k=6, secondary)	Table S13c (heterogeneity)	mean	-0.78	-0.7773	PASS
+S31	Corroboration	k=6 within PI lower	Table S13c (heterogeneity)	pi_lo	-2.03	-2.0344	PASS
+S32	Corroboration	k=6 within PI upper	Table S13c (heterogeneity)	pi_hi	0.48	0.4797	PASS
+S33	Score meaning	H_nobg ischemia	Table S14a (score meaning)	mean	-1.94	-1.9424	PASS
+S34	Score meaning	H_detbg ischemia	Table S14a (score meaning)	mean	-1.72	-1.7244	PASS
+S35	Score meaning	H_genez ischemia	Table S14a (score meaning)	mean	-1.98	-1.9807	PASS
+S36	Score meaning	H_frac ischemia	Table S14a (score meaning)	mean	-1.64	-1.6368	PASS
+S37	Score meaning	H_frac ischemia upper CI	Table S14a (score meaning)	hi	0.01	0.0056	PASS
+S38	Score meaning	H_absumi TBI	Table S14a (score meaning)	mean	-0.26	-0.2563	PASS
+S39	Score meaning	H_absumi ischemia	Table S14a (score meaning)	mean	-0.35	-0.3536	PASS
+S40	Score meaning	H_absumi ischemia upper CI	Table S14a (score meaning)	hi	0.53	0.53	PASS
+S41	Score meaning	program sum log2 CPM ischemia	Table S14a (score meaning)	mean	-0.86	-0.8604	PASS
+S42	Score meaning	program sum log2 UMI per cell ischemia	Table S14a (score meaning)	mean	-0.26	-0.2566	PASS
+S43	Score meaning	P2ry12 log2 CPM ischemia	Table S14a (score meaning)	mean	-1.96	-1.9571	PASS
+S44	Score meaning	P2ry12 log2 UMI per cell ischemia	Table S14a (score meaning)	mean	-1.41	-1.4075	PASS
+S45	Score meaning	P2ry12 log2 UMI per cell ischemia upper CI	Table S14a (score meaning)	hi	-0.03	-0.0341	PASS
+S46	Score meaning	per-gene within P2ry12 ischemia	Table S14a (score meaning)	mean	-1.56	-1.5569	PASS
+S47	Score meaning	per-gene within Fcrls ischemia	Table S14a (score meaning)	mean	-0.07	-0.0729	PASS
+S48	Score meaning	ten genes with negative ischemia within point estimate	Table S14a (score meaning)	__count__	10.0	10.0	PASS
+S49	Score meaning	minimum fold per -1 control SD	Table S14d (scale of one control-cell SD)	__min:fold_per_minus1SD	0.61	0.6058	PASS
+S50	Score meaning	maximum fold per -1 control SD	Table S14d (scale of one control-cell SD)	__max:fold_per_minus1SD	0.79	0.7937	PASS
+S51	Assay	Ji snRNA within	Table S15a (whole-cell vs single-nucleus)	within_est	0.11	0.1144	PASS
+S52	Assay	Dong snRNA within	Table S15a (whole-cell vs single-nucleus)	within_est	-0.29	-0.2921	PASS
+S53	Data description	Ji median UMI control	Table S15a (whole-cell vs single-nucleus)	median_umi_ctrl	960.0	960.5	PASS
+S54	Data description	Dong median UMI control	Table S15a (whole-cell vs single-nucleus)	median_umi_ctrl	1155.0	1155.0	PASS
+S55	Data description	Ji P2ry12 detection	Table S15a (whole-cell vs single-nucleus)	det_ctrl_P2ry12	0.42	0.4151	PASS
+S56	Data description	Dong P2ry12 detection	Table S15a (whole-cell vs single-nucleus)	det_ctrl_P2ry12	0.61	0.6064	PASS
+S57	Data description	whole-cell P2ry12 detection minimum	Table S15a (whole-cell vs single-nucleus)	__min:det_ctrl_P2ry12	0.82	0.821	PASS
+S58	Data description	whole-cell P2ry12 detection maximum	Table S15a (whole-cell vs single-nucleus)	__max:det_ctrl_P2ry12	0.99	0.9947	PASS
+S59	Assay	whole-cell TBI/ischemia within, least negative	Table S15a (whole-cell vs single-nucleus)	__max:within_est	-0.58	-0.5786	PASS
+S60	Assay	whole-cell TBI/ischemia within, most negative	Table S15a (whole-cell vs single-nucleus)	__min:within_est	-3.1	-3.1	PASS
+S61	Data description	GEO hits	Table S15c (dataset flow)	n	1921.0	1921.0	PASS
+S62	Protein	purity F2 corrected	Table S15e (purity assumptions)	corrected	-0.1	-0.0972	PASS
+S63	Protein	purity F8 corrected	Table S15e (purity assumptions)	corrected	-0.21	-0.2101	PASS
+S64	Robustness	control top-stratum median Rz, minimum (2.03; reported 2.0 at one decimal)	Table S13g (R-score overlap, top stratum)	__min:median_Rz_top_ctl	2.03	2.029	PASS
+S65	Robustness	control top-stratum median Rz, maximum (2.61; reported 2.6 at one decimal)	Table S13g (R-score overlap, top stratum)	__max:median_Rz_top_ctl	2.61	2.606	PASS
+S66	Robustness	injured top-stratum median Rz, minimum (2.34; reported 2.3 at one decimal)	Table S13g (R-score overlap, top stratum)	__min:median_Rz_top_inj	2.34	2.34	PASS
+S67	Robustness	injured top-stratum median Rz, maximum (3.59; reported 3.6 at one decimal)	Table S13g (R-score overlap, top stratum)	__max:median_Rz_top_inj	3.59	3.594	PASS
+S68	Graphical abstract	ischemia pooled within (GA source)	Table S13c (heterogeneity)	mean	-1.71	-1.7082	PASS
+S69	Graphical abstract	ischemia prediction interval upper (GA source)	Table S13c (heterogeneity)	pi_hi	1.28	1.2791	PASS
 C90	R7	ischemic transcript estimate, most negative homeostatic gene	Figure 6 source data (Data S1: Fig6_data_b.tsv)	__min:transcript_est	-1.93	-1.929	PASS

@@ -1,0 +1,10 @@
+quantity	set	left_out	method	k	mean	lo	hi	n_neg	lab_display
+within	TBI_k4	Jha_Pitt	DL	3	-0.61118	-2.7334	1.5111	2	Jha
+within	TBI_k4	Ji_Petretto	DL	3	-1.1901	-2.8045	0.42435	3	Ji (sn)
+within	TBI_k4	Dietrich_Miami	DL	3	-0.71492	-2.6525	1.2227	2	Dietrich
+within	TBI_k4	Yang_UCLA	DL	3	-1.0448	-3.629	1.5394	2	Yang
+within	Ischaemia_k5	Hao	DL	4	-1.5646	-3.4558	0.32655	4	Hao
+within	Ischaemia_k5	Lv	DL	4	-1.3765	-2.73	-0.022878	4	Lv
+within	Ischaemia_k5	Dong	DL	4	-2.0284	-3.3784	-0.6784	4	Dong (sn)
+within	Ischaemia_k5	ZhangW	DL	4	-1.8842	-3.7075	-0.060967	4	Zhang W
+within	Ischaemia_k5	LiP	DL	4	-1.6777	-3.6344	0.27898	4	Li P

@@ -18,9 +18,9 @@ ax = fig.add_axes([0.20, 0.30, 0.22, 0.56]); label(ax, "a", dx=-0.62)
 y = np.arange(len(pg))[::-1]
 for yi, r in zip(y, H.itertuples()):
     ci(ax, r.est, yi + 0.12, r.lo, r.hi, c("human"), marker="s"); ci(ax, r.age_adj_est, yi - 0.12, r.age_adj_lo, r.age_adj_hi, c("human"), marker="s", mfc="white")
-zero(ax); ax.set_yticks(y); ax.set_yticklabels([PL[p] for p in pg], fontsize=6); ax.set_xlabel("Chronic TBI − control\n(log$_2$ score)"); ax.set_title("Human chronic TBI, cortex snRNA-seq", fontsize=6, pad=2)
+zero(ax); ax.set_yticks(y); ax.set_yticklabels([PL[p] for p in pg], fontsize=7); ax.set_xlabel("Chronic TBI − control\n(log$_2$ score)"); ax.set_title("Human chronic TBI, cortex snRNA-seq", fontsize=7, pad=2)
 ax.plot([], [], "s", color=c("human"), ms=3, label="Unadjusted"); ax.plot([], [], "s", mfc="white", color=c("human"), ms=3, label="Age-adjusted")
-ax.legend(frameon=False, fontsize=6, loc="upper left", bbox_to_anchor=(1.0, 1.0), handletextpad=0.3)
+ax.legend(frameon=False, fontsize=7, loc="upper left", bbox_to_anchor=(1.0, 1.0), handletextpad=0.3)
 A = pd.read_csv(S4 / "assay/dostalova_assay_contrasts.tsv", sep="\t"); A = A[(A.counting == "inex") & A.contrast.str.startswith("injury_effect")]
 pp = ["homeo_microglia", "dam_lipid", "ifn_type1", "nfkb_cytokine"]
 ax = fig.add_axes([0.72, 0.30, 0.25, 0.56]); label(ax, "b", dx=-0.62)
@@ -28,6 +28,6 @@ for j, (cn, lab, col) in enumerate([("injury_effect_LiveCells", "Live cells", c(
     g = A[A.contrast == cn].set_index("programme").reindex(pp)
     for i, p in enumerate(pp): ci(ax, g.loc[p, "est"], len(pp) - 1 - i + (1 - j) * 0.2, g.loc[p, "lo"], g.loc[p, "hi"], col)
     ax.plot([], [], "o", color=col, label=lab)
-zero(ax); ax.set_yticks(range(len(pp))[::-1]); ax.set_yticklabels([PL[p] for p in pp], fontsize=6); ax.set_xlim(-6, 8)
-ax.set_xlabel("pMCAO 7 d − sham, microglia\n(log$_2$ score; 2 v 2)"); ax.legend(frameon=False, fontsize=6, loc="upper right", bbox_to_anchor=(1.02, -0.30), ncol=3, columnspacing=0.8, handletextpad=0.2); ax.set_title("Mouse cells vs nuclei", fontsize=6, pad=2)
+zero(ax); ax.set_yticks(range(len(pp))[::-1]); ax.set_yticklabels([PL[p] for p in pp], fontsize=7); ax.set_xlim(-6, 8); ax.set_xticks([-5, 0, 5])
+ax.set_xlabel("pMCAO 7 d − sham, microglia\n(log$_2$ score; 2 v 2)"); ax.legend(frameon=False, fontsize=7, loc="upper right", bbox_to_anchor=(1.02, -0.30), ncol=3, columnspacing=0.8, handletextpad=0.2); ax.set_title("Mouse cells vs nuclei", fontsize=7, pad=2)
 save(fig, "FigS7", {"a": H, "b": A[A.programme.isin(pp)]})

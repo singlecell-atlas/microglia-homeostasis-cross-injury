@@ -1,0 +1,13 @@
+family	spec	lab	cat	quantity	est	se	df	lo	hi	n_inj	n_ctl
+primary	primary_6strata_q20-40-60-80-95	Jha_Pitt	TBI	within	-1.4862	0.16689	20	-1.8343	-1.1381	12	10
+primary	primary_6strata_q20-40-60-80-95	Ji_Petretto	TBI	within	0.11443	0.40512	7	-0.84353	1.0724	6	3
+primary	primary_6strata_q20-40-60-80-95	Dietrich_Miami	TBI	within	-1.8824	0.67835	4	-3.7658	0.0010304	3	3
+primary	primary_6strata_q20-40-60-80-95	Yang_UCLA	TBI	within	-0.57861	0.10209	4	-0.86207	-0.29516	3	3
+primary	primary_6strata_q20-40-60-80-95	Hao	Ischaemia	within	-2.2339	0.073024	4	-2.4367	-2.0312	3	3
+primary	primary_6strata_q20-40-60-80-95	Lv	Ischaemia	within	-3.0996	0.27226	3	-3.9661	-2.2331	2	3
+primary	primary_6strata_q20-40-60-80-95	Dong	Ischaemia	within	-0.29214	0.31621	4	-1.1701	0.58581	3	3
+primary	primary_6strata_q20-40-60-80-95	ZhangW	Ischaemia	within	-1.0382	0.16396	4	-1.4934	-0.58298	3	3
+primary	primary_6strata_q20-40-60-80-95	LiP	Ischaemia	within	-1.8157	0.21179	2	-2.7269	-0.90446	2	2
+primary	primary_6strata_q20-40-60-80-95	Ninkovic	StabWound	within	-1.1876	0.35585	5	-2.1023	-0.27282	2	5
+primary	primary_6strata_q20-40-60-80-95	Hsieh_UCSF	TBI_val	within	-0.46596	0.1534	4	-0.89186	-0.040065	3	3
+primary	primary_6strata_q20-40-60-80-95	Newell_Iowa	TBI_val	within	-0.78996	0.11287	5	-1.0801	-0.49982	4	3

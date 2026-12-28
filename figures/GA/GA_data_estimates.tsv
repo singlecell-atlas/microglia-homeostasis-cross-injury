@@ -1,0 +1,5 @@
+row	cat	marker	est	lo	hi	pi_lo	pi_hi	k	ci_excludes_0	status
+Ischemia, 5 laboratories (pooled)	Ischaemia	D	-1.7082	-3.0261	-0.3902	-4.6955	1.2791	5	True	observed
+TBI, 4 laboratories (pooled)	TBI	D	-0.89128	-2.2157	0.43319	-4.1612	2.3786	4	False	inconclusive
+Single-nucleus, TBI (Ji)	TBI	^	0.1144	-0.8435	1.072			1	False	inconclusive
+Single-nucleus, ischemia (Dong)	Ischaemia	^	-0.2921	-1.17	0.5858			1	False	inconclusive

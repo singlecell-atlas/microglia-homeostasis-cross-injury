@@ -12,7 +12,7 @@ import numpy as np, pandas as pd
 P = Path(os.environ.get("GLIA_REPO_ROOT", ".")); RES = P / "results"; S4 = RES / "discovery_s4"; S4D = S4 / "stage4d"
 FIG = Path(os.environ.get("GLIA_FIGURE_OUTPUT_DIR", str(P / "figures"))); VIZ = RES / "glia_viz"
 GEO_IMG = Path(os.environ.get("GLIA_GSE313407_DIR", str(P / "external/GSE313407")))   # third-party images, not distributed (external/README.md)
-MM = 1 / 25.4; W2 = float(os.environ.get("FIG_W2_MM", 180)) * MM; W1 = float(os.environ.get("FIG_W1_MM", 88)) * MM
+MM = 1 / 25.4; W2 = float(os.environ.get("FIG_W2_MM", 170)) * MM; W1 = float(os.environ.get("FIG_W1_MM", 85)) * MM  # GigaScience 170/85 mm
 PL = {"homeo_microglia": "Microglial homeostatic", "nfkb_cytokine": "NF-κB/cytokine", "ifn_type1": "Type I IFN", "dam_lipid": "DAM/lipid",
       "mhc2_antigen": "MHC-II", "complement": "Complement", "reactive_astro_pan": "Astrocyte pan-reactive", "homeo_astrocyte": "Astrocyte homeostatic",
       "proliferation": "Proliferation", "lipid_handling": "Lipid handling", "glycolysis": "Glycolysis", "er_stress_upr": "ER stress",
@@ -40,7 +40,7 @@ def save(fig, name, data=None):
     if data is not None:
         for k, v in data.items(): v.to_csv(d / f"{name}_data_{k}.tsv", sep="\t", index=False)
     return figstyle.save(fig, d / name, strict=False)
-def forest(ax, labels, est, lo, hi, colors, markers=None, mfc=None, fs=6):
+def forest(ax, labels, est, lo, hi, colors, markers=None, mfc=None, fs=7):
     y = np.arange(len(labels))[::-1]
     for i, yi in enumerate(y):
         ci(ax, est[i], yi, lo[i], hi[i], colors[i] if isinstance(colors, (list, tuple, np.ndarray)) else colors,
@@ -63,4 +63,4 @@ def umap_ax(ax, xy=None):
         x0, y0 = np.nanmin(xy[:, 0]), np.nanmin(xy[:, 1]); L = 0.18 * (np.nanmax(xy[:, 0]) - x0)
         ax.annotate("", (x0 + L, y0), (x0, y0), arrowprops=dict(arrowstyle="-|>", lw=0.5, color="#555555"))
         ax.annotate("", (x0, y0 + L), (x0, y0), arrowprops=dict(arrowstyle="-|>", lw=0.5, color="#555555"))
-        ax.text(x0, y0 - 0.02 * L * 5, "UMAP1", fontsize=5, va="top", color="#555555"); ax.text(x0 - 0.02 * L * 5, y0, "UMAP2", fontsize=5, rotation=90, ha="right", color="#555555")
+        ax.text(x0, y0 - 0.02 * L * 5, "UMAP1", fontsize=7, va="top", color="#555555"); ax.text(x0 - 0.02 * L * 5, y0, "UMAP2", fontsize=7, rotation=90, ha="right", color="#555555")

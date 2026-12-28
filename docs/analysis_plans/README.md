@@ -18,3 +18,7 @@ private repository and cannot be inspected publicly; the dates are given for tra
 | `stage4b_analysis_plan.md` | spatial, perturbation, human, assay, proteomics; common scoring |
 | `stage4d_analysis_plan.md` | validation laboratories, transcript–protein, photothrombosis spatial |
 | `stage4d_addendum_*.md` | addenda (proteomics, translatome, protein/time/human) |
+| `stage6_post_review_analysis_plan.md` | post-review sensitivity analyses (designed after peer review, when the effect direction was known; fixed before any run, with one recorded deviation) |
+
+`public_dataset_inventory.tsv` is the Phase 1 dataset inventory (one row per assessed dataset; read by Figure S11). The
+`lab_pi` column was removed for publication because it contains names of repository contact persons; no script reads it.

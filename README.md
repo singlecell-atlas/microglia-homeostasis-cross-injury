@@ -2,12 +2,15 @@
 
 Analysis code, derived data, figures and supplementary tables for the study
 
-> **Microglial homeostatic transcripts decline within activation states after traumatic and ischemic brain injury in
-> mice** — Hongseok Ha (manuscript; not yet peer reviewed or published).
+> **Lower relative expression of microglial homeostatic transcripts within approximately comparable reactivity strata
+> after traumatic and ischemic brain injury: a cross-laboratory reanalysis of public mouse data** — Hongseok Ha (manuscript; not yet peer reviewed or published).
 
-**Status.** Version 1.0.0, a pre-publication snapshot of the author's analysis repository at source commit
-`d146447` ([provenance/SOURCE_COMMIT](provenance/SOURCE_COMMIT)). Archive DOI:
-[10.5281/zenodo.24783135](https://doi.org/10.5281/zenodo.24783135) ([CITATION.cff](CITATION.cff)).
+**Status.** Version 1.1.0, a pre-publication snapshot of the author's analysis repository at source commit
+`acde5b2` ([provenance/SOURCE_COMMIT](provenance/SOURCE_COMMIT)), for the revised manuscript
+([what changed](#9-changes-from-version-100)). All versions of this archive: concept DOI
+[10.5281/zenodo.24783134](https://doi.org/10.5281/zenodo.24783134). The previous version 1.0.0 (manuscript before
+revision) remains available unchanged at [10.5281/zenodo.24783135](https://doi.org/10.5281/zenodo.24783135); the
+version DOI of 1.1.0 is assigned when it is archived ([CITATION.cff](CITATION.cff)).
 Original code is licensed under MIT; original derived results, figures, tables and documentation under CC BY 4.0;
 third-party material keeps its own terms ([LICENSING.md](LICENSING.md), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).
 
@@ -27,6 +30,10 @@ translatome RNA-seq, proteomics, flow cytometry and histology; mouse, rat and hu
   the animal as the unit (Figure 3; Tables S5a–e), and checked in two further TBI laboratories (Figure 4).
 - **Orthogonal layers.** Time course, lesion-centred spatial profiles, perturbations, RiboTag translatome, sorted-cell
   proteomes, flow cytometry, histology and exploratory human data (Figures 4–6, S3–S7; Tables S6–S10).
+- **Post-review sensitivity analyses.** Thirteen alternative reactivity definitions and adjustments, between-laboratory
+  heterogeneity, decomposition diagnostics, what the homeostatic score measures, the whole-cell versus single-nucleus
+  boundary and the dataset flow (Figures S8–S11; Tables S13–S15). These were added after peer review and are labelled
+  as such; they were not prespecified.
 
 Analysis plans for each stage after the original TBI analysis were committed before the respective data were opened
 ([docs/analysis_plans/](docs/analysis_plans/README.md)). Every principal number of the manuscript was checked
@@ -45,8 +52,8 @@ needed for this study without requiring a separate TBI archive.
 | Path | Content |
 |---|---|
 | `analysis/` | analysis code, one directory per analysis stage ([docs/REPRODUCE.md](docs/REPRODUCE.md#analysis-map)) |
-| `figures/` | one package per figure (`Fig1`–`Fig6`, `FigS1`–`FigS7`): script `FigN.py`, rendered `FigN.pdf` and `FigN.png` (600 dpi), panel source data `FigN_data_<panel>.tsv`; `Data_S1_index.tsv` (panel → script → inputs) and `Data_S1_README.txt` describe the panel files, which are the Data S1 source data of the article; shared `fcommon.py`, vendored style module `figstyle.py` with profile `figstyle.toml`, wrapper `render_all.sh` |
-| `supplementary_tables/` | Tables S1–S12 as TSV files (one per table or sub-table) and the workbook `Tables_S1-S12.xlsx`; builder `build_supp_tables.py` |
+| `figures/` | one package per figure (`Fig1`–`Fig6`, `FigS1`–`FigS11`, graphical abstract `GA`): script `FigN.py`, rendered `FigN.pdf` and `FigN.png` (600 dpi), panel source data `FigN_data_<panel>.tsv`; `Data_S1_index.tsv` (panel → script → inputs) and `Data_S1_README.txt` describe the panel files, which are the Data S1 source data of the article; shared `fcommon.py`, vendored style module `figstyle.py` with profile `figstyle.toml`, wrapper `render_all.sh` |
+| `supplementary_tables/` | Tables S1–S15 as TSV files (one per table or sub-table) and the workbook `Tables_S1-S15.xlsx`; builder `build_supp_tables.py` |
 | `results/` | derived result files read by the figure scripts and the table builder (about 136 MB); directory names are those of the analysis stages |
 | `metadata/` | dataset registry and design table (Table S1 source), sample metadata, claims register (Table S11 source), evidence matrix (Table S12 source) |
 | `docs/` | [REPRODUCE.md](docs/REPRODUCE.md), [ENVIRONMENT.md](docs/ENVIRONMENT.md), [FIGURES_AND_TABLES.md](docs/FIGURES_AND_TABLES.md), [DATA_ACCESSIONS.md](docs/DATA_ACCESSIONS.md), [LESION_LANDMARKS.md](docs/LESION_LANDMARKS.md), [analysis plans](docs/analysis_plans/README.md) |
@@ -66,8 +73,8 @@ GLIA_FIGURE_OUTPUT_DIR=$PWD/regenerated/figures figures/render_all.sh
 GLIA_TABLE_OUTPUT_DIR=$PWD/regenerated/tables python3 supplementary_tables/build_supp_tables.py
 ```
 
-Without the output variables the builders overwrite the shipped files. For this snapshot all 63 regenerated panel
-source-data files and all 18 table TSV files were byte-identical to the shipped ones
+Without the output variables the builders overwrite the shipped files. For this snapshot all 77 regenerated panel
+source-data files and all 36 table TSV files were byte-identical to the shipped ones
 ([docs/REPRODUCE.md](docs/REPRODUCE.md#verification-of-this-snapshot)).
 
 ## 5. Reproduce the analyses from public data (cluster)
@@ -80,7 +87,7 @@ they were **not** re-run for this snapshot.
 ## 6. Provided, and not provided
 
 - **Provided:** all analysis code of this study and the upstream preprocessing it depends on; the derived results read
-  by the figures and tables; the rendered figures with panel source data; Tables S1–S12; analysis plans; dataset registry;
+  by the figures and tables; the rendered figures with panel source data; Tables S1–S15; analysis plans; dataset registry;
   container recipes and package lists.
 - **Not provided:** raw or downloaded data (public at GEO/SRA, PRIDE, Zenodo and Figshare;
   [docs/DATA_ACCESSIONS.md](docs/DATA_ACCESSIONS.md)); large intermediates (cell-level objects and pseudobulk matrices);
@@ -103,10 +110,23 @@ performed, and no spatial analysis was re-run because of it ([docs/LESION_LANDMA
 
 ## 8. AI assistance
 
-Claude Code (Anthropic; Claude Opus and Fable models; 2026) was used under the author's direction to write and run
-analysis and figure code, to place the spatial lesion landmarks initially, and to check literature and dataset records;
-the author reviewed this work and takes responsibility for it. No AI prompts, transcripts or review records are
-included in this repository.
+Claude Code (Anthropic; Claude Fable and Opus models; 2026) and Codex (OpenAI; 2026) were used under the author's
+direction to write and run analysis and figure code, to place the spatial lesion landmarks initially, and to check
+literature and dataset records; the author reviewed this work and takes responsibility for it. No generative image
+tool was used. No AI prompts, transcripts or review records are included in this repository.
+
+## 9. Changes from version 1.0.0
+
+- New analysis stage `analysis/discovery_s6/` (post-review sensitivity analyses) with its results under
+  `results/discovery_s6/`; new Figures S8–S11, Tables S13–S15 and the graphical abstract (`figures/GA`), each with panel
+  source data.
+- All figures re-laid out for a final width of 170 mm with text of at least 7 pt (axis tick positions were set
+  explicitly where needed); data, statistics and panel content are unchanged. All 63 panel source-data files of 1.0.0
+  are byte-identical in 1.1.0, as are all result files, analysis scripts and Tables S1–S10 shipped in 1.0.0.
+- Figure and table code, the claims register (`metadata/claims_check.tsv`, now 172 numbers; Table S11), the wording of
+  the evidence matrix (Table S12) and the documentation updated to the revised manuscript; manuscript title changed as
+  above. The stage-6 analysis plan and the Phase 1 dataset inventory were added under `docs/analysis_plans/`.
+- Licences, environment variables (`GLIA_*`) and repository layout are unchanged.
 
 ## 9. Citation and licence
 

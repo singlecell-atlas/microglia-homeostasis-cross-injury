@@ -1,0 +1,51 @@
+stage	n	source
+identified: GEO DataSets query hits (9 queries; overlapping, not de-duplicated in the record)	1921	dataset_search_log.md §1.1
+after title/summary keyword screen (overlapping across queries)	582	dataset_search_log.md §1.1
+series and sample records read in full	about 175 (approximate in the record)	dataset_search_log.md §1.1
+Phase 1 inventory rows (assessed for eligibility)	112	public_dataset_inventory.tsv
+  inventory category existing_project	11	public_dataset_inventory.tsv
+  inventory category human_tbi	12	public_dataset_inventory.tsv
+  inventory category other_injury_mouse_sc	10	public_dataset_inventory.tsv
+  inventory category perturbation	12	public_dataset_inventory.tsv
+  inventory category proteomics	14	public_dataset_inventory.tsv
+  inventory category spatial	9	public_dataset_inventory.tsv
+  inventory category stroke_mouse_sc	33	public_dataset_inventory.tsv
+  inventory category tbi_mouse_sc_new	11	public_dataset_inventory.tsv
+the cell-state and orthogonal analyses inventory stage4_inventory_human.tsv (rows; overlap with Phase 1 not recorded)	9	stage4_inventory_human.tsv
+the cell-state and orthogonal analyses inventory stage4_inventory_paired_assay.tsv (rows; overlap with Phase 1 not recorded)	8	stage4_inventory_paired_assay.tsv
+the cell-state and orthogonal analyses inventory stage4_inventory_perturbation.tsv (rows; overlap with Phase 1 not recorded)	34	stage4_inventory_perturbation.tsv
+the cell-state and orthogonal analyses inventory stage4_inventory_proteomics.tsv (rows; overlap with Phase 1 not recorded)	73	stage4_inventory_proteomics.tsv
+the cell-state and orthogonal analyses inventory stage4_inventory_spatial.tsv (rows; overlap with Phase 1 not recorded)	23	stage4_inventory_spatial.tsv
+the cell-state and orthogonal analyses inventory stage4d_inventory_proteomics.tsv (rows; overlap with Phase 1 not recorded)	18	stage4d_inventory_proteomics.tsv
+the cell-state and orthogonal analyses inventory stage4d_inventory_turnover_translatome.tsv (rows; overlap with Phase 1 not recorded)	28	stage4d_inventory_turnover_translatome.tsv
+the cell-state and orthogonal analyses inventory stage4d_spatial.tsv (rows; overlap with Phase 1 not recorded)	6	stage4d_spatial.tsv
+the cell-state and orthogonal analyses inventory stage4d_human.tsv (rows; overlap with Phase 1 not recorded)	6	stage4d_human.tsv
+the cell-state and orthogonal analyses inventory stage4d_histology.tsv (rows; overlap with Phase 1 not recorded)	16	stage4d_histology.tsv
+the cell-state and orthogonal analyses inventory stage4d_temporal.tsv (rows; overlap with Phase 1 not recorded)	12	stage4d_temporal.tsv
+retained and analyzed (Table S1)	37	Table S1
+  retained, role: comparator (stab)	1	Table S1
+  retained, role: cross-species protein corroboration	1	Table S1
+  retained, role: discovery (TBI)	4	Table S1
+  retained, role: human (inconclusive)	1	Table S1
+  retained, role: human (original TBI analysis; exploratory)	1	Table S1
+  retained, role: human (uninformative)	1	Table S1
+  retained, role: orthogonal (in vivo translatome)	1	Table S1
+  retained, role: perturbation	2	Table S1
+  retained, role: perturbation (same lab as GSE228309)	1	Table S1
+  retained, role: protein (bulk)	3	Table S1
+  retained, role: protein (late)	1	Table S1
+  retained, role: protein (secondary; different developmental stage and species)	1	Table S1
+  retained, role: protein (sorted microglia)	2	Table S1
+  retained, role: protein histology (IF descriptive)	1	Table S1
+  retained, role: second injury category	5	Table S1
+  retained, role: secondary (original TBI analysis)	2	Table S1
+  retained, role: sensitivity only (original TBI analysis)	1	Table S1
+  retained, role: spatial (diffuse comparator; same institution as GSE313407)	1	Table S1
+  retained, role: spatial (exp 1 + within-lab replication)	1	Table S1
+  retained, role: spatial, descriptive only	1	Table S1
+  retained, role: temporal (chronic)	1	Table S1
+  retained, role: validation (WT); perturbation (KO)	1	Table S1
+  retained, role: validation (WT); perturbation (KO; control failed)	1	Table S1
+  retained, role: validation directional check (original TBI analysis); temporal	1	Table S1
+  retained, role: within-laboratory assay test	1	Table S1
+independent data-producing groups among retained	32	Table S1

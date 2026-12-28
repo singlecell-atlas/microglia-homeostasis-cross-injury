@@ -29,21 +29,21 @@ CTL, INJ = c("control"), c("TBI")
 fig = plt.figure(figsize=(W2, 200 * MM))
 # ---- a-d UMAPs
 xy = U[["x", "y"]].values; rng = np.random.default_rng(0); perm = rng.permutation(len(U))
-pos = [[0.02, 0.75, 0.22, 0.21], [0.26, 0.75, 0.22, 0.21], [0.52, 0.75, 0.22, 0.21], [0.76, 0.75, 0.22, 0.21]]
+pos = [[0.02, 0.74, 0.22, 0.21], [0.26, 0.74, 0.22, 0.21], [0.52, 0.74, 0.22, 0.21], [0.76, 0.74, 0.22, 0.21]]
 for k, inj in enumerate([False, True]):
-    ax = fig.add_axes(pos[k]); label(ax, "ab"[k], dx=0.0, dy=1.05)
+    ax = fig.add_axes(pos[k]); label(ax, "ab"[k], dx=0.0, dy=1.13)
     ax.scatter(xy[:, 0], xy[:, 1], s=0.2, c="#F0F0F0", lw=0, rasterized=True)
     w = (U.injured == inj).values; ax.scatter(xy[w, 0], xy[w, 1], s=0.2, c=INJ if inj else c("neutral"), lw=0, rasterized=True)
-    na = U.loc[w, "unit"].nunique(); ax.set_title(f"{'Injured' if inj else 'Control'} ({na} animals, {w.sum():,} cells)", fontsize=6, pad=2)
+    na = U.loc[w, "unit"].nunique(); ax.set_title(f"{'Injured' if inj else 'Control'} ({na} animals, {w.sum():,} cells)", fontsize=7, pad=2)
     umap_ax(ax, xy if k == 0 else None)
 for k, (col, nm) in enumerate([("H", "Homeostatic score (H score)"), ("R", "Reactive score (R score)")]):
-    ax = fig.add_axes(pos[2 + k]); label(ax, "cd"[k], dx=0.0, dy=1.05)
+    ax = fig.add_axes(pos[2 + k]); label(ax, "cd"[k], dx=0.0, dy=1.13)
     v = U[col].values; o = np.argsort(np.abs(v))
     sc = ax.scatter(xy[o, 0], xy[o, 1], s=0.2, c=v[o], cmap="RdBu_r", vmin=-3, vmax=3, lw=0, rasterized=True)
-    ax.set_title(nm, fontsize=6, pad=2); umap_ax(ax)
-    cax = ax.inset_axes([0.80, 0.04, 0.03, 0.30]); cb = fig.colorbar(sc, cax=cax, ticks=[-3, 0, 3]); cb.ax.tick_params(labelsize=5, length=1.5)
-    cb.set_label("SD", fontsize=5, labelpad=1)
-fig.text(0.98, 0.738, f"{len(U):,} of {len(C):,} microglia shown (per-animal subsample)", fontsize=5, ha="right", color="#555555")
+    ax.set_title(nm, fontsize=7, pad=2); umap_ax(ax)
+    cax = ax.inset_axes([0.80, 0.04, 0.03, 0.30]); cb = fig.colorbar(sc, cax=cax, ticks=[-3, 0, 3]); cb.ax.tick_params(labelsize=7, length=1.5)
+    cb.set_label("SD", fontsize=7, labelpad=1)
+fig.text(0.98, 0.728, f"{len(U):,} of {len(C):,} microglia shown (per-animal subsample)", fontsize=7, ha="right", color="#555555")
 # ---- e joint density
 ax = fig.add_axes([0.08, 0.43, 0.32, 0.26]); label(ax, "e", dx=-0.17, dy=1.04)
 xr, yr = (-2.5, 4.5), (-5.0, 3.0); bins = 120
@@ -54,11 +54,11 @@ for inj, col in [(False, CTL), (True, INJ)]:
     ax.plot(d.R.median(), d.H.median(), "+", color=col, ms=6, mew=1.2)
 for ct in cuts: ax.axvline(ct, color="#777777", lw=0.5, ls="--")
 zero(ax, "y"); ax.set_xlim(*xr); ax.set_ylim(*yr); ax.set_xlabel("R score (mean of two standardized scores)"); ax.set_ylabel("H score (control-cell SD)")
-ax.plot([], [], color=CTL, label="Control cells"); ax.plot([], [], color=INJ, label="Injured cells"); ax.legend(frameon=False, fontsize=6, loc="lower right")
-ax.text(np.mean([cuts[0], xr[0]]), yr[1] - 0.25, "<20", fontsize=5, ha="center", va="top", color="#555555"); ax.text(np.mean([cuts[-1], xr[1]]), yr[1] - 0.25, ">95", fontsize=5, ha="center", va="top", color="#555555")
-ax.set_title("Jha (CCI 24 h): all clean microglia", fontsize=6, pad=2)
+ax.plot([], [], color=CTL, label="Control cells"); ax.plot([], [], color=INJ, label="Injured cells"); ax.legend(frameon=False, fontsize=7, loc="upper right", bbox_to_anchor=(1.0, 0.92))
+ax.text(np.mean([cuts[0], xr[0]]), yr[1] - 0.25, "<20", fontsize=7, ha="center", va="top", color="#555555"); ax.text(np.mean([cuts[-1], xr[1]]), yr[1] - 0.25, ">95", fontsize=7, ha="center", va="top", color="#555555")
+ax.set_title("Jha (CCI 24 h): all clean microglia", fontsize=7, pad=2)
 # ---- f per-animal within-stratum H
-ax = fig.add_axes([0.53, 0.43, 0.44, 0.26]); label(ax, "f", dx=-0.11, dy=1.04)
+ax = fig.add_axes([0.52, 0.43, 0.46, 0.26]); label(ax, "f", dx=-0.11, dy=1.04)
 F = []
 SN = ["<20", "20–40", "40–60", "60–80", "80–95", ">95"]
 for k in range(6):
@@ -71,11 +71,11 @@ for k in range(6):
         ax.scatter(k + off + jit, v, s=7, color=col, lw=0.3, edgecolors="white", zorder=3)
         ax.plot([k + off - 0.12, k + off + 0.12], [v.mean()] * 2, color="#1A1A1A", lw=0.9, zorder=4)
         for u, val in v.items(): F.append(dict(stratum=SN[k], injured=inj, unit=d.loc[u, "unit"], mean_H=val))
-zero(ax, "y"); ax.set_xticks(range(6)); ax.set_xticklabels(SN, fontsize=6); ax.set_xlabel("Reactive stratum (control-cell percentile of R score)")
+zero(ax, "y"); ax.set_xticks(range(6)); ax.set_xticklabels(SN, fontsize=7); ax.set_xlabel("Reactive stratum (control-cell percentile of R score)")
 ax.set_ylabel("Mean H score per animal\n(control-cell SD)"); ax.set_xlim(-0.5, 5.5)
 ax.scatter([], [], s=7, color=CTL, label="Control animals (10)"); ax.scatter([], [], s=7, color=INJ, label="Injured animals (12)"); ax.plot([], [], color="#1A1A1A", lw=0.9, label="Mean")
-ax.set_ylim(-3.3, 1.05); ax.legend(frameon=False, fontsize=6, loc="upper center", ncol=3, borderaxespad=0.2)
-ax.set_title("Jha: H score within comparable reactive states", fontsize=6, pad=2)
+ax.set_ylim(-3.3, 1.05); ax.legend(frameon=False, fontsize=7, loc="upper center", ncol=3, borderaxespad=0.2, handlelength=1.2, handletextpad=0.3, columnspacing=1.0)
+ax.set_title("Jha: H score within comparable reactive states", fontsize=7, pad=2)
 # ---- g, h (all laboratories)
 L = pd.read_csv(S4D / "cs_lab_effects_with_validation.tsv", sep="\t"); L = L[L.variant == "primary"]
 order = ["Jha_Pitt", "Dietrich_Miami", "Yang_UCLA", "Ji_Petretto", "Hao", "Lv", "ZhangW", "LiP", "Dong", "Ninkovic"]
@@ -87,11 +87,11 @@ for yi, lab in zip(y, order):
     for q, off, fill in [("within", 0.15, True), ("composition", -0.15, False)]:
         r = L[(L.lab == lab) & (L.quantity == q)].iloc[0]; A.append(dict(lab=lab, quantity=q, est=r.est, lo=r.lo, hi=r.hi, n_inj=r.n_inj, n_ctl=r.n_ctl))
         col = c(catof[lab]); ci(ax, r.est, yi + off, r.lo, r.hi, col, mfc=col if fill else "white")
-zero(ax); ax.set_yticks(y); ax.set_yticklabels([f"{LABN[l]} ({int(L[(L.lab == l)].n_inj.iloc[0])} v {int(L[(L.lab == l)].n_ctl.iloc[0])})" for l in order], fontsize=6)
+zero(ax); ax.set_yticks(y); ax.set_yticklabels([f"{LABN[l]} ({int(L[(L.lab == l)].n_inj.iloc[0])} v {int(L[(L.lab == l)].n_ctl.iloc[0])})" for l in order], fontsize=7)
 ax.set_xlabel("H-score shift, injured − control (control-cell SD, 95% CI)"); ax.plot([], [], "o", color="#555555", label="Within-stratum component"); ax.plot([], [], "o", mfc="white", color="#555555", label="Composition component")
 for cat_ in ["TBI", "Ischaemia", "StabWound"]: ax.plot([], [], "s", color=c(cat_), ms=3, label=CATN[cat_])
-ax.legend(frameon=False, fontsize=6, loc="center left", bbox_to_anchor=(1.03, 0.5), ncol=1)
-ax.set_title("Decomposition of the H-score shift, all laboratories", fontsize=6, pad=2)
+ax.legend(frameon=False, fontsize=7, loc="center left", bbox_to_anchor=(1.03, 0.5), ncol=1)
+ax.set_title("Decomposition of the H-score shift, all laboratories", fontsize=7, pad=2)
 data = {"ad": U.reset_index().rename(columns={"index": "cell"}), "e": C.reset_index().rename(columns={"index": "cell"})[["cell", "unit", "injured", "H", "R", "stratum"]],   # all cells behind the contours
         "f": pd.DataFrame(F), "g": pd.DataFrame(A)}
 save(fig, "Fig3", data); print("QA ok: exported cells reproduce canonical animal table and within-stratum animal means")

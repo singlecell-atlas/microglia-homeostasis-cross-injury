@@ -84,7 +84,12 @@ CLAIM_SRC = {  # reader-facing source of each audited number; the file-level pro
     "tp_homeostatic_readings.tsv": "Table S8b (transcript-protein comparisons)", "tp_purity_exploratory.tsv": "Table S8b (transcript-protein comparisons)",
     "tp_genomewide.tsv": "Genome-wide transcript-protein comparison (Figure S6a; Data S1)", "flow_p2y12_contrasts.tsv": "Table S8c (flow cytometry and histology)",
     "histology_mercurio_tmem119.tsv": "Table S8c (flow cytometry and histology)", "spatial_readings.tsv": "Table S9 (spatial readings)",
-    "temporal_readings.tsv": "Temporal program effects (Figure 5a; Data S1)", "human_GSE294775_programmes.tsv": "Table S10 (human data)"}
+    "temporal_readings.tsv": "Temporal program effects (Figure 5a; Data S1)", "human_GSE294775_programmes.tsv": "Table S10 (human data)",
+    "s6_category_summaries.tsv": "Table S13a (robustness, category estimates)", "s6_A3_diagnostics.tsv": "Table S13e (support and collinearity)",
+    "s6_B2_overlap.tsv": "Table S13g (R-score overlap, top stratum)", "s6_B2_top_extent.tsv": "Table S13g (R-score overlap, top stratum)", "s6_D1_heterogeneity.tsv": "Table S13c (heterogeneity)",
+    "s6_D1_leave_one_lab_out.tsv": "Table S13d (leave-one-laboratory-out)", "s6_C_category_summaries.tsv": "Table S14a (score meaning)",
+    "s6_E3_sd_scale_and_detection.tsv": "Table S14d (scale of one control-cell SD)", "s6_D2_assay_boundary.tsv": "Table S15a (whole-cell vs single-nucleus)",
+    "s6_E1_dataset_flow.tsv": "Table S15c (dataset flow)", "s6_E4_purity_assumptions.tsv": "Table S15e (purity assumptions)"}
 def claim_source(f):
     n = Path(str(f)).name
     if n in CLAIM_SRC: return CLAIM_SRC[n]
@@ -97,9 +102,9 @@ EM = rd(P / "metadata/stage5_evidence_matrix.tsv").set_index("id")
 # publication wording aligned with the manuscript's interpretation boundaries (review responses 2026-11-30); the original
 # synthesis is unchanged in metadata/stage5_evidence_matrix.tsv
 OVR = {("H1", "perturbation"): "CCR2 KO: microglial programs not detectably altered (one experiment)",
- ("H2", "hypothesis"): "Microglial homeostatic transcripts decline within comparable activation states after brain injury, rather than mainly through expansion of reactive states",
- ("H2", "independent_validation"): "5 ischemic labs (second injury category: within-stratum -1.71 [-3.03, -0.39], 5/5); 2 validation TBI labs, not blind to the direction of the effect (fixed effect within -0.68 [-0.85, -0.50], lowR -0.74 [-0.95, -0.54])",
- ("H2", "significance_equivalence"): "prespecified population-wide (least-reactive) reading inconclusive in both categories: TBI k=4 -1.01 [-2.48, 0.47]; ischemia k=5 -1.52 [-3.32, 0.29]; secondary k=6 TBI estimate -0.89 [-1.62, -0.16]; validation readings met (not blind to direction)",
+ ("H2", "hypothesis"): "Relative microglial homeostatic transcript expression is lower within comparable reactivity strata (score-defined) after brain injury, rather than mainly through expansion of reactive strata",
+ ("H2", "independent_validation"): "5 ischemic labs (second injury category: within-stratum -1.71 [-3.03, -0.39], 5/5); 2 further TBI labs as corroboration, not blind to the direction of the effect (fixed effect within -0.68 [-0.85, -0.50]; random effects -0.64 [-2.69, 1.40]); post-review: ischemia CI includes 0 when Hao or Li P is left out; I2 0.96; 95% prediction interval -4.70 to 1.28",
+ ("H2", "significance_equivalence"): "prespecified population-wide (least-reactive) reading inconclusive in both categories: TBI k=4 -1.01 [-2.48, 0.47]; ischemia k=5 -1.52 [-3.32, 0.29]; secondary k=6 TBI estimate -0.89 [-1.62, -0.16]; corroboration readings met (not blind to direction)",
  ("H2", "alternatives"): "dissociation as the sole explanation excluded by in vivo RiboTag loss (H3), a contribution to dissociated-cell measurements not excluded; monocyte misannotation (CCR2 KO, macrophage-panel exclusion); capture depth (residualized; meta-regression uninformative)",
  ("H2", "contradictions"): "both snRNA labs show no shift (Ji TBI, Dong ischemia); a within-lab cells-versus-nuclei comparison (2 v 2) is imprecise and does not resolve the cause",
  ("H3", "hypothesis"): "Homeostatic transcript loss is not solely a dissociation artifact",
@@ -114,6 +119,31 @@ OVR = {("H1", "perturbation"): "CCR2 KO: microglial programs not detectably alte
 for (i, c_), v in OVR.items(): EM.loc[i, c_] = v
 EM = EM.reset_index()
 T["S12_evidence_matrix"] = (EM, "Evidence matrix", "Stage 5 evidence matrix: one row per hypothesis with discovery and validation data, layers, alternatives, contradictions, novelty and the pre-defined evidence class.", [], P / "metadata/stage5_evidence_matrix.tsv")
+
+# ---- post-review (D90) stage-6 tables; every value read unchanged from results/discovery_s6 (designed after the effect direction was known)
+R6 = P / "results/discovery_s6"
+s13a = rd(R6 / "s6_category_summaries.tsv"); s13b = rd(R6 / "s6_lab_effects.tsv"); s13c = rd(R6 / "s6_D1_heterogeneity.tsv"); s13d = rd(R6 / "s6_D1_leave_one_lab_out.tsv")
+s13e = rd(R6 / "s6_A3_diagnostics.tsv"); s13f = rd(R6 / "s6_B1_cells_per_animal_stratum.tsv"); s13g = rd(R6 / "s6_B2_overlap.tsv").merge(rd(R6 / "s6_B2_top_extent.tsv"), on=["lab", "cat"])
+s13h = rd(R6 / "s6_B4_worked_example.tsv"); s13i = rd(R6 / "s6_B5_remainder.tsv")
+PR = "Post-review sensitivity analysis (designed after the effect direction was known; primary estimates unchanged)."
+T["S13a_sensitivity_category"] = (s13a, "Within-stratum and related estimates under every reactivity definition, binning and continuous adjustment: category summaries", PR + " One row per specification x quantity x category; DerSimonian-Laird mean with Hartung-Knapp 95% CI; e_<lab> = laboratory estimates. Units: control-cell SD.", [], R6 / "s6_category_summaries.tsv")
+T["S13b_sensitivity_labs"] = (s13b, "Sensitivity analyses: laboratory estimates", PR + " Injured minus control animal means; pooled-variance SE; df = n - 2.", [], R6 / "s6_lab_effects.tsv")
+T["S13c_heterogeneity"] = (s13c, "Between-laboratory heterogeneity and alternative tau-squared estimators", PR + " Q, I2, tau2 by DerSimonian-Laird (DL), REML and Paule-Mandel (PM), Hartung-Knapp intervals, 95% prediction intervals (k >= 3) and fixed-effect pools, for the primary laboratory estimates.", [], R6 / "s6_D1_heterogeneity.tsv")
+T["S13d_leave_one_lab_out"] = (s13d, "Leave-one-laboratory-out estimates", PR, [], R6 / "s6_D1_leave_one_lab_out.tsv")
+T["S13e_overlap_collinearity"] = (s13e, "Continuous adjustment diagnostics: control-support overlap and collinearity", PR + " Support: squared Mahalanobis distance from the control centroid <= control 99th percentile; VIF from the control-cell fit; Spearman correlations among the five scores.", [], R6 / "s6_A3_diagnostics.tsv")
+T["S13f_cells_per_stratum"] = (s13f, "Cells contributed by each animal to each reactivity stratum (primary scheme)", PR + " Empty strata contribute zero weight to the within-stratum component; no animal had an empty or sparse (< 3 cells) stratum.", [], R6 / "s6_B1_cells_per_animal_stratum.tsv")
+T["S13g_distributions"] = (s13g, "Reactive-score overlap of injured and control microglia and extent of the open-ended top stratum", PR, [], R6 / "s6_B2_overlap.tsv")
+T["S13h_worked_example"] = (s13h, "Worked example of the decomposition (one injured animal, representative TBI dataset)", PR + " Animal chosen by a fixed rule (median total shift among injured animals).", [], R6 / "s6_B4_worked_example.tsv")
+T["S13i_remainder"] = (s13i, "Decomposition remainder and its algebraic identity", PR + " Remainder = total - (within + composition) = sum_k pbar_k mbar_k - mean_j(sum_k p_jk m_jk) over reference animals.", [], R6 / "s6_B5_remainder.tsv")
+T["S14a_score_meaning_category"] = (rd(R6 / "s6_C_category_summaries.tsv"), "Alternative homeostatic scores, per-gene within-stratum shifts and per-gene animal-level changes: category summaries", PR + " C_alt_score: primary and alternative scores; C6_per_gene: per-cell log1p CP10k standardized to control cells; C7: animal-level log2 CPM, log2 captured UMI per cell and detection fraction (microglia used in the decomposition).", [], R6 / "s6_C_category_summaries.tsv")
+T["S14b_score_meaning_labs"] = (rd(R6 / "s6_C_lab_effects.tsv"), "Alternative scores and per-gene within-stratum shifts: laboratory estimates", PR, [], R6 / "s6_C_lab_effects.tsv")
+T["S14c_per_gene_animal_level"] = (rd(R6 / "s6_C7_per_gene_animal_level.tsv"), "Principal homeostatic genes: animal-level laboratory estimates", PR, [], R6 / "s6_C7_per_gene_animal_level.tsv")
+T["S14d_sd_scale_detection"] = (rd(R6 / "s6_E3_sd_scale_and_detection.tsv"), "Scale of one control-cell SD, library complexity and detection of principal homeostatic genes", PR + " fold_per_minus1SD = exp(-SD) in the geometric mean of (1 + CP10k) over homeostatic genes; descriptive, no functional interpretation.", [], R6 / "s6_E3_sd_scale_and_detection.tsv")
+T["S15a_assay_boundary"] = (rd(R6 / "s6_D2_assay_boundary.tsv"), "Whole-cell and single-nucleus datasets compared", PR + " Descriptive; no nuclear-versus-cytoplasmic mechanism was tested.", [], R6 / "s6_D2_assay_boundary.tsv")
+T["S15b_dependency"] = (rd(R6 / "s6_D3_dependency.tsv"), "Laboratories, datasets, units and shared controls", "Units and groups as analyzed; several injured groups or time points of one laboratory are pooled into one contrast against one control set.", [], R6 / "s6_D3_dependency.tsv")
+T["S15c_dataset_flow"] = (rd(R6 / "s6_E1_dataset_flow.tsv"), "Dataset identification, assessment and retention (Figure S11)", "Counts read from the committed search log and inventories; counts not documented there are labeled as such.", [], R6 / "s6_E1_dataset_flow.tsv")
+T["S15d_prespecification"] = (rd(R6 / "s6_E2_prespecification_status.tsv"), "Prespecification status of each analysis family", "First commit time of each analysis plan and of its first committed result. No analysis was externally registered.", [], R6 / "s6_E2_prespecification_status.tsv")
+T["S15e_purity_assumptions"] = (rd(R6 / "s6_E4_purity_assumptions.tsv"), "Sort-purity adjustment under alternative reference-gene definitions (exploratory)", "Corrected effect = mean homeostatic protein effect - median protein effect of non-curated microglia-enriched reference genes; interval over homeostatic genes; reference uncertainty not propagated.", [], R6 / "s6_E4_purity_assumptions.tsv")
 
 import re
 REPL = [("ischaemic", "ischemic"), ("Ischaemic", "Ischemic"), ("ischaemia", "ischemia"), ("Ischaemia", "Ischemia"), ("programmes", "programs"), ("Programmes", "Programs"),
@@ -143,12 +173,13 @@ def pubdf(df, k=""):
     df = df.copy()
     df.columns = [pub(str(c)) for c in df.columns]
     for c in df.columns:
-        if c == "source" and k.startswith("S11"): continue   # reader-facing source descriptions are written as is
+        if c == "source" and k.startswith("S11"): continue
+        if k.startswith("S15d"): continue   # stage labels must match the committed plan file names cited in the same row   # reader-facing source descriptions are written as is
         if df[c].dtype == object: df[c] = df[c].map(pub)
     return df
 def srcname(src): return Path(str(src)).name
 wb = Workbook(); ws = wb.active; ws.title = "Index"
-ws["A1"] = "Tables S1–S12. Microglial homeostatic transcripts decline within activation states after traumatic and ischemic brain injury in mice"; ws["A1"].font = Font(name="Arial", bold=True, size=11)
+ws["A1"] = "Tables S1–S15. Lower relative expression of microglial homeostatic transcripts within comparable reactivity strata after traumatic and ischemic brain injury: a cross-laboratory reanalysis of public mouse data"; ws["A1"].font = Font(name="Arial", bold=True, size=11)
 ws["A2"] = "Supporting Information. All values are derived without manual editing from the analysis outputs (computational reanalysis of public data; no experimental data were generated by the author)."
 ws["A3"] = "Units: log2 for program scores; control-cell SD for cell-state quantities; sham-spot SD for spatial scores; 95% confidence intervals throughout. Text labels use US spelling; analysis identifiers (for example homeo_microglia, TBI_val) are kept as in the outputs."
 for a in ("A2", "A3"): ws[a].font = Font(name="Arial", size=9)
@@ -178,4 +209,4 @@ for k, (df, title, defs, notes, src) in T.items():
     for j, col in enumerate(df.columns, 1):
         vals = [len(str(v)) for v in df.iloc[:200, j - 1].tolist() if v is not None]
         w.column_dimensions[get_column_letter(j)].width = min(40, max(9, len(str(col)) + 2, int(np.percentile(vals, 90)) + 2 if vals else 9))
-wb.save(OUT / "Tables_S1-S12.xlsx"); print({k: v[0].shape for k, v in T.items()})
+wb.save(OUT / "Tables_S1-S15.xlsx"); print({k: v[0].shape for k, v in T.items()})

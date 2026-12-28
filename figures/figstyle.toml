@@ -5,16 +5,17 @@ name = "P0003-glia-v1"
 
 [font]
 family = "Arial"
-allowed_sizes = [5, 6, 7, 8, 9, 10]
+allowed_sizes = [7, 8, 9, 10]   # GigaScience (2026-12-28): minimum legible text 7 pt at final size; was [5..10] for GLIA
 require_exact_family = true
 
 # Size hierarchy at final print size (D88, 2026-12-03; author: axis titles looked oversized at the kit default of 8 pt):
 # panel letters 9 pt bold > axis titles 7 pt > tick labels, legends and panel headings 6 pt > dense annotations 5 pt.
 [sizes]
-base = 6
+# GigaScience: final width 170 mm, all text >= 7 pt (author-relayed journal instructions, 2026-12-28)
+base = 7
 label = 7
-tick = 6
-legend = 6
+tick = 7
+legend = 7
 panel = 9
 
 [panel_label]

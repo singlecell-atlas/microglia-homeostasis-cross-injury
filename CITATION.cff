@@ -1,17 +1,15 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the archived version of this repository and, once published, the accompanying article."
-title: "Microglial homeostatic transcripts decline within activation states after traumatic and ischemic brain injury in mice: analysis code and derived data"
+title: "Lower relative expression of microglial homeostatic transcripts within approximately comparable reactivity strata after traumatic and ischemic brain injury: a cross-laboratory reanalysis of public mouse data (analysis code and derived data)"
 type: software
 authors:
   - family-names: "Ha"
     given-names: "Hongseok"
     orcid: "https://orcid.org/0000-0002-0923-9187"
     affiliation: "Department of Genomic Medicine, Biomedical Research Institute, Seoul National University Hospital, Seoul, Republic of Korea"
-version: "1.0.0"
-date-released: "2026-12-04"
-doi: "10.5281/zenodo.24783135"
+version: "1.1.0"
 repository-code: "https://github.com/singlecell-atlas/microglia-homeostasis-cross-injury"
-abstract: "Analysis code, derived result tables, rendered figures with panel source data and supplementary tables of a reanalysis of 37 public datasets (single-cell, spatial, bulk and translatome transcriptomics, proteomics, flow cytometry and histology; mouse, rat and human) testing whether the decline of microglial homeostatic transcripts after brain injury is shared by traumatic and focal ischemic injury and occurs within comparable activation states. The accompanying article has not yet been published."
+abstract: "Analysis code, derived result tables, rendered figures with panel source data and supplementary tables of a reanalysis of 37 public datasets (single-cell, spatial, bulk and translatome transcriptomics, proteomics, flow cytometry and histology; mouse, rat and human) testing whether lower relative expression of microglial homeostatic transcripts after brain injury is shared by traumatic and focal ischemic injury and is present within approximately comparable reactivity strata, with post-review sensitivity analyses. The accompanying article has not yet been published."
 keywords:
   - microglia
   - homeostatic genes

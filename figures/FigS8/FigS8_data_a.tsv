@@ -1,0 +1,27 @@
+spec	label	cat	k	mean	lo	hi	n_neg
+primary_6strata_q20-40-60-80-95	Primary: R = mean(NF-κB, DAM), 6 strata	TBI	4	-0.89128	-2.2157	0.43319	3
+primary_6strata_q20-40-60-80-95	Primary: R = mean(NF-κB, DAM), 6 strata	Ischaemia	5	-1.7082	-3.0261	-0.3902	5
+A1_nfkb_cytokine_only	R = NF-κB/cytokine only	TBI	4	-0.94171	-2.4269	0.54349	3
+A1_nfkb_cytokine_only	R = NF-κB/cytokine only	Ischaemia	5	-1.7316	-3.1774	-0.28573	5
+A1_dam_lipid_only	R = DAM/lipid only	TBI	4	-1.037	-2.5862	0.51214	3
+A1_dam_lipid_only	R = DAM/lipid only	Ischaemia	5	-1.8461	-3.2411	-0.451	5
+A2_nfkb_x_dam_tertiles_9strata	NF-κB × DAM tertiles (9 strata)	TBI	4	-1.0061	-2.4948	0.4825	3
+A2_nfkb_x_dam_tertiles_9strata	NF-κB × DAM tertiles (9 strata)	Ischaemia	5	-1.8571	-3.2501	-0.46406	5
+A3a_R_continuous	Continuous: R	TBI	4	-0.77173	-2.0085	0.46504	3
+A3a_R_continuous	Continuous: R	Ischaemia	5	-1.4993	-2.7548	-0.24376	5
+A3b_nfkb_dam	Continuous: NF-κB + DAM	TBI	4	-0.82162	-2.1825	0.53927	3
+A3b_nfkb_dam	Continuous: NF-κB + DAM	Ischaemia	5	-1.5493	-2.9318	-0.16674	5
+A3c_five_axis	Continuous: 5 axes (+IFN, MHC-II, prolif.)	TBI	4	-0.80563	-2.0886	0.47736	3
+A3c_five_axis	Continuous: 5 axes (+IFN, MHC-II, prolif.)	Ischaemia	5	-1.5256	-2.9347	-0.11662	5
+A3d_five_axis_overlap_restricted	5 axes, control-support cells only	TBI	4	-0.834	-2.132	0.46395	3
+A3d_five_axis_overlap_restricted	5 axes, control-support cells only	Ischaemia	5	-1.5949	-2.93	-0.25992	5
+B3i_quintiles_5strata	Quintiles (5 strata)	TBI	4	-0.98881	-2.4448	0.46718	3
+B3i_quintiles_5strata	Quintiles (5 strata)	Ischaemia	5	-1.8156	-3.2219	-0.40927	5
+B3ii_deciles_10strata	Deciles (10 strata)	TBI	4	-0.93645	-2.3329	0.45999	3
+B3ii_deciles_10strata	Deciles (10 strata)	Ischaemia	5	-1.7565	-3.116	-0.39689	5
+B3iii_tertiles_3strata	Tertiles (3 strata)	TBI	4	-1.0286	-2.519	0.46174	3
+B3iii_tertiles_3strata	Tertiles (3 strata)	Ischaemia	5	-1.8421	-3.2934	-0.3908	5
+B3iv_primary_plus_q99_7strata	Primary + 99th percentile (7 strata)	TBI	4	-0.83894	-2.0522	0.37434	3
+B3iv_primary_plus_q99_7strata	Primary + 99th percentile (7 strata)	Ischaemia	5	-1.5853	-2.8263	-0.34424	5
+B3v_equalwidth_Rz_edges-1,0,1,2,3	Equal-width R bins (6 strata)	TBI	4	-0.83994	-2.0369	0.35698	3
+B3v_equalwidth_Rz_edges-1,0,1,2,3	Equal-width R bins (6 strata)	Ischaemia	5	-1.5784	-2.809	-0.34773	5

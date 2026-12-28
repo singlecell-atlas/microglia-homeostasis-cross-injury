@@ -1,0 +1,13 @@
+spec	label	cat	k	mean	lo	hi	n_neg
+H_primary	Primary score	TBI	4	-0.89128	-2.2157	0.43319	3
+H_primary	Primary score	Ischaemia	5	-1.7082	-3.0261	-0.3902	5
+H_nobg	No background	TBI	4	-1.1339	-2.665	0.39728	3
+H_nobg	No background	Ischaemia	5	-1.9424	-3.4972	-0.38764	5
+H_detbg	Detection-matched background	TBI	4	-0.90258	-2.2545	0.44938	3
+H_detbg	Detection-matched background	Ischaemia	5	-1.7244	-3.0711	-0.37766	5
+H_genez	Mean of per-gene z-scores	TBI	4	-1.1214	-2.6872	0.4444	3
+H_genez	Mean of per-gene z-scores	Ischaemia	5	-1.9807	-3.5691	-0.39235	5
+H_frac	Homeostatic UMI fraction	TBI	4	-1.0424	-2.5354	0.45051	3
+H_frac	Homeostatic UMI fraction	Ischaemia	5	-1.6368	-3.2791	0.0055855	5
+H_absumi	Captured homeostatic UMI per cell	TBI	4	-0.25628	-1.0141	0.50153	2
+H_absumi	Captured homeostatic UMI per cell	Ischaemia	5	-0.35364	-1.2372	0.52997	3
