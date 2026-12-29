@@ -6,7 +6,7 @@ Analysis code, derived data, figures and supplementary tables for the study
 > after traumatic and ischemic brain injury: a cross-laboratory reanalysis of public mouse data** — Hongseok Ha (manuscript; not yet peer reviewed or published).
 
 **Status.** Version 1.1.0, a pre-publication snapshot of the author's analysis repository at source commit
-`acde5b2` ([provenance/SOURCE_COMMIT](provenance/SOURCE_COMMIT)), for the revised manuscript
+`3075111` ([provenance/SOURCE_COMMIT](provenance/SOURCE_COMMIT)), for the revised manuscript
 ([what changed](#9-changes-from-version-100)). All versions of this archive: concept DOI
 [10.5281/zenodo.24783134](https://doi.org/10.5281/zenodo.24783134). The previous version 1.0.0 (manuscript before
 revision) remains available unchanged at [10.5281/zenodo.24783135](https://doi.org/10.5281/zenodo.24783135); the
@@ -121,14 +121,14 @@ tool was used. No AI prompts, transcripts or review records are included in this
   `results/discovery_s6/`; new Figures S8–S11, Tables S13–S15 and the graphical abstract (`figures/GA`), each with panel
   source data.
 - All figures re-laid out for a final width of 170 mm with text of at least 7 pt (axis tick positions were set
-  explicitly where needed); data, statistics and panel content are unchanged. All 63 panel source-data files of 1.0.0
+  explicitly where needed). Figure 3 adds a data-free schematic panel h; its empirical panels and source data are unchanged. All 63 panel source-data files of 1.0.0
   are byte-identical in 1.1.0, as are all result files, analysis scripts and Tables S1–S10 shipped in 1.0.0.
 - Figure and table code, the claims register (`metadata/claims_check.tsv`, now 172 numbers; Table S11), the wording of
   the evidence matrix (Table S12) and the documentation updated to the revised manuscript; manuscript title changed as
   above. The stage-6 analysis plan and the Phase 1 dataset inventory were added under `docs/analysis_plans/`.
 - Licences, environment variables (`GLIA_*`) and repository layout are unchanged.
 
-## 9. Citation and licence
+## 10. Citation and licence
 
 Cite the article once published and this archived version ([CITATION.cff](CITATION.cff)). Please also cite the
 data-producing studies ([docs/DATA_ACCESSIONS.md](docs/DATA_ACCESSIONS.md)). Licences: [LICENSING.md](LICENSING.md).

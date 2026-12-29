@@ -22,7 +22,7 @@ layout (for example `manuscript/crossinjury_v1/audit/species_design_audit.tsv`, 
 - Panel source data (3): `Fig2_data_a_c.tsv`, `Fig2_data_b.tsv`, `Fig2_data_d.tsv`
 - Inputs: `results/discovery_s3_comparators/category_meta_regression.tsv`, `results/discovery_s3_comparators/gene_delta.tsv.gz`
 
-### Fig3: Figure 3. Microglial cell-state architecture: homeostatic transcripts decline within comparable reactive states (mouse).
+### Fig3: Figure 3. Microglial homeostatic scores within approximately comparable reactivity strata: lower in ischemia, inconclusive in TBI.
 
 - Script: `figures/Fig3/Fig3.py`; outputs `figures/Fig3/Fig3.pdf`, `figures/Fig3/Fig3.png` (600 dpi)
 - Panel source data (4): `Fig3_data_ad.tsv`, `Fig3_data_e.tsv`, `Fig3_data_f.tsv`, `Fig3_data_g.tsv`
