@@ -10,7 +10,7 @@ Analysis code, derived data, figures and supplementary tables for the study
 ([what changed](#9-changes-from-version-100)). All versions of this archive: concept DOI
 [10.5281/zenodo.24783134](https://doi.org/10.5281/zenodo.24783134). The previous version 1.0.0 (manuscript before
 revision) remains available unchanged at [10.5281/zenodo.24783135](https://doi.org/10.5281/zenodo.24783135); the
-version DOI of 1.1.0 is assigned when it is archived ([CITATION.cff](CITATION.cff)).
+version 1.1.0 DOI is [10.5281/zenodo.25743729](https://doi.org/10.5281/zenodo.25743729) ([CITATION.cff](CITATION.cff)).
 Original code is licensed under MIT; original derived results, figures, tables and documentation under CC BY 4.0;
 third-party material keeps its own terms ([LICENSING.md](LICENSING.md), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).
 
