@@ -33,8 +33,9 @@ def cat(r):
     return "TBI"
 T["cat"] = T.apply(cat, axis=1)
 REP = [("GSE269748", "Jha_Pitt", "TBI: CCI 24 h (GSE269748)", "Jha"), ("GSE174574", "Hao", "Ischemia: MCAO 24 h (GSE174574)", "Hao")]
-HMM = 222; H = HMM * MM; fig = plt.figure(figsize=(W2, H))
-def A(x, y, w, h): return fig.add_axes([x / 170, y / HMM, w / 170, h / HMM])   # axes placed in mm from bottom-left (layout only)
+SCALE_Y = 0.78  # layout only: reserve room for the legend within the journal's 225 mm limit
+HMM = 222 * SCALE_Y; H = HMM * MM; fig = plt.figure(figsize=(W2, H))
+def A(x, y, w, h): return fig.add_axes([x / 170, y * SCALE_Y / HMM, w / 170, h * SCALE_Y / HMM])
 # ---- a: architecture schematic
 ax = A(1.5, 190, 167, 27); ax.set_xlim(0, 100); ax.set_ylim(19.5, 39.5); ax.axis("off"); label(ax, "a", dx=0.012, dy=1.0)
 def box(x, y, w, h, title, body, col):
@@ -130,9 +131,9 @@ for k, (S, lab, title, short) in enumerate(REP):
     ax.set_xticks([(nc - 1) / 2, nc + (len(G) - nc - 1) / 2]); ax.set_xticklabels([f"Control\n(n = {nc})", f"Injured\n(n = {len(G) - nc})"], fontsize=7)
     ax.set_ylim(0, 1); ax.set_xlim(-.6, len(G) - .4); ax.set_ylabel("Fraction of\nannotated cells", fontsize=7); ax.set_yticks([0, .5, 1]); ax.tick_params(labelsize=7, length=1.5)
     ax.set_title(title.split(" (")[0], fontsize=7, pad=2); ax.tick_params(axis="x", length=0)
-    if k == 0: label(ax, "f", dx=-0.50, dy=1.16)
+    if k == 0: label(ax, "f", dx=0.90, dy=1.16)
     G2 = G.copy(); G2.index.name = "unit"; data["f_" + S] = G2.reset_index().assign(injured=lambda d: d.unit.map(units))
     QA[S] = {"animals_ctrl": nc, "animals_inj": len(G) - nc}
 handles = [plt.Rectangle((0, 0), 1, 1, fc=ctg_color(g)) for g in CTG_ORDER]
-fig.legend(handles, [CTGN[g] for g in CTG_ORDER], loc="upper left", bbox_to_anchor=(98 / 170, 114 / HMM), ncol=2, fontsize=7, frameon=False, handlelength=1, columnspacing=0.6)
+fig.legend(handles, [CTGN[g] for g in CTG_ORDER], loc="upper left", bbox_to_anchor=(98 / 170, 114 * SCALE_Y / HMM), ncol=2, fontsize=7, frameon=False, handlelength=1, columnspacing=0.6)
 save(fig, "Fig1", data); print(QA)

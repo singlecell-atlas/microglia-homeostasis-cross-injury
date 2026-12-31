@@ -21,8 +21,9 @@ import sys; sys.path.insert(0, os.path.join(os.environ.get("GLIA_REPO_ROOT", "."
 from fcommon import *
 from scipy import stats
 start()
-FH = 222; fig = plt.figure(figsize=(W2, FH * MM))
-def pos(x, y, w, h): return [x / 170, y / FH, w / 170, h / FH]   # mm from left/bottom
+SCALE_Y = 170 / 222  # layout only: reserve room for the figure legend without shrinking text
+FH = 222 * SCALE_Y; fig = plt.figure(figsize=(W2, FH * MM))
+def pos(x, y, w, h): return [x / 170, y * SCALE_Y / FH, w / 170, h * SCALE_Y / FH]
 HC = c("homeo_microglia"); ISC = c("Ischaemia")
 TG = pd.read_csv(S4D / "tp_gene_level.tsv.gz", sep="\t"); TG = TG[(TG.protein == "PXD055588_tMCAO_24h") & (TG.transcript == "isc")].copy()
 # ---- a volcano

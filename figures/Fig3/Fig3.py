@@ -29,8 +29,8 @@ assert (chk.n == chk.n_can).all() and np.allclose(chk.Hbar, chk.Hbar_can, atol=1
 import json; cuts = json.loads((VIZ / S / "log.json").read_text())["R_cuts"]
 CTL, INJ = c("control"), c("TBI")
 # mm: HT height; T1,H1 row a-d; NOTE; T2,H2 row e-f; TG,HG,WG panel g; h: X0,Y0,WW,HH box, TT title, TOPS rows, SX,SW,SH strata, RR radius, PX,PY pitch, WY wedge, RY,KY captions
-Y = dict(HT=156, T1=6.2, H1=31, NOTE=41.5, T2=48.5, H2=33, TG=100.6, HG=46, WG=62, DY1=1.082, DYG=1.109, DXG=-0.431, X0=98.5, Y0=91.2, WW=71, HH=64, LY=94.2, TT=97.6, TX=152.3,
-                     TOPS=(100.6, 112.6, 124.6), SX=137, SW=9.8, SH=9.8, RR=1.25, PX=3.0, PY=3.3, WY=137.7, RY=140.3, KY=145.6)
+Y = dict(HT=156, T1=6.2, H1=31, NOTE=41.5, T2=48.5, H2=33, TG=100.6, HG=46, WG=62, DY1=1.082, DYG=1.109, DXG=-0.431, X0=98.5, Y0=91.2, WW=71, HH=64, LY=94.2, TT=96.0, TX=147.3,
+                     TOPS=(98.8, 112.8, 126.8), SX=125.4, SW=14.2, SH=13.0, RR=1.75, PX=4.35, PY=4.9, WY=142.3, RY=144.7, KY=148.9, RK=1.6)
 HT = Y["HT"]
 def A_(x, top, w, h): return [x / 170, 1 - (top + h) / HT, w / 170, h / HT]   # mm from the top left corner
 fig = plt.figure(figsize=(W2, HT * MM))
@@ -107,14 +107,14 @@ from matplotlib.patches import Circle, Rectangle, Polygon
 X0, Y0, WW, HH = (Y[k_] for k_ in ("X0", "Y0", "WW", "HH")); ax = fig.add_axes(A_(X0, Y0, WW, HH)); ax.set_xlim(X0, X0 + WW); ax.set_ylim(Y0 + HH, Y0); ax.axis("off")
 ax.text(X0, Y["LY"], "h", fontsize=9, fontweight="bold", ha="left", va="center"); ax.text(Y["TX"], Y["TT"], "Schematic, not data", fontsize=8, fontweight="bold", ha="center", va="center")
 SX, SW, SH, RR, FILL = Y["SX"], Y["SW"], Y["SH"], Y["RR"], "#2F6F73"
-def glyph(x, y, lev):
+def glyph(x, y, lev, RR=RR):
     a = np.arcsin(2 * lev - 1); th = np.linspace(np.pi - a, 2 * np.pi + a, 60)   # chord at height lev; y axis points down
     ax.add_patch(Circle((x, y), RR, fc="white", ec="none", zorder=3)); ax.add_patch(Polygon(np.c_[x + RR * np.cos(th), y - RR * np.sin(th)], fc=FILL, ec="none", zorder=4)); ax.add_patch(Circle((x, y), RR, fc="none", ec="#1A1A1A", lw=0.6, zorder=5))
 base_ = (.80, .76, .56); low_ = tuple(v - .34 for v in base_)
-for top, n_, lv, nm, sub, mk in ((Y["TOPS"][0], (6, 4, 2), base_, "Control", "", None), (Y["TOPS"][1], (2, 4, 6), base_, "Composition component", "cell proportions differ", "white"), (Y["TOPS"][2], (6, 4, 2), low_, "Within-stratum component", "relative H scores differ", "#555555")):
-    yt = top + SH / 2 - (1.9 if sub else 0)
+for top, n_, lv, nm, mk in ((Y["TOPS"][0], (6, 4, 2), base_, "Control", None), (Y["TOPS"][1], (2, 4, 6), base_, "Composition\ncomponent", "white"), (Y["TOPS"][2], (6, 4, 2), low_, "Within-stratum\ncomponent", "#555555")):
+    yt = top + SH / 2
     if mk: ax.plot(X0 + 2.2, yt, "o", ms=3, mfc=mk, mec="#555555", clip_on=False)
-    ax.text(X0 + 4, yt, nm, fontsize=7, fontweight="bold", ha="left", va="center"); ax.text(X0 + 4, yt + 1.9, sub, fontsize=7, ha="left", va="top", linespacing=1.15)
+    ax.text(X0 + 4, yt, nm, fontsize=7, fontweight="bold", ha="left", va="center", linespacing=1.15)
     for k in range(3):
         ax.add_patch(Rectangle((SX + k * (SW + .6), top), SW, SH, fc=("#F6EFE2", "#E6CC9B", "#C99A4E")[k], ec="none")); m = SX + k * (SW + .6) + SW / 2
         nr = [3] * (n_[k] // 3) + ([n_[k] % 3] if n_[k] % 3 else []) if n_[k] != 4 else [2, 2]
@@ -122,10 +122,10 @@ for top, n_, lv, nm, sub, mk in ((Y["TOPS"][0], (6, 4, 2), base_, "Control", "",
             for ci_ in range(q): glyph(m + (ci_ - (q - 1) / 2) * Y["PX"], top + SH / 2 + (ri - (len(nr) - 1) / 2) * Y["PY"], lv[k])
 RX = SX + 3 * SW + 1.2
 ax.add_patch(Polygon([(SX, Y["WY"]), (RX, Y["WY"]), (RX, Y["WY"] - 1.8)], fc="#5B6068", ec="none")); ax.text((SX + RX) / 2, Y["RY"], "R-score stratum (low to high)", fontsize=7, ha="center", va="center")
-KX = X0 + 24.5
-for q in (-1, 0, 1): ax.add_patch(Circle((KX + q * 2.7, Y["KY"]), RR, fc="white", ec="#1A1A1A", lw=0.6))
-ax.text(KX + 5.2, Y["KY"], "Circles per stratum: Cell proportion", fontsize=7, ha="left", va="center")
-glyph(KX + 2.7, Y["KY"] + 4.3, .55); ax.text(KX + 5.2, Y["KY"] + 4.3, "Fill level: Relative H score", fontsize=7, ha="left", va="center")
+KX, RK = X0 + 23.5, Y["RK"]
+for q in (-1, 0, 1): ax.add_patch(Circle((KX + q * 3.4, Y["KY"]), RK, fc="white", ec="#1A1A1A", lw=0.6))
+ax.text(KX + 6, Y["KY"], "Circles per stratum: Cell proportion", fontsize=7, ha="left", va="center")
+glyph(KX + 3.4, Y["KY"] + 4.2, .55, RK); ax.text(KX + 6, Y["KY"] + 4.2, "Fill level: Relative H score", fontsize=7, ha="left", va="center")
 data = {"ad": U.reset_index().rename(columns={"index": "cell"}), "e": C.reset_index().rename(columns={"index": "cell"})[["cell", "unit", "injured", "H", "R", "stratum"]],   # all cells behind the contours
         "f": pd.DataFrame(F), "g": pd.DataFrame(A)}
 # ---- check: panel g markers and intervals read back from the axes equal the source values; none clipped

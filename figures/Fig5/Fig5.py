@@ -21,11 +21,12 @@ from fcommon import *
 from matplotlib.collections import EllipseCollection
 from PIL import Image
 start()
-FH = 212  # figure height (mm); layout below in mm from the top-left corner (readability re-layout, P7.3)
+SCALE_Y = 0.80  # layout only: retain >=7 pt text while reserving height for the figure legend
+FH = 212 * SCALE_Y
 fig = plt.figure(figsize=(W2, FH * MM)); FW = W2 / MM
-def axmm(x, top, w, h): return fig.add_axes([x / FW, 1 - (top + h) / FH, w / FW, h / FH])
+def axmm(x, top, w, h): return fig.add_axes([x / FW, 1 - (top + h) * SCALE_Y / FH, w / FW, h * SCALE_Y / FH])
 def lab(ax, l, x, y):  # panel letter with its right edge at x mm and its baseline at y mm from the top
-    ax.apply_aspect(); b = ax.get_position(); return label(ax, l, dx=(x / FW - b.x0) / b.width, dy=((1 - y / FH) - b.y0) / b.height)
+    ax.apply_aspect(); b = ax.get_position(); return label(ax, l, dx=(x / FW - b.x0) / b.width, dy=((1 - y * SCALE_Y / FH) - b.y0) / b.height)
 progs = ["homeo_microglia", "nfkb_cytokine", "ifn_type1", "mhc2_antigen", "dam_lipid"]
 # ---- a temporal
 T = pd.read_csv(S4 / "temporal/temporal_readings.tsv", sep="\t"); T = T[(T.study == "GSE271769") & (T.celltype == "Microglia")]
@@ -97,5 +98,5 @@ for i, (an, ttl) in enumerate([("exp1_CCI_vs_sham_d2", "CCI 2 d, set 1 (2 v 3)")
     if i == 0: ax.set_ylabel("Injured − sham\n(sham-spot SD, 95% CI)")
     else: ax.set_yticklabels([])
 h = [plt.Line2D([], [], color=c(p), marker="o", ms=2.5, lw=0.8) for p in sp_p]
-fig.legend(h, [PL[p] for p in sp_p], frameon=False, fontsize=7, loc="center left", bbox_to_anchor=(134 / FW, 1 - 177 / FH), ncol=1, handlelength=1.6, labelspacing=0.35)
+fig.legend(h, [PL[p] for p in sp_p], frameon=False, fontsize=7, loc="center left", bbox_to_anchor=(134 / FW, 1 - 177 * SCALE_Y / FH), ncol=1, handlelength=1.6, labelspacing=0.35)
 save(fig, "Fig5", {"a": pd.DataFrame(A), "dg_spots": pd.concat(Ms), "h": pd.DataFrame(Bd)})

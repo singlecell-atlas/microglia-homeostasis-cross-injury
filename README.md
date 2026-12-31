@@ -3,14 +3,14 @@
 Analysis code, derived data, figures and supplementary tables for the study
 
 > **Lower relative expression of microglial homeostatic transcripts within approximately comparable reactivity strata
-> after traumatic and ischemic brain injury: a cross-laboratory reanalysis of public mouse data** — Hongseok Ha (manuscript; not yet peer reviewed or published).
+> after traumatic and ischemic brain injury** — Hongseok Ha (manuscript; not yet peer reviewed or published).
 
-**Status.** Version 1.1.0, a pre-publication snapshot of the author's analysis repository at source commit
-`3075111` ([provenance/SOURCE_COMMIT](provenance/SOURCE_COMMIT)), for the revised manuscript
-([what changed](#9-changes-from-version-100)). All versions of this archive: concept DOI
-[10.5281/zenodo.24783134](https://doi.org/10.5281/zenodo.24783134). The previous version 1.0.0 (manuscript before
-revision) remains available unchanged at [10.5281/zenodo.24783135](https://doi.org/10.5281/zenodo.24783135); the
-version 1.1.0 DOI is [10.5281/zenodo.25743729](https://doi.org/10.5281/zenodo.25743729) ([CITATION.cff](CITATION.cff)).
+**Status.** Version 1.1.1, a pre-publication snapshot of the author's analysis repository at source commit
+`10146f3` ([provenance/SOURCE_COMMIT](provenance/SOURCE_COMMIT)). All versions of this archive:
+concept DOI [10.5281/zenodo.24783134](https://doi.org/10.5281/zenodo.24783134). Earlier versions remain available:
+[1.0.0](https://doi.org/10.5281/zenodo.24783135) and [1.1.0](https://doi.org/10.5281/zenodo.25743729).
+The version 1.1.1 DOI is [10.5281/zenodo.25818701](https://doi.org/10.5281/zenodo.25818701)
+([CITATION.cff](CITATION.cff)); see [changes from 1.1.0](#10-changes-from-version-110).
 Original code is licensed under MIT; original derived results, figures, tables and documentation under CC BY 4.0;
 third-party material keeps its own terms ([LICENSING.md](LICENSING.md), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).
 
@@ -128,7 +128,15 @@ tool was used. No AI prompts, transcripts or review records are included in this
   above. The stage-6 analysis plan and the Phase 1 dataset inventory were added under `docs/analysis_plans/`.
 - Licences, environment variables (`GLIA_*`) and repository layout are unchanged.
 
-## 10. Citation and licence
+## 10. Changes from version 1.1.0
+
+- Updated the final-size layouts of Figures 1, 4, 5 and 6 and the original-vector graphical abstract.
+- Enlarged the Figure 3h schematic blocks, then set their circle diameter to 3.5 mm for clearer spacing.
+  Figure 3a–g, the quantitative panel source data, and the analysis results were not changed by this layout refinement.
+- Updated Supplementary Table S15d and the companion workbook using the existing verified result sources.
+  The manuscript and cover letter are submission files and are not included in this code/data archive.
+
+## 11. Citation and licence
 
 Cite the article once published and this archived version ([CITATION.cff](CITATION.cff)). Please also cite the
 data-producing studies ([docs/DATA_ACCESSIONS.md](docs/DATA_ACCESSIONS.md)). Licences: [LICENSING.md](LICENSING.md).

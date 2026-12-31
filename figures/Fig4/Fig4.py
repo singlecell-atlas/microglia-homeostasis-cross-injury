@@ -15,7 +15,7 @@ import os  # GLIA_* path variables (publication export)
 import sys; sys.path.insert(0, os.path.join(os.environ.get("GLIA_REPO_ROOT", "."), "figures"))
 from fcommon import *
 start()
-fig = plt.figure(figsize=(W2, 200 * MM)); VAL = c("HeldOut"); CTL = c("control")
+fig = plt.figure(figsize=(W2, 170 * MM)); VAL = c("HeldOut"); CTL = c("control")
 # ---- a
 L = pd.read_csv(S4D / "cs_lab_effects_with_validation.tsv", sep="\t"); L = L[(L.variant == "primary") & (L.cat == "TBI_val")]
 V = pd.read_csv(S4D / "cs_validation_readings.tsv", sep="\t"); V = V[V.variant == "primary"]
